@@ -1,0 +1,130 @@
+item,repo_id,created,points,comments,title
+50844396,1408243400,2026-12-10,5,0,ZRuby: A Ruby implementation written in Zig
+50845348,1130919048,2026-12-10,1,0,Blood: Programming language for environments where failure is not an option
+50845444,1490985468,2026-12-10,3,1,Meta's Brain Perception Decoder reconstructs video from 60h of fMRI scans
+50846072,1471061315,2026-12-10,3,1,Show HN: Cinema Production Environment for Agents
+50847374,1491962058,2026-12-11,4,1,GitHub -Claude-exit: Salvage all Claude Code sessions and data
+50847581,1452175064,2026-12-11,2,0,"Show HN: Dpad, a TUI for managing containers on Docker and Podman"
+50847985,1490586774,2026-12-11,1,0,Safe inference server that running inside the GPU
+50848458,1469089285,2026-12-11,2,0,"A small, token-frugal agent: a soul, memory, skills, Git, and a tiny MCP client"
+50848651,1492066555,2026-12-11,108,54,"Show HN: Underlay, Arch Linux full screen on a Mac without dual booting"
+50849359,1486824926,2026-12-11,4,0,Show HN: Mirabase – Dropbox for Agents is now open source
+50849621,1468454330,2026-12-11,2,0,Mercury: Native Rust rewrite of the Hermes Agent desktop
+50849673,1492304675,2026-12-11,2,0,FDE Cookbook
+50851377,6667084,2026-12-11,1,0,Pony 0.16.0 Released
+50852352,1490819124,2026-12-11,2,1,Burn Holograms on a Disc
+50853168,1339229451,2026-12-11,1,3,"Show HN: Synkopa – OSS FL-style DAW with recording, comping, and VST3"
+50853506,1035029907,2026-12-11,2,1,Pi Coding Harness Injecting Ad on Startup
+50854905,1490586774,2026-12-11,10,2,"An OS inside one CUDA graph, 0.00 CPU cores, 0.008 ms 256-way CoW repo forks"
+50855340,1466967144,2026-12-11,2,0,iOSWine: Experimental layer running iOS apps natively on rooted ARM64 Android
+50855375,1474266506,2026-12-11,6,0,An open source alternative to Vibe from Uber
+50855401,1489654924,2026-12-11,1,0,Show HN: I found a use for the Touch Bar – my Claude and Codex limits
+50856026,1484161144,2026-12-11,27,6,"US federal and state law, in Lean 4"
+50856699,987670088,2026-12-11,266,164,Crush v1.0
+50856791,1452988013,2026-12-11,13,11,"Show HN: Local agent memory that learns from agent trajectories, in Rust"
+50856996,1485609056,2026-12-11,1,1,Show HN: Palm WebOS ported to iPod Nano 7G
+50857813,1252136178,2026-12-11,1,1,NanoQuant: Efficient Sub-1-Bit Quantization of Large Language Models
+50858887,1471502475,2026-12-11,8,1,Orion for Linux is now open source
+50863443,95817032,2026-12-12,1,0,Gel: A Graph-Relational Database
+50863523,1412869635,2026-12-12,2,0,Degenview: Open-source TradingView alternative with Pine script support
+50864434,1422773789,2026-12-12,236,144,"Show HN: Building a peer to peer ""internet"""
+50864517,1450154716,2026-12-12,1,0,psh: Experimental Bash in a Box
+50865101,1196212477,2026-12-12,220,146,Show HN: No Slop UI
+50865465,1482784341,2026-12-12,1,0,Standalone C++20 / Intel Level Zero LLM inference engine and server
+50865651,1473242803,2026-12-12,103,41,"Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch"
+50865776,1493585701,2026-12-12,31,10,Show HN: Offidia – Offline Notion alternative in a single HTML file
+50866006,1425445320,2026-12-12,121,40,Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon
+50867196,1191871839,2026-12-12,417,86,TableTop-Beamer: Atmospheric projection mapping for tabletop board games
+50867299,1491103699,2026-12-12,12,0,"Show HN: Loop, a Kubernetes-native agentic offensive framework"
+50867446,1491986409,2026-12-12,5,1,RubyOS: A small x86-64 operating system written in Ruby with a graphical desktop
+50868134,1493840950,2026-12-12,137,53,Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus
+50868713,1484094133,2026-12-12,26,5,Remote code execution on Baofeng DM-32UV digital radio
+50868755,1489585340,2026-12-12,5,0,"Cohere-Asr.c – Cohere Transcribe 2 and Nano on OpenBLAS, CUDA, ROCm and Metal"
+50868786,1493844645,2026-12-12,53,8,Show HN: Lightweight glTF Exports of Microsoft's Rocketbox Avatars for Three.js
+50869295,1494240047,2026-12-12,159,58,Debian Linux on 2020 iPad Pro with A12Z SoC
+50870327,1442447669,2026-12-12,128,31,BMDS – Bare Metal Do Stuff
+50871076,1438896520,2026-12-12,2,1,Winamp 2.95 for the Mac
+50872790,1169269856,2026-12-13,8,0,HimitsuShell: Compile bash scripts to self contained obfuscated executables
+50874605,1402635154,2026-12-13,2,0,"Veda, the First Agentic Hobby Operating System Releases 0.1.0"
+50875525,1494403092,2026-12-13,2,0,"Show HN: Cybercenter, a sci-fi terminal dashboard with live data"
+50876654,1448948156,2026-12-13,4,3,"Show HN: Emuly, a free Android emulator that runs in your GitHub Codespace"
+50876782,1414466549,2026-12-13,325,46,Deterministic BitTorrent Infohashes for Open-Weight Models
+50876987,1494263296,2026-12-13,1,0,Show HN: OXIL – Low-Level Rust and Custom Metal LLM Engine for Apple Silicon
+50877560,1490094159,2026-12-13,2,0,Show HN: Sproutd – run Workers apps on your own server compiled to native code
+50877604,1473292454,2026-12-13,4,0,Fourfold: The harness that found the Zcash Bug
+50878802,1179009322,2026-12-13,1,0,Quixotic – Local LLM's in Java
+50881264,1494582933,2026-12-13,18,4,Proof of the Dao De Jing 42 Conjecture
+50882952,1461802383,2026-12-13,7,0,Show HN: An etcd-compatible server in Rust backed by SlateDB
+50883014,1435996540,2026-12-13,2,0,A Rex-Native Neovim front end built in Zig
+50883030,1494260362,2026-12-13,3,0,Tiny 65k-parameter model takes on DeepMind's DiscoRL using a single T4
+50883753,1495588084,2026-12-14,4,2,Xbox 360 USB to hypervisor exploit chain
+50884028,1182162835,2026-12-14,21,10,Show HN: A robot that physically operate an iPhone
+50885345,1337922113,2026-12-14,41,13,Show HN: Just Dashboard – a self-hosted control panel for a single Linux server
+50885385,1492304675,2026-12-14,1,0,30 days FDE Roadmap: System design
+50888667,1405676217,2026-12-14,3,0,Show HN: An inference control plane for Kubernetes
+50889337,1465630265,2026-12-14,34,4,Show HN: An open-source linter for SKILL.md where every rule quotes the docs
+50889664,1491936758,2026-12-14,9,2,Show HN: ttsort – fastest constant-time SIMD sort
+50890071,1487530894,2026-12-14,65,21,Rails-formal: TLA+ models of concurrent designs in Ruby on Rails
+50890089,1471579079,2026-12-14,4,1,"Cross-platform, cross-device vram sharing for LLMs"
+50890109,1494263296,2026-12-14,36,2,OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max
+50890206,1445351907,2026-12-14,56,3,Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg
+50890583,1478622616,2026-12-14,1,0,Show HN: Towards agent-everywhere era with agent capsule
+50890594,1495173843,2026-12-14,2,0,Direct Screen Sharing over Thunderbolt
+50891170,1443110558,2026-12-14,67,78,"Show HN: Pomar – Small, fast compiling, system programming language"
+50891927,1444835814,2026-12-14,31,1,"What I found inside Vectorworks, Archicad and AutoCAD files"
+50893597,1494209318,2026-12-14,3,0,"Atel: Project-local agent telemetry, stored in SQLite"
+50900561,937253475,2026-12-15,1,0,Claude Code v2.1.347 adds /eval-builder and blocks destructive rm on home dirs
+50900831,1497132411,2026-12-15,2,0,I just open-sourced my alternative to OpenAI's Skydive
+50902047,1428032304,2026-12-15,5,0,Experimental Open Linux Driver for Intel GMA 500(Poulsbo)/600(Oak-Trail)
+50903377,1486824926,2026-12-15,2,0,Show HN: Mirabase – a shared context layer for agentic networks is open-source
+50903628,1449303187,2026-12-15,7,0,Show HN: CADground – open-source 3D agent harness for real world scans
+50904331,1468126110,2026-12-15,4,1,"Show HN: Dropshelf – Open-source alternative to Claude Artifacts, for any agents"
+50904528,1495058730,2026-12-15,2,0,Tailfin – A WebGPU flight simulator for the browser
+50905206,1497746849,2026-12-15,6,0,Hardware-Accelerated Brainfuck
+50905569,1397850705,2026-12-15,2,0,Spatial Harness – Grounding VLM Spatial Reasoning in MuJoCo via Python and MCP
+50906026,1465013787,2026-12-15,200,59,"Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)"
+50906107,1497014308,2026-12-15,8,1,Open Skydive reimplementation with a local VLA
+50906148,1408243400,2026-12-15,300,52,ZRuby: A Ruby Implementation in Zig
+50906747,1458781061,2026-12-15,4,2,Show HN: Unreal Tournament 2004 in the Browser
+50906863,1497530028,2026-12-15,2,0,Show HN: OpenDive – An open-source alternative to OpenAI's Skydive
+50906948,1385087566,2026-12-15,3,0,"Show HN: Upwind, an open-source adapter for running stock Next.js on Cloudflare"
+50907190,1460241202,2026-12-15,4,0,Show HN: Pronunciada – A 52 MB pronunciation scorer for 10 languages
+50907779,1498117359,2026-12-15,187,52,"Fibmalloc, the new fastest general-purpose memory allocator"
+50907811,1479163938,2026-12-15,4,1,"Show HN: Open AI video pricing index – 3,974 live rates across 100 platforms"
+50909476,1485609056,2026-12-15,4,1,Show HN: PebbleOS running on an iPod Nano 7th gen
+50910390,1417088223,2026-12-15,2,0,Halo on the Nintendo 64
+50911273,1494638898,2026-12-15,12,3,Elliptic Curve Discrete Logarithms in L[1/2] Time (v1)
+50911552,1491461254,2026-12-15,3,4,A small 124milion parameter model beats GPT-6 Astra
+50912292,1491970265,2026-12-15,2,0,HTML data URI games that fit within a single SMS message (160 characters)
+50912380,1494638898,2026-12-15,5,0,(Claimed) Polynomial Binary Field + Subexponential EC Discrete Logarithm
+50913035,1494638898,2026-12-16,7,1,A deterministic subexponential algorithm for elliptic curve discrete logarithms
+50913424,1498097530,2026-12-16,5,0,Open Source GPT Skydive
+50914594,1494638898,2026-12-16,290,137,Elliptic Curve Discrete Logarithms in L[1/2] Time
+50916115,1294800155,2026-12-16,1,0,Vigilo: Cert-EU's open-source AI penetration testing too
+50917485,1432527622,2026-12-16,2,0,Outside Reproduction Wanted
+50917553,937253475,2026-12-16,2,0,Claude Code bug causing reduced usage limits
+50917892,1494638898,2026-12-16,1,0,Elliptic Curve Discrete Logarithms in L[1/2] Time [pdf]
+50918980,1490772976,2026-12-16,2,1,Sakana Code
+50919657,1498744688,2026-12-16,6,3,Solution for Noita's eye messages puzzle
+50920344,1181952751,2026-12-16,5,0,Show HN: Git Graph Plus – An Actively Maintained Alternative to Git Graph
+50920696,1497746849,2026-12-16,2,0,Brainfuck-inside: a CPU instruction for running Brainfuck
+50920817,1169269856,2026-12-16,1,0,Show HN: Compile bash scripts to self contained obfuscated executables
+50922152,1479335877,2026-12-16,5,3,Show HN: Takt – Run more coding agents without slowing down your computer
+50922646,1489185904,2026-12-16,3,0,"Show HN: TasteLab, iterative UI design with agents"
+50922922,1499481337,2026-12-16,103,12,LoomNano: Three tiny transformers you can train from scratch
+50923153,1407326870,2026-12-16,2,1,MeitouClient – Open-source reimplementation of the Kenshi engine
+50924522,1496775186,2026-12-16,3,0,New results on multiple problems in information theory
+50924564,41881900,2026-12-16,2,1,Copilot agent preventing reviews on change with Keep/Undo by defaulting to shell
+50924795,60246359,2026-12-16,54,26,ClickHouse: Add the `KDB` table engine and the `kdb` table function
+50925583,1494638898,2026-12-16,2,0,Machine-checked subexponential algorithm for elliptic curve discrete logarithms
+50925879,1481230721,2026-12-16,6,3,Alien: A fast and verifiable language with batteries included
+50931073,1169269856,2026-12-17,2,0,HimitsuShell: Compile shell scripts to self contained obfuscated executables
+50932006,1499579053,2026-12-17,2,0,Jarvis-arc: ESP32-S3 voice and USB Windows overtake firmware
+50933973,1494263296,2026-12-17,2,0,"OXIL: Hybrid Rust/Metal LLM engine (3.3s 500K cold start, 162 tok/s M1 Max)"
+50934635,1497842155,2026-12-17,2,0,"Nocamera: Read object color using MacBook's True Tone sensor, camera off"
+50935767,1440041279,2026-12-17,2,0,Show HN: Thencee: A multiplayer interface for team and agent context
+50935770,1476828520,2026-12-17,1,0,LastPNG: a Rust PNG encoder 22x faster than libpng with smaller output
+50936130,1903522,2026-12-17,199,73,CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection
+50936229,1903522,2026-12-17,2,0,CVE-2026-151113: PHP Apache module use-after-free during internal redirects
+50940680,1469826607,2026-12-17,1,0,Show HN: Coffeehouse – Chat rooms for your team's coding agents
+50940685,1481230721,2026-12-17,1,0,Really?
