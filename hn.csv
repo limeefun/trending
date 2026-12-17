@@ -124,7 +124,7 @@ item,repo_id,created,points,comments,title
 50934635,1497842155,2026-12-17,2,0,"Nocamera: Read object color using MacBook's True Tone sensor, camera off"
 50935767,1440041279,2026-12-17,2,0,Show HN: Thencee: A multiplayer interface for team and agent context
 50935770,1476828520,2026-12-17,1,0,LastPNG: a Rust PNG encoder 22x faster than libpng with smaller output
-50936130,1903522,2026-12-17,199,73,CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection
+50936130,1903522,2026-12-17,199,74,CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection
 50936229,1903522,2026-12-17,2,0,CVE-2026-151113: PHP Apache module use-after-free during internal redirects
 50940680,1469826607,2026-12-17,1,0,Show HN: Coffeehouse – Chat rooms for your team's coding agents
 50940685,1481230721,2026-12-17,1,0,Really?
