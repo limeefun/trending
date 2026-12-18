@@ -66,11 +66,11 @@ item,repo_id,created,points,comments,title
 50889664,1491936758,2026-12-14,10,2,Show HN: ttsort – fastest constant-time SIMD sort
 50890071,1487530894,2026-12-14,65,21,Rails-formal: TLA+ models of concurrent designs in Ruby on Rails
 50890089,1471579079,2026-12-14,4,1,"Cross-platform, cross-device vram sharing for LLMs"
-50890109,1494263296,2026-12-14,36,2,OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max
+50890109,1494263296,2026-12-14,37,2,OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max
 50890206,1445351907,2026-12-14,56,3,Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg
 50890583,1478622616,2026-12-14,1,0,Show HN: Towards agent-everywhere era with agent capsule
 50890594,1495173843,2026-12-14,2,0,Direct Screen Sharing over Thunderbolt
-50891170,1443110558,2026-12-14,67,78,"Show HN: Pomar – Small, fast compiling, system programming language"
+50891170,1443110558,2026-12-14,67,79,"Show HN: Pomar – Small, fast compiling, system programming language"
 50891927,1444835814,2026-12-14,31,1,"What I found inside Vectorworks, Archicad and AutoCAD files"
 50893597,1494209318,2026-12-14,3,0,"Atel: Project-local agent telemetry, stored in SQLite"
 50900561,937253475,2026-12-15,1,0,Claude Code v2.1.347 adds /eval-builder and blocks destructive rm on home dirs
@@ -82,7 +82,7 @@ item,repo_id,created,points,comments,title
 50904528,1495058730,2026-12-15,2,0,Tailfin – A WebGPU flight simulator for the browser
 50905206,1497746849,2026-12-15,6,0,Hardware-Accelerated Brainfuck
 50905569,1397850705,2026-12-15,2,0,Spatial Harness – Grounding VLM Spatial Reasoning in MuJoCo via Python and MCP
-50906026,1465013787,2026-12-15,201,60,"Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)"
+50906026,1465013787,2026-12-15,202,60,"Show HN: AMDA – Run CUDA Binaries on AMD GPUs Without ROCm (10 MB, Pure Rust)"
 50906107,1497014308,2026-12-15,8,1,Open Skydive reimplementation with a local VLA
 50906148,1408243400,2026-12-15,302,52,ZRuby: A Ruby Implementation in Zig
 50906747,1458781061,2026-12-15,4,2,Show HN: Unreal Tournament 2004 in the Browser
@@ -99,7 +99,7 @@ item,repo_id,created,points,comments,title
 50912380,1494638898,2026-12-15,5,0,(Claimed) Polynomial Binary Field + Subexponential EC Discrete Logarithm
 50913035,1494638898,2026-12-16,7,1,A deterministic subexponential algorithm for elliptic curve discrete logarithms
 50913424,1498097530,2026-12-16,5,0,Open Source GPT Skydive
-50914594,1494638898,2026-12-16,302,143,Elliptic Curve Discrete Logarithms in L[1/2] Time
+50914594,1494638898,2026-12-16,302,144,Elliptic Curve Discrete Logarithms in L[1/2] Time
 50916115,1294800155,2026-12-16,1,0,Vigilo: Cert-EU's open-source AI penetration testing too
 50917485,1432527622,2026-12-16,2,0,Outside Reproduction Wanted
 50917553,937253475,2026-12-16,2,0,Claude Code bug causing reduced usage limits
@@ -124,12 +124,12 @@ item,repo_id,created,points,comments,title
 50934635,1497842155,2026-12-17,2,0,"Nocamera: Read object color using MacBook's True Tone sensor, camera off"
 50935767,1440041279,2026-12-17,2,0,Show HN: Thencee: A multiplayer interface for team and agent context
 50935770,1476828520,2026-12-17,1,0,LastPNG: a Rust PNG encoder 22x faster than libpng with smaller output
-50936130,1903522,2026-12-17,251,112,CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection
+50936130,1903522,2026-12-17,252,114,CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection
 50936229,1903522,2026-12-17,2,0,CVE-2026-151113: PHP Apache module use-after-free during internal redirects
 50940680,1469826607,2026-12-17,2,1,Show HN: Coffeehouse – Chat rooms for your team's coding agents
 50940685,1481230721,2026-12-17,2,0,Really?
 50946799,1234440702,2026-12-18,2,0,Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama
-50947359,1500150563,2026-12-18,232,110,Open-source ~30 MB Go alternative to OpenAI Skydive
+50947359,1500150563,2026-12-18,267,115,Open-source ~30 MB Go alternative to OpenAI Skydive
 50948060,1442163746,2026-12-18,3,0,"Show HN: Luna, a local open-source alternative to OpusClip with FFmpeg"
 50948095,1486124057,2026-12-18,1,0,RustJX: Rust framework for server-rendered React and deploy a single executable
 50949503,1497227006,2026-12-18,2,0,"Freefall: Native Linux, Windows, and Android Client for OpenAI Skydive"
@@ -138,4 +138,6 @@ item,repo_id,created,points,comments,title
 50951806,1402635154,2026-12-18,1,1,First Agentic Hobby OS Release
 50953035,1476828520,2026-12-18,2,0,LastPNG: Smaller PNGs in less time than every compressor tested
 50953800,1171874144,2026-12-18,1,0,Stabileo: Structural Analysis and Design OSS
-50954306,1135339607,2026-12-18,2,0,"Sparkle: A type-safe, formally verifiable HDL compiler in Lean 4"
+50954306,1135339607,2026-12-18,3,0,"Sparkle: A type-safe, formally verifiable HDL compiler in Lean 4"
+50956385,1398732423,2026-12-18,1,0,Show HN: Rewind – A deterministic VM finding bugs and replaying execution
+50956973,1460095534,2026-12-18,2,0,Show HN: Single-file offline HTML tool to watermark and redact ID card scans
