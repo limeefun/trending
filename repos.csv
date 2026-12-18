@@ -276,7 +276,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 9852918,MDEwOlJlcG9zaXRvcnk5ODUyOTE4,TryGhost/Ghost,TypeScript,2013-05-04,0,56051,"Independent technology for modern publishing, memberships, subscriptions and newsletters.",https://ghost.org
 9950667,MDEwOlJlcG9zaXRvcnk5OTUwNjY3,go-xorm/xorm,Go,2013-05-09,1,6602,"Simple and Powerful ORM for Go, support mysql,postgres,tidb,sqlite3,mssql,oracle, Moved to https://gitea.com/xorm/xorm",
 9996255,MDEwOlJlcG9zaXRvcnk5OTk2MjU1,balderdashy/waterline,JavaScript,2013-05-11,0,5378,"An adapter-based ORM for Node.js with support for mysql, mongo, postgres, mssql (SQL Server), and more",http://waterlinejs.org
-10067225,MDEwOlJlcG9zaXRvcnkxMDA2NzIyNQ==,OpenHMD/OpenHMD,C,2013-05-14,0,1294,Free and Open Source API and drivers for immersive technology.,
+10067225,MDEwOlJlcG9zaXRvcnkxMDA2NzIyNQ==,OpenHMD/OpenHMD,C,2013-05-14,0,1295,Free and Open Source API and drivers for immersive technology.,
 10081109,MDEwOlJlcG9zaXRvcnkxMDA4MTEwOQ==,rax-maas/blueflood,Java,2013-05-15,0,599,A distributed system designed to ingest and process time series data,http://www.blueflood.io
 10160141,MDEwOlJlcG9zaXRvcnkxMDE2MDE0MQ==,doxygen/doxygen,C++,2013-05-19,0,6638,Official doxygen git repository,https://www.doxygen.org
 10160528,MDEwOlJlcG9zaXRvcnkxMDE2MDUyOA==,dojo/dojo,JavaScript,2013-05-19,0,1592,Dojo 1 - the Dojo 1 toolkit core library.,https://dojotoolkit.org/
@@ -769,9 +769,9 @@ id,node_id,name,language,created,archived,stars,description,homepage
 72477752,MDEwOlJlcG9zaXRvcnk3MjQ3Nzc1Mg==,pulumi/pulumi,Go,2016-10-31,0,26014,Pulumi - Infrastructure as Code in any programming language 🚀,https://www.pulumi.com
 72495579,MDEwOlJlcG9zaXRvcnk3MjQ5NTU3OQ==,go-gitea/gitea,Go,2016-11-01,0,59688,"Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD",https://gitea.com
 72667908,MDEwOlJlcG9zaXRvcnk3MjY2NzkwOA==,go-graphite/carbon-clickhouse,Go,2016-11-02,0,199,Graphite metrics receiver with ClickHouse as storage,
-72786190,MDEwOlJlcG9zaXRvcnk3Mjc4NjE5MA==,linki/chaoskube,Go,2016-11-03,0,1942,chaoskube periodically kills random pods in your Kubernetes cluster.,
+72786190,MDEwOlJlcG9zaXRvcnk3Mjc4NjE5MA==,linki/chaoskube,Go,2016-11-03,0,1943,chaoskube periodically kills random pods in your Kubernetes cluster.,
 72945141,MDEwOlJlcG9zaXRvcnk3Mjk0NTE0MQ==,chiphuyen/stanford-tensorflow-tutorials,Python,2016-11-05,1,10371,This repository contains code examples for the Stanford's course: TensorFlow for Deep Learning Research.,http://cs20.stanford.edu
-73056727,MDEwOlJlcG9zaXRvcnk3MzA1NjcyNw==,objectionary/eo,Java,2016-11-07,0,1500,"EOLANG, an Experimental Pure Object-Oriented Programming Language Based on 𝜑-Calculus",https://www.eolang.org
+73056727,MDEwOlJlcG9zaXRvcnk3MzA1NjcyNw==,objectionary/eo,Java,2016-11-07,0,1499,"EOLANG, an Experimental Pure Object-Oriented Programming Language Based on 𝜑-Calculus",https://www.eolang.org
 73169350,MDEwOlJlcG9zaXRvcnk3MzE2OTM1MA==,fdehau/tui-rs,Rust,2016-11-08,1,10852,Build terminal user interfaces and dashboards using Rust,
 73269516,MDEwOlJlcG9zaXRvcnk3MzI2OTUxNg==,devfeel/dotweb,Go,2016-11-09,0,1379,Simple and easy go web micro framework,
 73504931,MDEwOlJlcG9zaXRvcnk3MzUwNDkzMQ==,go-graphite/graphite-clickhouse,Go,2016-11-11,0,223,Graphite cluster backend with ClickHouse support,
@@ -888,7 +888,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 98789146,MDEwOlJlcG9zaXRvcnk5ODc4OTE0Ng==,segmentio/evergreen,JavaScript,2017-07-30,0,12427,🌲 Evergreen React UI Framework by Segment,https://evergreen.segment.com
 99034741,MDEwOlJlcG9zaXRvcnk5OTAzNDc0MQ==,hyperledger/fabric-chaincode-java,Java,2017-08-01,0,321,Hyperledger Fabric Contract and Chaincode implementation for Java,https://hyperledger.github.io/fabric-chaincode-java/
 99034751,MDEwOlJlcG9zaXRvcnk5OTAzNDc1MQ==,hyperledger/fabric-chaincode-node,JavaScript,2017-08-01,0,263,Hyperledger Fabric Node.js Smart Contracts,https://hyperledger.github.io/fabric-chaincode-node/
-99251094,MDEwOlJlcG9zaXRvcnk5OTI1MTA5NA==,elastic/apm-server,Go,2017-08-03,0,1268,,https://www.elastic.co/guide/en/apm/guide/current/index.html
+99251094,MDEwOlJlcG9zaXRvcnk5OTI1MTA5NA==,elastic/apm-server,Go,2017-08-03,0,1269,,https://www.elastic.co/guide/en/apm/guide/current/index.html
 99412308,MDEwOlJlcG9zaXRvcnk5OTQxMjMwOA==,apache/seatunnel,Java,2017-08-05,0,9886,"SeaTunnel is a multimodal, high-performance, distributed, massive data integration tool.",https://seatunnel.apache.org/
 99561213,MDEwOlJlcG9zaXRvcnk5OTU2MTIxMw==,sonos/tract,Rust,2017-08-07,0,3159,"Tiny, no-nonsense, self-contained, Tensorflow and ONNX inference",
 99598595,MDEwOlJlcG9zaXRvcnk5OTU5ODU5NQ==,parcel-bundler/parcel,Rust,2017-08-07,0,44037,The zero configuration build tool for the web. 📦🚀,https://parceljs.org
@@ -926,7 +926,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 108221729,MDEwOlJlcG9zaXRvcnkxMDgyMjE3Mjk=,caprover/caprover,TypeScript,2017-10-25,0,15214,Scalable PaaS (automated Docker+nginx) - aka Heroku on Steroids,https://CapRover.com
 108249535,MDEwOlJlcG9zaXRvcnkxMDgyNDk1MzU=,jitsi/webrtc,Python,2017-10-25,0,114,WebRTC mirror for building react-native-webrtc,
 108395495,MDEwOlJlcG9zaXRvcnkxMDgzOTU0OTU=,frappe/charts,JavaScript,2017-10-26,0,15119,"Simple, responsive, modern SVG Charts with zero dependencies",https://frappe.io/charts
-108700097,MDEwOlJlcG9zaXRvcnkxMDg3MDAwOTc=,thruster-rs/Thruster,Rust,2017-10-29,0,1066,"A fast, middleware based, web framework written in Rust",
+108700097,MDEwOlJlcG9zaXRvcnkxMDg3MDAwOTc=,thruster-rs/Thruster,Rust,2017-10-29,0,1065,"A fast, middleware based, web framework written in Rust",
 108706901,MDEwOlJlcG9zaXRvcnkxMDg3MDY5MDE=,Uniswap/interface,TypeScript,2017-10-29,0,5542,🦄 Open source interfaces for the Uniswap protocol,https://app.uniswap.org
 108761645,MDEwOlJlcG9zaXRvcnkxMDg3NjE2NDU=,nocodb/nocodb,TypeScript,2017-10-29,0,65751,🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative,https://nocodb.com
 108814404,MDEwOlJlcG9zaXRvcnkxMDg4MTQ0MDQ=,s0md3v/Striker,Python,2017-10-30,0,2356,Striker is an offensive information and vulnerability scanner.,
@@ -998,7 +998,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 126225160,MDEwOlJlcG9zaXRvcnkxMjYyMjUxNjA=,ValveSoftware/GameNetworkingSockets,C++,2018-03-21,0,10152,Reliable & unreliable messages over UDP. Robust message fragmentation & reassembly. P2P networking / NAT traversal. Encryption.,
 126412552,MDEwOlJlcG9zaXRvcnkxMjY0MTI1NTI=,celo-org/celo-blockchain,Go,2018-03-23,0,628,"Previous official repository for the golang Celo Blockchain, for current see op-geth",https://celo.org
 126595133,MDEwOlJlcG9zaXRvcnkxMjY1OTUxMzM=,mum4k/termdash,Go,2018-03-24,0,3046,Terminal based dashboard.,
-126994758,MDEwOlJlcG9zaXRvcnkxMjY5OTQ3NTg=,ERGO-Code/HiGHS,C++,2018-03-27,0,2012,Linear optimization software,
+126994758,MDEwOlJlcG9zaXRvcnkxMjY5OTQ3NTg=,ERGO-Code/HiGHS,C++,2018-03-27,0,2014,Linear optimization software,
 127721040,MDEwOlJlcG9zaXRvcnkxMjc3MjEwNDA=,rcore-os/rCore,Rust,2018-04-02,0,3680,Rust version of THU uCore OS. Linux compatible.,
 127906883,MDEwOlJlcG9zaXRvcnkxMjc5MDY4ODM=,DTStack/chunjun,Java,2018-04-03,0,4101,A data integration framework,https://dtstack.github.io/chunjun/
 128089774,MDEwOlJlcG9zaXRvcnkxMjgwODk3NzQ=,storj/storj,Go,2018-04-04,0,3284,"Ongoing Storj v3 development. Decentralized cloud object storage that is affordable, easy to use, private, and secure.",https://storj.io
@@ -1095,7 +1095,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 156317154,MDEwOlJlcG9zaXRvcnkxNTYzMTcxNTQ=,theonedev/onedev,Java,2018-11-06,0,15414,The Unified and Autonomous Development Platform,https://onedev.io
 156332497,MDEwOlJlcG9zaXRvcnkxNTYzMzI0OTc=,codota/TabNine,Shell,2018-11-06,1,10748,AI Code Completions,https://tabnine.com
 156681830,MDEwOlJlcG9zaXRvcnkxNTY2ODE4MzA=,ffuf/ffuf,Go,2018-11-08,0,17233,Fast web fuzzer written in Go,
-156939672,MDEwOlJlcG9zaXRvcnkxNTY5Mzk2NzI=,microsoft/onnxruntime,C++,2018-11-10,0,212,"ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator",https://onnxruntime.ai
+156939672,MDEwOlJlcG9zaXRvcnkxNTY5Mzk2NzI=,microsoft/onnxruntime,C++,2018-11-10,0,215,"ONNX Runtime: cross-platform, high performance ML inferencing and training accelerator",https://onnxruntime.ai
 157166750,MDEwOlJlcG9zaXRvcnkxNTcxNjY3NTA=,lensapp/lens,,2018-11-12,0,23240,Lens - The way the world runs Kubernetes,https://lenshq.io
 157443884,MDEwOlJlcG9zaXRvcnkxNTc0NDM4ODQ=,hyperledger/fabric-lib-go,Go,2018-11-13,0,7,,https://wiki.hyperledger.org/display/fabric
 157554479,MDEwOlJlcG9zaXRvcnkxNTc1NTQ0Nzk=,meshery/meshery,Go,2018-11-14,0,12531,"Meshery, the cloud native manager",https://meshery.io
@@ -1188,7 +1188,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 184420323,MDEwOlJlcG9zaXRvcnkxODQ0MjAzMjM=,ranaroussi/quantstats,Python,2019-05-01,0,8040,"Portfolio analytics for quants, written in Python",
 184490584,MDEwOlJlcG9zaXRvcnkxODQ0OTA1ODQ=,GoogleCloudPlatform/terraformer,Go,2019-05-01,1,14534,CLI tool to generate terraform files from existing infrastructure (reverse Terraform). Infrastructure to Code,
 184654298,MDEwOlJlcG9zaXRvcnkxODQ2NTQyOTg=,wasm-micro-runtime/wasm-micro-runtime,C,2019-05-02,0,6262,WebAssembly Micro Runtime (WAMR),
-184758554,MDEwOlJlcG9zaXRvcnkxODQ3NTg1NTQ=,phra/rustbuster,Rust,2019-05-03,0,562,A Comprehensive Web Fuzzer and Content Discovery Tool,https://iwantmore.pizza
+184758554,MDEwOlJlcG9zaXRvcnkxODQ3NTg1NTQ=,phra/rustbuster,Rust,2019-05-03,0,563,A Comprehensive Web Fuzzer and Content Discovery Tool,https://iwantmore.pizza
 184809315,MDEwOlJlcG9zaXRvcnkxODQ4MDkzMTU=,stumpy-dev/stumpy,Python,2019-05-03,0,4196,STUMPY is a powerful and scalable Python library for modern time series analysis,https://stumpy.readthedocs.io/en/latest/
 185645683,MDEwOlJlcG9zaXRvcnkxODU2NDU2ODM=,decentralized-identity/aries-rfcs,Python,2019-05-08,0,343,"Hyperledger Aries is infrastructure for blockchain-rooted, peer-to-peer interactions",https://identity.foundation/aries-rfcs/
 185645741,MDEwOlJlcG9zaXRvcnkxODU2NDU3NDE=,hyperledger-aries/aries,,2019-05-08,1,297,"Hyperledger Aries is infrastructure for blockchain-rooted, peer-to-peer interactions",https://wiki.hyperledger.org/display/ARIES/Hyperledger+Aries
@@ -1363,7 +1363,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 255027515,MDEwOlJlcG9zaXRvcnkyNTUwMjc1MTU=,hahwul/dalfox,Rust,2020-04-12,0,5480,🌙🦊 Dalfox is a powerful open-source XSS scanner and utility focused on automation.,https://dalfox.hahwul.com
 255744821,MDEwOlJlcG9zaXRvcnkyNTU3NDQ4MjE=,someengineering/fixinventory,Python,2020-04-14,0,2087,"Fix Inventory helps you identify and remove the most critical risks in AWS, GCP, Azure and Kubernetes.",https://fixinventory.org
 255803302,MDEwOlJlcG9zaXRvcnkyNTU4MDMzMDI=,abelljs/abell,TypeScript,2020-04-15,0,449,"A Low-Level, Framework Agnostic, Highly Flexible Static-Site-Generator to help you build Static Sites on a smaller learning curve 🌀",https://abelljs.org
-255865265,MDEwOlJlcG9zaXRvcnkyNTU4NjUyNjU=,gazebosim/gz-sim,C++,2020-04-15,0,1622,Open source robotics simulator. The latest version of Gazebo.,https://gazebosim.org
+255865265,MDEwOlJlcG9zaXRvcnkyNTU4NjUyNjU=,gazebosim/gz-sim,C++,2020-04-15,0,1623,Open source robotics simulator. The latest version of Gazebo.,https://gazebosim.org
 257321711,MDEwOlJlcG9zaXRvcnkyNTczMjE3MTE=,ansible-community/protogen,Makefile,2020-04-20,1,18,(Archived) Protogen :: Sample on how to write maintainable Ansible content,
 257485422,MDEwOlJlcG9zaXRvcnkyNTc0ODU0MjI=,vitejs/vite,TypeScript,2020-04-21,0,84530,Next generation frontend tooling. It's fast!,http://vite.dev
 258469100,MDEwOlJlcG9zaXRvcnkyNTg0NjkxMDA=,fluxcd/flux2,Go,2020-04-24,0,8810,Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.,https://fluxcd.io
@@ -1385,7 +1385,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 267440108,MDEwOlJlcG9zaXRvcnkyNjc0NDAxMDg=,TorqueGameEngines/Torque3D,C++,2020-05-27,0,2203,,
 267792621,MDEwOlJlcG9zaXRvcnkyNjc3OTI2MjE=,Tencent/TNN,C++,2020-05-29,0,4668,"TNN: developed by Tencent Youtu Lab and Guangying Lab, a uniform deep learning inference framework for mobile、desktop and server. TNN is distinguished by several outstanding features, including its c…",
 268163609,MDEwOlJlcG9zaXRvcnkyNjgxNjM2MDk=,qdrant/qdrant,Rust,2020-05-30,0,36072,"Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/",https://qdrant.tech
-268352960,MDEwOlJlcG9zaXRvcnkyNjgzNTI5NjA=,TorqueGameEngines/Torque2D,C,2020-05-31,0,1764,"A completely free, open-source, 2D game engine built on proven torque technology.",
+268352960,MDEwOlJlcG9zaXRvcnkyNjgzNTI5NjA=,TorqueGameEngines/Torque2D,C,2020-05-31,0,1765,"A completely free, open-source, 2D game engine built on proven torque technology.",
 268405433,MDEwOlJlcG9zaXRvcnkyNjg0MDU0MzM=,JordanKnott/taskcafe,TypeScript,2020-06-01,0,5217,An open source project management tool with Kanban boards,
 268424739,MDEwOlJlcG9zaXRvcnkyNjg0MjQ3Mzk=,helix-editor/helix,Rust,2020-06-01,0,47305,A post-modern modal text editor.,https://helix-editor.com
 268864317,MDEwOlJlcG9zaXRvcnkyNjg4NjQzMTc=,lerouxrgd/datachannel-rs,Rust,2020-06-02,0,151,Rust wrappers for libdatachannel,
@@ -1435,7 +1435,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 290373506,MDEwOlJlcG9zaXRvcnkyOTAzNzM1MDY=,lucidrains/denoising-diffusion-pytorch,Python,2020-08-26,0,10727,Implementation of Denoising Diffusion Probabilistic Model in Pytorch,
 290495697,MDEwOlJlcG9zaXRvcnkyOTA0OTU2OTc=,lunatic-solutions/lunatic,Rust,2020-08-26,0,4891,Lunatic is an Erlang-inspired runtime for WebAssembly,https://lunatic.solutions
 290909192,MDEwOlJlcG9zaXRvcnkyOTA5MDkxOTI=,EleutherAI/lm-evaluation-harness,Python,2020-08-28,0,14691,A framework for few-shot evaluation of language models.,https://www.eleuther.ai
-294280296,MDEwOlJlcG9zaXRvcnkyOTQyODAyOTY=,orbitalquark/textadept,Lua,2020-09-10,0,938,"Textadept is a fast, minimalist, and remarkably extensible cross-platform text editor for programmers.",https://orbitalquark.github.io/textadept
+294280296,MDEwOlJlcG9zaXRvcnkyOTQyODAyOTY=,orbitalquark/textadept,Lua,2020-09-10,0,940,"Textadept is a fast, minimalist, and remarkably extensible cross-platform text editor for programmers.",https://orbitalquark.github.io/textadept
 294401611,MDEwOlJlcG9zaXRvcnkyOTQ0MDE2MTE=,deeplang-org/deeplang,,2020-09-10,0,83,Deeplang is a new language for IoT device programming.,http://www.deeplang.org
 294893525,MDEwOlJlcG9zaXRvcnkyOTQ4OTM1MjU=,alephjs/aleph.js,TypeScript,2020-09-12,1,5168,The Full-stack Framework in Deno.,https://aleph.deno.dev/
 295683736,MDEwOlJlcG9zaXRvcnkyOTU2ODM3MzY=,hyperledger/fabric-gateway,Java,2020-09-15,0,198,"Go, Node and Java client API for Hyperledger Fabric v2.4+",https://hyperledger.github.io/fabric-gateway/
@@ -1479,7 +1479,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 319383495,MDEwOlJlcG9zaXRvcnkzMTkzODM0OTU=,meta/starlark-rust,Rust,2020-12-07,0,1070,A Rust implementation of the Starlark language,
 319991441,MDEwOlJlcG9zaXRvcnkzMTk5OTE0NDE=,FlaxEngine/FlaxEngine,C++,2020-12-09,0,7162,Flax Engine – multi-platform 3D game engine,https://flaxengine.com
 320052445,MDEwOlJlcG9zaXRvcnkzMjAwNTI0NDU=,ansible/ansible-navigator,Python,2020-12-09,0,568,A text-based user interface (TUI) for Ansible.,https://ansible.readthedocs.io/projects/navigator/
-321552344,MDEwOlJlcG9zaXRvcnkzMjE1NTIzNDQ=,algesten/str0m,Rust,2020-12-15,0,686,A Sans I/O WebRTC implementation in Rust.,
+321552344,MDEwOlJlcG9zaXRvcnkzMjE1NTIzNDQ=,algesten/str0m,Rust,2020-12-15,0,687,A Sans I/O WebRTC implementation in Rust.,
 321960447,MDEwOlJlcG9zaXRvcnkzMjE5NjA0NDc=,openai/CLIP,Jupyter Notebook,2020-12-16,0,34737,"CLIP (Contrastive Language-Image Pretraining), Predict the most relevant text snippet given an image",
 322915351,MDEwOlJlcG9zaXRvcnkzMjI5MTUzNTE=,jech/galene,Go,2020-12-19,0,1471,The Galène videoconference server,https://galene.org
 323026888,MDEwOlJlcG9zaXRvcnkzMjMwMjY4ODg=,StepfenShawn/Cantonese,Rust,2020-12-20,0,1199,粤语編程語言.The Cantonese programming language.,https://cantonese-community.github.io/
@@ -1529,7 +1529,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 359419233,MDEwOlJlcG9zaXRvcnkzNTk0MTkyMzM=,kubeshark/kubeshark,Go,2021-04-19,0,12180,"eBPF-powered network observability for Kubernetes. Indexes L4/L7 traffic with full K8s context, decrypts TLS without keys. Queryable by AI agents via MCP and humans via dashboard.",https://kubeshark.com
 359952601,MDEwOlJlcG9zaXRvcnkzNTk5NTI2MDE=,pgvector/pgvector,C,2021-04-20,0,24052,Open-source vector similarity search for Postgres,
 360522116,MDEwOlJlcG9zaXRvcnkzNjA1MjIxMTY=,heroui-inc/heroui,TypeScript,2021-04-22,0,31450,"🚀 Beautiful, fast and modern React UI library. (Previously NextUI)",https://heroui.com
-362109703,MDEwOlJlcG9zaXRvcnkzNjIxMDk3MDM=,andreiverse/vaf,Nim,2021-04-27,0,320,Vaf is a cross-platform very advanced and fast web fuzzer written in nim,
+362109703,MDEwOlJlcG9zaXRvcnkzNjIxMDk3MDM=,andreiverse/vaf,Nim,2021-04-27,0,321,Vaf is a cross-platform very advanced and fast web fuzzer written in nim,
 362231541,MDEwOlJlcG9zaXRvcnkzNjIyMzE1NDE=,hyperledger-firefly/firefly,Go,2021-04-27,0,604,"Hyperledger FireFly is the first open source Supernode: a complete stack for enterprises to build and scale secure Web3 applications. The FireFly API for digital assets, data flows, and blockchain tr…",https://hyperledger-firefly.github.io/firefly/
 363762365,MDEwOlJlcG9zaXRvcnkzNjM3NjIzNjU=,kamchatka-volcano/cmdlime,C++,2021-05-02,0,90,Possibly the least verbose command line parsing library for C++,
 363910063,MDEwOlJlcG9zaXRvcnkzNjM5MTAwNjM=,uptrace/bun,Go,2021-05-03,0,5019,SQL-first Golang ORM,https://bun.uptrace.dev
@@ -1586,7 +1586,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 395341383,MDEwOlJlcG9zaXRvcnkzOTUzNDEzODM=,jrouwe/JoltPhysics,C++,2021-08-12,0,13229,A multi core friendly rigid body physics and collision detection library. Written in C++. Suitable for games and VR applications. Used by Horizon Forbidden West and Death Stranding 2.,
 395759190,MDEwOlJlcG9zaXRvcnkzOTU3NTkxOTA=,ansible/creator-ee,Shell,2021-08-13,1,120,📦 Container building moved inside ansible-dev-tools projects,https://github.com/ansible/ansible-dev-tools
 396856161,MDEwOlJlcG9zaXRvcnkzOTY4NTYxNjE=,authzed/spicedb,Go,2021-08-16,0,7284,"Open Source, Google Zanzibar-inspired database for scalably storing and querying fine-grained authorization data",https://authzed.com/docs
-396867188,MDEwOlJlcG9zaXRvcnkzOTY4NjcxODg=,ArcadeData/arcadedb,Java,2021-08-16,0,1309,"ArcadeDB Multi-Model Database, one DBMS that supports SQL, Cypher, Gremlin, HTTP/JSON, MongoDB and Redis. ArcadeDB is a conceptual fork of OrientDB, the first Multi-Model DBMS. ArcadeDB supports Vect…",https://arcadedb.com
+396867188,MDEwOlJlcG9zaXRvcnkzOTY4NjcxODg=,ArcadeData/arcadedb,Java,2021-08-16,0,1310,"ArcadeDB Multi-Model Database, one DBMS that supports SQL, Cypher, Gremlin, HTTP/JSON, MongoDB and Redis. ArcadeDB is a conceptual fork of OrientDB, the first Multi-Model DBMS. ArcadeDB supports Vect…",https://arcadedb.com
 400501136,MDEwOlJlcG9zaXRvcnk0MDA1MDExMzY=,google-deepmind/mujoco,C++,2021-08-27,0,19061,Multi-Joint dynamics with Contact. A general purpose physics simulator.,https://mujoco.org
 400559794,MDEwOlJlcG9zaXRvcnk0MDA1NTk3OTQ=,digital-credential-frameworks/credo-ts-ext,TypeScript,2021-08-27,0,34,Extension libraries for Credo,https://credo.js.org
 400984450,MDEwOlJlcG9zaXRvcnk0MDA5ODQ0NTA=,kuaifan/dootask,PHP,2021-08-29,0,5644,DooTask是一款开源在线项目任务管理工具，提供各类文档协作工具、在线思维导图、在线流程图、项目管理、任务分发、即时IM，文件管理等工具；同时消息功能使用非对称加密技术让你的沟通更安全。,https://www.dootask.com
@@ -1640,7 +1640,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 449649595,R_kgDOGs0buw,pingcap/ossinsight,TypeScript,2022-01-19,1,2544,"Archived. OSSInsight shut down on December 4, 2026. Its dataset of 12+ billion GitHub events (up to Nov 30, 2026) is free to download at https://ossinsight.io/data",https://ossinsight.io/data
 450344064,R_kgDOGte0gA,alibaba/browser-extension-kit,TypeScript,2022-01-21,0,120,,
 450811921,R_kgDOGt7YEQ,Textualize/rich-cli,Python,2022-01-22,0,3783,Rich-cli is a command line toolbox for fancy output in the terminal,https://www.textualize.io
-451416687,R_kgDOGugSbw,bliporg/blip,Go,2022-01-24,0,291,Blip is a cross-platform fully scriptable game engine and distribution platform.,https://blip.game
+451416687,R_kgDOGugSbw,bliporg/blip,Go,2022-01-24,0,292,Blip is a cross-platform fully scriptable game engine and distribution platform.,https://blip.game
 451691984,R_kgDOGuxF0A,salesforce/BLIP,Jupyter Notebook,2022-01-25,1,5696,PyTorch code for BLIP: Bootstrapping Language-Image Pre-training for Unified Vision-Language Understanding and Generation,
 452028572,R_kgDOGvFonA,lens-protocol/core,Solidity,2022-01-25,0,2836,The Lens Protocol,https://lens.xyz/
 452221115,R_kgDOGvRYuw,dlt-hub/dlt,Python,2022-01-26,0,6227,data load tool (dlt) is an open source Python library that makes data loading easy 🛠️,https://dlthub.com/docs
@@ -1651,7 +1651,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 457094918,R_kgDOGz63Bg,hyperledger-iroha/iroha-docs,TypeScript,2022-02-08,0,7,,https://docs.iroha.tech/
 458588993,R_kgDOG1WDQQ,nebuly-ai/optimate,Python,2022-02-12,0,8324,A collection of libraries to optimise AI model performances,https://www.nebuly.com/
 459627617,R_kgDOG2VcYQ,Linen-dev/linen.dev,TypeScript,2022-02-15,0,2774,Lightweight Google-searchable Slack alternative for Communities,https://Linen.dev
-461335313,R_kgDOG39rEQ,alpacahq/alpaca-py,Python,2022-02-19,0,1634,The Official Python SDK for Alpaca API,https://alpaca.markets/sdks/python/getting_started.html
+461335313,R_kgDOG39rEQ,alpacahq/alpaca-py,Python,2022-02-19,0,1635,The Official Python SDK for Alpaca API,https://alpaca.markets/sdks/python/getting_started.html
 462597790,R_kgDOG5Kung,aptos-labs/aptos-core,Rust,2022-02-23,0,6437,Aptos is a layer 1 blockchain built to support the widespread use of blockchain through better technology and user experience.,https://aptosnetwork.com/
 463337778,R_kgDOG535Mg,alembics/disco-diffusion,Jupyter Notebook,2022-02-24,0,7377,,
 463628495,R_kgDOG6Jozw,pytorch/executorch,Python,2022-02-25,0,5232,"On-device AI across mobile, embedded and edge for PyTorch",https://executorch.ai
@@ -1971,7 +1971,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 701547123,R_kgDOKdDCcw,open-webui/open-webui,Svelte,2023-10-06,0,161365,"User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",https://openwebui.com
 702880644,R_kgDOKeUbhA,ggozad/oterm,Python,2023-10-10,0,2450,the terminal client for LLMs,https://ggozad.github.io/oterm/
 703411624,R_kgDOKe01qA,letta-ai/letta,,2023-10-11,0,25759,Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.,https://docs.letta.com/
-705527070,R_kgDOKg19Hg,gimlet-io/capacitor,TypeScript,2023-10-16,0,1203,A general purpose UI for FluxCD.,https://gimlet.io/capacitor-next
+705527070,R_kgDOKg19Hg,gimlet-io/capacitor,TypeScript,2023-10-16,0,1202,A general purpose UI for FluxCD.,https://gimlet.io/capacitor-next
 707441527,R_kgDOKiqzdw,livekit/agents,Python,2023-10-19,0,15624,A framework for building realtime voice AI agents 🤖🎙️📹,https://docs.livekit.io/agents
 707869465,R_kgDOKjE7GQ,meta-pytorch/torchtune,Python,2023-10-20,0,5839,PyTorch native post-training library,https://pytorch.org/torchtune/main/
 709026806,R_kgDOKkLj9g,TonicAI/tonic_validate,Python,2023-10-23,0,326,Metrics to evaluate the quality of responses of your Retrieval Augmented Generation (RAG) applications.,https://docs.tonic.ai/validate/
@@ -1993,7 +1993,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 740316987,R_kgDOLCBXOw,microsoft/UFO,Python,2024-01-08,0,10255,UFO³: Weaving the Digital Agent Galaxy,https://microsoft.github.io/UFO/
 741989385,R_kgDOLDncCQ,neo4j-labs/llm-graph-builder,Jupyter Notebook,2024-01-11,0,5346,Neo4j graph construction from unstructured data using LLMs,https://llm-graph-builder.neo4jlabs.com/
 743116659,R_kgDOLEsPcw,lllyasviel/stable-diffusion-webui-forge,Python,2024-01-14,0,13215,,
-744915488,R_kgDOLGaCIA,linagora/twake-workplace,,2024-01-18,0,206,Twake Workplace : the open-source digital workplace,https://twake.app
+744915488,R_kgDOLGaCIA,linagora/twake-workplace,,2024-01-18,0,207,Twake Workplace : the open-source digital workplace,https://twake.app
 747319327,R_kgDOLIswHw,openlit/openlit,TypeScript,2024-01-23,0,3165,"Open-source intelligence layer for AI ROI: OpenTelemetry-native AI agent & LLM observability with evals, guardrails, prompt management, cost & GPU monitoring. Self-host free.",https://openlit.io
 747508951,R_kgDOLI4U1w,MinorJerry/WebVoyager,Python,2024-01-24,0,1131,"Code for ""WebVoyager: WebVoyager: Building an End-to-End Web Agent with Large Multimodal Models""",
 748393188,R_kgDOLJuS5A,Stability-AI/StableCascade,Jupyter Notebook,2024-01-25,0,6506,Official Code for Stable Cascade,
@@ -2014,7 +2014,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 778431525,R_kgDOLmXsJQ,microsoft/graphrag,Python,2024-03-27,0,37135,A modular graph-based Retrieval-Augmented Generation (RAG) system,https://microsoft.github.io/graphrag/
 778451910,R_kgDOLmY7xg,Azure-Samples/graphrag-accelerator,Python,2024-03-27,1,2406,One-click deploy of a Knowledge Graph powered RAG (GraphRAG) in Azure,https://github.com/microsoft/graphrag
 780737106,R_kgDOLokaUg,SWE-agent/SWE-agent,Python,2024-04-02,0,21004,"SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024]",https://swe-agent.com
-785334631,R_kgDOLs9BZw,msoedov/agentic_security,Python,2024-04-11,0,2077,Agentic LLM Vulnerability Scanner / AI red teaming kit 🧪,https://agentic-security.vercel.app
+785334631,R_kgDOLs9BZw,msoedov/agentic_security,Python,2024-04-11,0,2078,Agentic LLM Vulnerability Scanner / AI red teaming kit 🧪,https://agentic-security.vercel.app
 790713784,R_kgDOLyFVuA,pydantic/logfire,Python,2024-04-23,0,4603,AI observability platform for production LLM and agent systems.,https://pydantic.dev/logfire/
 792782899,R_kgDOL0DoMw,tomasonjo/diffbot-kg-chatbot,Jupyter Notebook,2024-04-27,0,198,Knowledge graph construction and RAG demo using Diffbot and Neo4j,
 793454852,R_kgDOL0spBA,ragapp/ragapp,TypeScript,2024-04-29,1,4432,The easiest way to use Agentic RAG in any enterprise,
@@ -2080,7 +2080,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 898968194,R_kgDONZUqgg,huggingface/smolagents,Python,2024-12-05,0,30871,🤗 smolagents: a barebones library for agents that think in code.,https://huggingface.co/docs/smolagents
 899166104,R_kgDONZgvmA,justjoehere/mcp_gradio_client,Python,2024-12-05,0,68,This is a proof of concept repo on how to create a gradio UI using the Model Context Protocol Client Python SDK.,
 899179080,R_kgDONZhiSA,3choff/mcp-chatbot,Python,2024-12-05,0,251,A simple CLI chatbot that demonstrates the integration of the Model Context Protocol (MCP).,
-900152988,R_kgDONac-nA,nottelabs/notte,Python,2024-12-08,0,2134,Cloud browser infrastructure and web automation platform for your AI and coding agents,https://console.notte.cc
+900152988,R_kgDONac-nA,nottelabs/notte,Python,2024-12-08,0,2136,Cloud browser infrastructure and web automation platform for your AI and coding agents,https://console.notte.cc
 900207021,R_kgDONagRrQ,daodao97/chatmcp,Dart,2024-12-08,0,2223,ChatMCP is an AI chat client implementing the Model Context Protocol (MCP).,https://daodao97.github.io/chatmcp/
 900381647,R_kgDONaq7zw,mark3labs/mcphost,Go,2024-12-08,1,1588,A CLI host application that enables Large Language Models (LLMs) to interact with external tools through the Model Context Protocol (MCP).,
 902159994,R_kgDONcXeeg,tony-nexartis/anthropic_mcp_hackathon_sse_client,Python,2024-12-12,0,3,,
@@ -2322,7 +2322,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 976302318,R_kgDOOjEw7g,zinja-coder/zin-mcp-client,Python,2025-05-01,1,105,"MCP Client which serves as bridge between mcp servers and local LLMs running on Ollama, Created for MCP Servers Developed by Me, However other MCP Servers may run as well",
 976672510,R_kgDOOjbW_g,waldzellai/adk-typescript,TypeScript,2025-05-02,0,77,TypeScript port of Google's Agent Development Kit from Python. #TSinAI #glassBeadFriday,
 978236265,R_kgDOOk6zaQ,google/adk-java,Java,2025-05-05,0,1810,"An open-source, code-first Java toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control.",https://google.github.io/adk-docs/
-978236290,R_kgDOOk6zgg,google/adk-web,TypeScript,2025-05-05,0,1087,Agent Development Kit Web (adk web) is the built-in developer UI that is integrated with Agent Development Kit for easier agent development and debugging.,https://google.github.io/adk-docs/
+978236290,R_kgDOOk6zgg,google/adk-web,TypeScript,2025-05-05,0,1089,"One visual workspace across your agent fleet and lifecycle to build, evaluate, deploy, and monitor ADK agents on Google Cloud.",https://adk.dev
 978875019,R_kgDOOlhyiw,autometa-dev/whatsapp-mcp-voice-agent,Python,2025-05-06,0,23,,
 979886407,R_kgDOOmfhRw,IBM/mcp-context-forge,Python,2025-05-08,0,5026,"An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, or REST/gRPC APIs, exposing a unified endpoint with centralized discovery, guardrails and management. Optimizes Agent & Tool cal…",https://ibm.github.io/mcp-context-forge/
 979917251,R_kgDOOmhZww,qu3ai/qu3-app,Python,2025-05-08,0,39,Quantum-proof MCP Server and Client Interactions,
@@ -2396,7 +2396,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1065205169,R_kgDOP329sQ,isekOS/awesome-a2a-agents,,2025-09-27,0,32,"Awesome A2A Agents is a curated list of tools, frameworks, and projects built on the Agent-to-Agent (A2A) communication protocol. It aims to showcase interoperable agent systems, share best practices…",
 1072183268,R_kgDOP-g35A,raphaelmansuy/adk_training,Python,2025-10-08,0,109,"Google ADK Training Hub: Build Production-Ready Google AI Agents in Days, Not Months 🚀 The only comprehensive Google ADK training with 34 hands-on tutorials, working code examples, and production dep…",https://raphaelmansuy.github.io/adk_training/
 1076419320,R_kgDOQCja-A,phoenix-tui/phoenix,Go,2025-10-14,0,48,"High-performance TUI framework for Go with DDD + Rich model inspired architecture, perfect Unicode, and Elm-inspired design. Modern alternative to Bubbletea/Lipgloss.",
-1101714630,R_kgDOQarUxg,smg-project/smg,Rust,2025-11-22,0,781,"Engine-agnostic LLM gateway in Rust. Full OpenAI & Anthropic API compatibility across vLLM, TRT-LLM, TokenSpeed, SGLang, OpenAI, Gemini & more. Industry-first gRPC pipeline, KV cache-aware routing, c…",https://lightseek.org/smg
+1101714630,R_kgDOQarUxg,smg-project/smg,Rust,2025-11-22,0,782,"Engine-agnostic LLM gateway in Rust. Full OpenAI & Anthropic API compatibility across vLLM, TRT-LLM, TokenSpeed, SGLang, OpenAI, Gemini & more. Industry-first gRPC pipeline, KV cache-aware routing, c…",https://lightseek.org/smg
 1107108345,R_kgDOQf0h-Q,cpp-agan-team/a2a-cpp-sdk,C++,2025-11-30,0,66,"a2a-cpp-sdk is a lightweight, high-performance C++ SDK implementing the A2A (Agent/App-to-Agent/App) protocol for secure, efficient peer-to-peer communication. Ideal for microservices, IoT edge devic…",
 1109510791,R_kgDOQiHKhw,Fast-Editor/Lynkr,JavaScript,2025-12-03,0,648,"Streamline your workflow with Lynkr, a CLI tool that acts as an HTTP proxy for efficient code interactions using Claude Code CLI.",http://lynkrhq.com/
 1117874204,R_kgDOQqFoHA,ChesterGoodiny/luci-theme-proton2025,JavaScript,2025-12-17,0,442,Proton2025 - Modern LuCI theme for OpenWrt with a clean UI and improved usability.,
