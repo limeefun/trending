@@ -34,7 +34,7 @@ item,repo_id,created,points,comments,title
 50865651,1473242803,2026-12-12,103,41,"Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch"
 50865776,1493585701,2026-12-12,31,10,Show HN: Offidia – Offline Notion alternative in a single HTML file
 50866006,1425445320,2026-12-12,121,40,Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon
-50867196,1191871839,2026-12-12,417,86,TableTop-Beamer: Atmospheric projection mapping for tabletop board games
+50867196,1191871839,2026-12-12,417,88,TableTop-Beamer: Atmospheric projection mapping for tabletop board games
 50867299,1491103699,2026-12-12,12,0,"Show HN: Loop, a Kubernetes-native agentic offensive framework"
 50867446,1491986409,2026-12-12,5,1,RubyOS: A small x86-64 operating system written in Ruby with a graphical desktop
 50868134,1493840950,2026-12-12,137,53,Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus
@@ -99,13 +99,13 @@ item,repo_id,created,points,comments,title
 50912380,1494638898,2026-12-15,5,0,(Claimed) Polynomial Binary Field + Subexponential EC Discrete Logarithm
 50913035,1494638898,2026-12-16,7,1,A deterministic subexponential algorithm for elliptic curve discrete logarithms
 50913424,1498097530,2026-12-16,5,0,Open Source GPT Skydive
-50914594,1494638898,2026-12-16,303,144,Elliptic Curve Discrete Logarithms in L[1/2] Time
+50914594,1494638898,2026-12-16,304,144,Elliptic Curve Discrete Logarithms in L[1/2] Time
 50916115,1294800155,2026-12-16,1,0,Vigilo: Cert-EU's open-source AI penetration testing too
 50917485,1432527622,2026-12-16,2,0,Outside Reproduction Wanted
 50917553,937253475,2026-12-16,2,0,Claude Code bug causing reduced usage limits
 50917892,1494638898,2026-12-16,1,0,Elliptic Curve Discrete Logarithms in L[1/2] Time [pdf]
 50918980,1490772976,2026-12-16,2,1,Sakana Code
-50919657,1498744688,2026-12-16,25,5,Solution for Noita's eye messages puzzle
+50919657,1498744688,2026-12-16,51,7,Solution for Noita's eye messages puzzle
 50920344,1181952751,2026-12-16,6,0,Show HN: Git Graph Plus – An Actively Maintained Alternative to Git Graph
 50920696,1497746849,2026-12-16,2,0,Brainfuck-inside: a CPU instruction for running Brainfuck
 50920817,1169269856,2026-12-16,1,0,Show HN: Compile bash scripts to self contained obfuscated executables
@@ -124,12 +124,12 @@ item,repo_id,created,points,comments,title
 50934635,1497842155,2026-12-17,2,0,"Nocamera: Read object color using MacBook's True Tone sensor, camera off"
 50935767,1440041279,2026-12-17,2,0,Show HN: Thencee: A multiplayer interface for team and agent context
 50935770,1476828520,2026-12-17,1,0,LastPNG: a Rust PNG encoder 22x faster than libpng with smaller output
-50936130,1903522,2026-12-17,253,114,CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection
+50936130,1903522,2026-12-17,256,115,CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection
 50936229,1903522,2026-12-17,2,0,CVE-2026-151113: PHP Apache module use-after-free during internal redirects
 50940680,1469826607,2026-12-17,2,1,Show HN: Coffeehouse – Chat rooms for your team's coding agents
 50940685,1481230721,2026-12-17,2,0,Really?
 50946799,1234440702,2026-12-18,2,0,Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama
-50947359,1500150563,2026-12-18,273,122,Open-source ~30 MB Go alternative to OpenAI Skydive
+50947359,1500150563,2026-12-18,286,122,Open-source ~30 MB Go alternative to OpenAI Skydive
 50948060,1442163746,2026-12-18,3,0,"Show HN: Luna, a local open-source alternative to OpusClip with FFmpeg"
 50948095,1486124057,2026-12-18,1,0,RustJX: Rust framework for server-rendered React and deploy a single executable
 50949503,1497227006,2026-12-18,2,0,"Freefall: Native Linux, Windows, and Android Client for OpenAI Skydive"
@@ -140,5 +140,5 @@ item,repo_id,created,points,comments,title
 50953800,1171874144,2026-12-18,1,0,Stabileo: Structural Analysis and Design OSS
 50954306,1135339607,2026-12-18,3,0,"Sparkle: A type-safe, formally verifiable HDL compiler in Lean 4"
 50956385,1398732423,2026-12-18,1,0,Show HN: Rewind – A deterministic VM finding bugs and replaying execution
-50956973,1460095534,2026-12-18,2,0,Show HN: Single-file offline HTML tool to watermark and redact ID card scans
+50956973,1460095534,2026-12-18,3,0,Show HN: Single-file offline HTML tool to watermark and redact ID card scans
 50958797,1496357476,2026-12-18,2,0,Show HN: Rustyard – An app store for software written in Rust
