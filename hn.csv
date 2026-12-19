@@ -64,7 +64,7 @@ item,repo_id,created,points,comments,title
 50888667,1405676217,2026-12-14,3,0,Show HN: An inference control plane for Kubernetes
 50889337,1465630265,2026-12-14,34,4,Show HN: An open-source linter for SKILL.md where every rule quotes the docs
 50889664,1491936758,2026-12-14,10,2,Show HN: ttsort – fastest constant-time SIMD sort
-50890071,1487530894,2026-12-14,65,21,Rails-formal: TLA+ models of concurrent designs in Ruby on Rails
+50890071,1487530894,2026-12-14,66,21,Rails-formal: TLA+ models of concurrent designs in Ruby on Rails
 50890089,1471579079,2026-12-14,4,1,"Cross-platform, cross-device vram sharing for LLMs"
 50890109,1494263296,2026-12-14,37,2,OXIL: Cold-resuming 1M-token LLM context in 24s on a 64GB M1 Max
 50890206,1445351907,2026-12-14,56,3,Show HN: TabRetake – Re-record app demos from JSON using Playwright and FFmpeg
@@ -99,7 +99,7 @@ item,repo_id,created,points,comments,title
 50912380,1494638898,2026-12-15,5,0,(Claimed) Polynomial Binary Field + Subexponential EC Discrete Logarithm
 50913035,1494638898,2026-12-16,7,1,A deterministic subexponential algorithm for elliptic curve discrete logarithms
 50913424,1498097530,2026-12-16,5,0,Open Source GPT Skydive
-50914594,1494638898,2026-12-16,307,149,Elliptic Curve Discrete Logarithms in L[1/2] Time
+50914594,1494638898,2026-12-16,308,149,Elliptic Curve Discrete Logarithms in L[1/2] Time
 50916115,1294800155,2026-12-16,1,0,Vigilo: Cert-EU's open-source AI penetration testing too
 50917485,1432527622,2026-12-16,2,0,Outside Reproduction Wanted
 50917553,937253475,2026-12-16,2,0,Claude Code bug causing reduced usage limits
@@ -129,7 +129,7 @@ item,repo_id,created,points,comments,title
 50940680,1469826607,2026-12-17,2,1,Show HN: Coffeehouse – Chat rooms for your team's coding agents
 50940685,1481230721,2026-12-17,2,0,Really?
 50946799,1234440702,2026-12-18,2,0,Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama
-50947359,1500150563,2026-12-18,292,123,Open-source ~30 MB Go alternative to OpenAI Skydive
+50947359,1500150563,2026-12-18,293,124,Open-source ~30 MB Go alternative to OpenAI Skydive
 50948060,1442163746,2026-12-18,3,0,"Show HN: Luna, a local open-source alternative to OpusClip with FFmpeg"
 50948095,1486124057,2026-12-18,1,0,RustJX: Rust framework for server-rendered React and deploy a single executable
 50949503,1497227006,2026-12-18,2,0,"Freefall: Native Linux, Windows, and Android Client for OpenAI Skydive"
@@ -142,3 +142,4 @@ item,repo_id,created,points,comments,title
 50956385,1398732423,2026-12-18,1,0,Show HN: Rewind – A deterministic VM finding bugs and replaying execution
 50956973,1460095534,2026-12-18,5,0,Show HN: Single-file offline HTML tool to watermark and redact ID card scans
 50958797,1496357476,2026-12-18,2,0,Show HN: Rustyard – An app store for software written in Rust
+50970217,1434082742,2026-12-19,1,0,Formally Verified TypeScript
