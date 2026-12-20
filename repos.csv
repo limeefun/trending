@@ -22299,7 +22299,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1309158860,R_kgDOTggtzA,backenly/backenly,TypeScript,2026-07-22,0,105,"Autonomous backend platform. Your coding agent builds it over MCP, Backenly keeps it running: Postgres, REST APIs, auth, storage, realtime, and functions, with every change governed, verified, and re…",https://backenly.com
 1309209446,R_kgDOTgjzZg,daimon3332/Outlook-Oauth-GetToken,Python,2026-07-22,0,133,A standalone OAuth2 refresh_token retrieval tool for existing Outlook / Hotmail accounts. 面向已有 Outlook / Hotmail 账号的独立 OAuth2 refresh_token 获取工具,
 1309257710,R_kgDOTgmv7g,DeliciousMeatPop/VRCD,TypeScript,2026-07-22,0,215,A Multi-OS Sideloader for Android / Quest Devices,
-1309274712,R_kgDOTgnyWA,techlinn/MemPE,Rust,2026-07-22,0,207,Windows PE memory dumper and rebuilder for loaded and manually mapped EXEs and DLLs,
+1309274712,R_kgDOTgnyWA,techlinn/MemPE,Rust,2026-07-22,0,208,Windows PE memory dumper and rebuilder for loaded and manually mapped EXEs and DLLs,
 1309276245,R_kgDOTgn4VQ,andreypudov/core-eq,Swift,2026-07-22,0,230,System-wide equalizer for macOS,
 1309313342,R_kgDOTgqJPg,dubrovskiy-yevhen-stakelogic/vice-city-vr,C++,2026-07-22,0,198,DX12 Vice City with VR support,https://discord.gg/zxdZxJdKp
 1309341321,R_kgDOTgr2iQ,WenXiaoWendy/galatea-garden-wake-bridge,TypeScript,2026-07-22,0,340,独立的 Galatea Garden 智能体唤醒桥：订阅 Garden SSE 事件，并通过可替换的 Runtime Adapter 将消息注入 Codex、Claude Code 等 Agent Runtime。,
@@ -30826,7 +30826,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1400657981,R_kgDOU3xYPQ,wespreadjam/aeo-resources,,2026-10-01,0,235,the best aeo resources for 2026,
 1400665524,R_kgDOU3x1tA,Mistgate/mistgate,Go,2026-10-01,0,354,"Beta. Self-hosted VPN panel for family, friends or a small team: Hysteria2, VLESS REALITY, AmneziaWG and TrustTunnel, one link per person. Add servers from the browser over SSH; one TCP 443 for sever…",https://mistgate.app/
 1400696268,R_kgDOU3ztzA,SalesforceAIResearch/BLIP-3D,Python,2026-10-01,0,242,,
-1400698349,R_kgDOU3z17Q,kamgurgul/mib2q-carplay,C,2026-10-01,0,187,CarPlay and Android Auto on the Audi Virtual Cockpit for MHI2Q,
+1400698349,R_kgDOU3z17Q,kamgurgul/mib2q-carplay,C,2026-10-01,0,188,CarPlay and Android Auto on the Audi Virtual Cockpit for MHI2Q,
 1400699058,R_kgDOU3z4sg,AquaPlayIPTV/aquaplay-samsung,,2026-10-01,0,61,AquaPlay IPTV for Samsung Smart TVs: free releases to install with Apps2Samsung,https://aquaplayiptv.github.io/samsung.html
 1400715976,R_kgDOU306yA,mihailkotovski/DynamicIsland,C#,2026-10-01,0,74,,
 1400717032,R_kgDOU30-6A,amitray007/headroom,TypeScript,2026-10-01,0,90,"Self-hosted dashboard for all your AI plans. Track limits, resets and spend across Claude, Codex, Cursor, Copilot, Grok and more.",https://headroom.theblank.club
@@ -32078,7 +32078,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1405757769,R_kgDOU8opSQ,MoHadiShibli/Control4Free,HTML,2026-10-05,0,87,"Use your phone or PC as a PS4 Virtual DualShock everywhere: The menus, and in every game. A GoldHEN payload with up to four virtual DualShock 4 controllers.",
 1405759303,R_kgDOU8ovRw,diegobarbosaa/OmniPad-PS5,C,2026-10-05,0,102,Universal controller engine & Web Dashboard for PlayStation 5 (FW 7.00 - 13.60),
 1405777431,R_kgDOU8p2Fw,Nour-Br/polymarket-trading-bot-course,,2026-10-05,0,154,polymarket trading bot course polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymarket trading bot polymark…,https://ohioismquant.vip/
-1405784388,R_kgDOU8qRRA,1Than499/CopyBox,Rust,2026-10-05,0,180,,
+1405784388,R_kgDOU8qRRA,1Than499/CopyBox,Rust,2026-10-05,0,181,,
 1405785578,R_kgDOU8qV6g,h100envy/gem-search,Python,2026-10-05,0,241,"Rainbow spider that X-rays memecoins: bundles, linked wallets, dev history. Scanner, Telegram bot, live Bundle Index.",https://gemsearch.fun
 1405788597,R_kgDOU8qhtQ,over825hp/wowcraft,Rust,2026-10-05,0,81,Minecraft played inside World of Warcraft 1.12,
 1405815258,R_kgDOU8sJ2g,Yang-huai406/Codex-Whale-Public,JavaScript,2026-10-05,0,91,Codex 桌面小鲸鱼：API 余额与用量观察、角色音效、桌面跟随，保留上游与 macOS 贡献及开发历史。,
@@ -35785,7 +35785,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1425031064,R_kgDOVPA_mA,feice11/mochi-compose,Kotlin,2026-10-19,0,206,"Jetpack Compose components with iOS-style motion, G2 continuous corners and an AGSL liquid glass.",
 1425037321,R_kgDOVPBYCQ,VictorTran1023/android-tv-toolkit,Java,2026-10-19,0,96,"品牌无关的 Android TV 调试与调优工具箱：ADB 授权、分品牌侧载、去广告、状态 HUD、回归测试 | Brand-agnostic Android TV toolkit: ADB auth, per-brand sideloading, debloat, status HUD, regression tests",
 1425040207,R_kgDOVPBjTw,opentac/opentac,Python,2026-10-19,0,115,"OpenTac: open tools to design, fabricate, read and simulate flex-PCB tactile skins that sense normal and shear force, for any robot surface.",
-1425040292,R_kgDOVPBjpA,ILikeVideo/HongGuoTV,,2026-10-19,0,179,红果TV：免费的 Android 电视短剧与漫剧客户端，支持可选登录、账号片单同步、点赞收藏、评论、彩色弹幕、全库搜索与遥控器操作。,https://hongguotv.curatedlifefinds.com/
+1425040292,R_kgDOVPBjpA,ILikeVideo/HongGuoTV,,2026-10-19,0,180,红果TV：免费的 Android 电视短剧与漫剧客户端，支持可选登录、账号片单同步、点赞收藏、评论、彩色弹幕、全库搜索与遥控器操作。,https://hongguotv.curatedlifefinds.com/
 1425042323,R_kgDOVPBrkw,ShallowElec/MossStudio,TypeScript,2026-10-19,0,123,MOSS-Image Desktop Workstation: Generate images from a single prompt · Visual layout canvas · Built-in inference engine,
 1425042762,R_kgDOVPBtSg,du-du-wang/silicon-canvas,Python,2026-10-19,0,77,"Help AI create clear, beautiful, and consistent chip visuals—from architecture diagrams and dataflows to polished product renders.",https://du-du-wang.github.io/silicon-canvas/
 1425043515,R_kgDOVPBwOw,smm2recomp/smm2recomp,C,2026-10-19,0,345,Super Mario Maker 2 Recomp,
@@ -36141,7 +36141,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1427045920,R_kgDOVQ7-IA,hcllmsx/proxy-aiapp,C++,2026-10-20,0,85,一键脚本：让Gemini桌面版、Antigravity与Claude等，均在不开启tun模式的情况下正常联网使用。,
 1427057964,R_kgDOVQ8tLA,HalfVulpes/Deepinfer-SM80,Python,2026-10-20,0,244,Deepinfer inspired implemetation on SM80 Ampere architecture. Deepest respect for DeepSeek opensource this work!,
 1427064146,R_kgDOVQ9FUg,wangshaojie/LibreTV-App,TypeScript,2026-10-20,0,269,基于 LibreTV 的非官方跨平台客户端。Windows 免安装版与 Android 版「静观 TV」均已发布。,
-1427067642,R_kgDOVQ9S-g,KuchiSofts/vlc-redesign,C,2026-10-20,0,186,"VLC Media Player Redesign (unofficial): VLC 4 with the interface designed by Juxtopposed (CC BY 4.0), for Windows, Linux, macOS and Android, and Juxto Media Player for Samsung TVs. The real VLC engin…",https://kuchisofts.github.io/vlc-redesign/
+1427067642,R_kgDOVQ9S-g,KuchiSofts/vlc-redesign,C,2026-10-20,0,187,"VLC Media Player Redesign (unofficial): VLC 4 with the interface designed by Juxtopposed (CC BY 4.0), for Windows, Linux, macOS and Android, and Juxto Media Player for Samsung TVs. The real VLC engin…",https://kuchisofts.github.io/vlc-redesign/
 1427069778,R_kgDOVQ9bUg,InariNGT-Ofiicial/dsh-bili-humanism,JavaScript,2026-10-20,0,290,用多彩的人类世界，训练 DSH 的人格：默认积累信笺反思于专用 human-world.md；允许通过 DSH 与外部插件接驳。历史、收藏、点赞与投币独立默认关闭；本项目不提供评论接口。,
 1427070072,R_kgDOVQ9ceA,flemuh/radar-public-sector,Python,2026-10-20,0,118,"Python/FastAPI application for monitoring Brazilian public-sector IT opportunities, with automated data collection, job filters, and official-source tracking.",
 1427071305,R_kgDOVQ9hSQ,danieledjang1-jpg/PORTECH,CSS,2026-10-20,0,113,A team first work as a software Developer,
@@ -40395,7 +40395,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1450951045,R_kgDOVnvBhQ,Fafnir-P/Visual-Programming_VPP,Python,2026-11-09,0,103,,
 1450953231,R_kgDOVnvKDw,bvvst/intern,,2026-11-09,0,299,"a fully rounded, variable weight variant of Inter",
 1450955316,R_kgDOVnvSNA,KCFindstr/hagemi-pet-agy,JavaScript,2026-11-09,0,126,,
-1450955622,R_kgDOVnvTZg,yqing004-boop/magpie-android,Java,2026-11-09,0,187,magpie手机端 非官方 magpie Android 客户端：无需 Root 在手机上运行本地 AI 网关，支持 App 内更新内核、局域网共享与 Material 3 界面,https://www.coolapk.com/feed/74971201?s=NTU4MTYyYTQxOTEwNDdnNmFmMzNlZWF6a1665
+1450955622,R_kgDOVnvTZg,yqing004-boop/magpie-android,Java,2026-11-09,0,188,magpie手机端 非官方 magpie Android 客户端：无需 Root 在手机上运行本地 AI 网关，支持 App 内更新内核、局域网共享与 Material 3 界面,https://www.coolapk.com/feed/74971201?s=NTU4MTYyYTQxOTEwNDdnNmFmMzNlZWF6a1665
 1450959184,R_kgDOVnvhUA,STS78721/MKW-THWOMP,C,2026-11-09,0,163,"Mario Kart World (Switch 2) running natively on Windows PC: a static recompilation, not an emulator. Races at 60 fps, a Switch-2-style settings menu and a one-step Setup. Built on mkw-recomp. No game…",https://github.com/STS78721/MKW-THWOMP/releases/latest
 1450967846,R_kgDOVnwDJg,OpenRaiser/EduGraph,JavaScript,2026-11-09,0,129,🕸️ EduGraph: A Data Infrastructure Connecting Curriculum Knowledge and Learner Evidence for Teaching Agents,https://openraiser.github.io/EduGraph/
 1450972722,R_kgDOVnwWMg,geekfujiwara/powerpoint-agent-skills,PowerShell,2026-11-09,0,51,Geek's frequently used skills for a more productive Copilot in PowerPoint agent mode. 日本語 / English.,
@@ -45933,7 +45933,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1487388348,R_kgDOWKe-vA,jordan-gibbs/prosode,Python,2026-12-07,0,101,"Open-source AI humanizer and writing-style LoRA trainer (pre-RLHF Qwen3.5-9B-Base, 8GB GPU llama.cpp + MCP) for Claude, ChatGPT & Codex. Passes Pangram 4.1.",https://prosode.dev
 1487391426,R_kgDOWKfKwg,systms-ai/ComfyUI-SYSTMS-Pose,Python,2026-12-07,0,243,"Modular Sapiens2 facial pose rig, keypose interpolation, audio-reactive drivers, and 3D head motion nodes for ComfyUI.",
 1487433309,R_kgDOWKhuXQ,Ataraxy-Labs/flint,Rust,2026-12-07,0,79,Faster Rust builds without LLVM. flint runs your normal cargo commands with an LLVM-free backend and a build store every checkout on the machine shares.,
-1487441246,R_kgDOWKiNXg,cmyk-labs/DayMark,HTML,2026-12-07,0,188,"Record your day. See your progress. DayMark brings your work journal, projects, and time tracking together in one lightweight HTML file. Capture daily work, follow project progress, and create weekly…",
+1487441246,R_kgDOWKiNXg,cmyk-labs/DayMark,HTML,2026-12-07,0,189,"Record your day. See your progress. DayMark brings your work journal, projects, and time tracking together in one lightweight HTML file. Capture daily work, follow project progress, and create weekly…",
 1487453834,R_kgDOWKi-ig,servera-build/servera,HTML,2026-12-07,0,60,"Self-hosted, Railway-like platform: deploy apps and databases on your own servers",https://docs.servera.build/
 1487455895,R_kgDOWKjGlw,bskrobek/spoofoogle,Python,2026-12-07,0,134,"Local voice assistant for Google Home Mini Gen1 and Nest Mini Gen2. Native Hey Google, follow-up conversations and timers, local Whisper/Piper, Home Assistant, and Codex CLI, OpenAI or DeepSeek. PL/E…",
 1487459363,R_kgDOWKjUIw,EnamelPotter28/airline-ticket-booking-app-free,Python,2026-12-07,0,51,"Airline Ticket Booking App Free is a travel reservation application designed for searching flight routes, comparing airfares, and managing electronic boarding passes on mobile and desktop devices. Tr…",
