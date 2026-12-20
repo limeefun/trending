@@ -99,13 +99,13 @@ item,repo_id,created,points,comments,title
 50912380,1494638898,2026-12-15,5,0,(Claimed) Polynomial Binary Field + Subexponential EC Discrete Logarithm
 50913035,1494638898,2026-12-16,7,1,A deterministic subexponential algorithm for elliptic curve discrete logarithms
 50913424,1498097530,2026-12-16,5,0,Open Source GPT Skydive
-50914594,1494638898,2026-12-16,310,150,Elliptic Curve Discrete Logarithms in L[1/2] Time
+50914594,1494638898,2026-12-16,311,150,Elliptic Curve Discrete Logarithms in L[1/2] Time
 50916115,1294800155,2026-12-16,1,0,Vigilo: Cert-EU's open-source AI penetration testing too
 50917485,1432527622,2026-12-16,2,0,Outside Reproduction Wanted
 50917553,937253475,2026-12-16,2,0,Claude Code bug causing reduced usage limits
 50917892,1494638898,2026-12-16,1,0,Elliptic Curve Discrete Logarithms in L[1/2] Time [pdf]
 50918980,1490772976,2026-12-16,2,1,Sakana Code
-50919657,1498744688,2026-12-16,68,8,Solution for Noita's eye messages puzzle
+50919657,1498744688,2026-12-16,69,8,Solution for Noita's eye messages puzzle
 50920344,1181952751,2026-12-16,6,0,Show HN: Git Graph Plus – An Actively Maintained Alternative to Git Graph
 50920696,1497746849,2026-12-16,2,0,Brainfuck-inside: a CPU instruction for running Brainfuck
 50920817,1169269856,2026-12-16,1,0,Show HN: Compile bash scripts to self contained obfuscated executables
@@ -124,12 +124,12 @@ item,repo_id,created,points,comments,title
 50934635,1497842155,2026-12-17,2,0,"Nocamera: Read object color using MacBook's True Tone sensor, camera off"
 50935767,1440041279,2026-12-17,2,0,Show HN: Thencee: A multiplayer interface for team and agent context
 50935770,1476828520,2026-12-17,1,0,LastPNG: a Rust PNG encoder 22x faster than libpng with smaller output
-50936130,1903522,2026-12-17,257,115,CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection
+50936130,1903522,2026-12-17,257,116,CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection
 50936229,1903522,2026-12-17,2,0,CVE-2026-151113: PHP Apache module use-after-free during internal redirects
 50940680,1469826607,2026-12-17,2,1,Show HN: Coffeehouse – Chat rooms for your team's coding agents
 50940685,1481230721,2026-12-17,2,0,Really?
 50946799,1234440702,2026-12-18,2,0,Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama
-50947359,1500150563,2026-12-18,297,124,Open-source ~30 MB Go alternative to OpenAI Skydive
+50947359,1500150563,2026-12-18,298,125,Open-source ~30 MB Go alternative to OpenAI Skydive
 50948060,1442163746,2026-12-18,3,0,"Show HN: Luna, a local open-source alternative to OpusClip with FFmpeg"
 50948095,1486124057,2026-12-18,1,0,RustJX: Rust framework for server-rendered React and deploy a single executable
 50949503,1497227006,2026-12-18,3,0,"Freefall: Native Linux, Windows, and Android Client for OpenAI Skydive"
@@ -143,3 +143,6 @@ item,repo_id,created,points,comments,title
 50956973,1460095534,2026-12-18,5,0,Show HN: Single-file offline HTML tool to watermark and redact ID card scans
 50958797,1496357476,2026-12-18,2,0,Show HN: Rustyard – An app store for software written in Rust
 50970217,1434082742,2026-12-19,1,0,Formally Verified TypeScript
+50974980,1402635154,2026-12-20,3,2,Veda v0.1.0 Is Out
+50975226,1491928991,2026-12-20,1,0,Anthropic GDPR Toolkit
+50976432,1169269856,2026-12-20,1,0,Show HN: HimitsuShell – Compile bash scripts to self contained obfuscated binary
