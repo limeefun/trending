@@ -111,11 +111,11 @@ item,repo_id,created,points,comments,title
 50920817,1169269856,2026-12-16,1,0,Show HN: Compile bash scripts to self contained obfuscated executables
 50922152,1479335877,2026-12-16,6,4,Show HN: Takt – Run more coding agents without slowing down your computer
 50922646,1489185904,2026-12-16,4,0,"Show HN: TasteLab, iterative UI design with agents"
-50922922,1499481337,2026-12-16,105,12,LoomNano: Three tiny transformers you can train from scratch
+50922922,1499481337,2026-12-16,106,12,LoomNano: Three tiny transformers you can train from scratch
 50923153,1407326870,2026-12-16,2,1,MeitouClient – Open-source reimplementation of the Kenshi engine
 50924522,1496775186,2026-12-16,3,0,New results on multiple problems in information theory
 50924564,41881900,2026-12-16,2,1,Copilot agent preventing reviews on change with Keep/Undo by defaulting to shell
-50924795,60246359,2026-12-16,55,26,ClickHouse: Add the `KDB` table engine and the `kdb` table function
+50924795,60246359,2026-12-16,56,26,ClickHouse: Add the `KDB` table engine and the `kdb` table function
 50925583,1494638898,2026-12-16,2,0,Machine-checked subexponential algorithm for elliptic curve discrete logarithms
 50925879,1481230721,2026-12-16,6,3,Alien: A fast and verifiable language with batteries included
 50931073,1169269856,2026-12-17,2,0,HimitsuShell: Compile shell scripts to self contained obfuscated executables
@@ -129,7 +129,7 @@ item,repo_id,created,points,comments,title
 50940680,1469826607,2026-12-17,2,1,Show HN: Coffeehouse – Chat rooms for your team's coding agents
 50940685,1481230721,2026-12-17,2,0,Really?
 50946799,1234440702,2026-12-18,2,0,Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama
-50947359,1500150563,2026-12-18,298,125,Open-source ~30 MB Go alternative to OpenAI Skydive
+50947359,1500150563,2026-12-18,299,127,Open-source ~30 MB Go alternative to OpenAI Skydive
 50948060,1442163746,2026-12-18,3,0,"Show HN: Luna, a local open-source alternative to OpusClip with FFmpeg"
 50948095,1486124057,2026-12-18,1,0,RustJX: Rust framework for server-rendered React and deploy a single executable
 50949503,1497227006,2026-12-18,3,0,"Freefall: Native Linux, Windows, and Android Client for OpenAI Skydive"
@@ -146,3 +146,6 @@ item,repo_id,created,points,comments,title
 50974980,1402635154,2026-12-20,3,2,Veda v0.1.0 Is Out
 50975226,1491928991,2026-12-20,1,0,Anthropic GDPR Toolkit
 50976432,1169269856,2026-12-20,1,0,Show HN: HimitsuShell – Compile bash scripts to self contained obfuscated binary
+50978031,1469799088,2026-12-20,1,0,"Karkhana – AI agents that state their code's promises, checked by a gate"
+50978216,1396309746,2026-12-20,1,1,Anemll: Qwen4 35B-A3B on iPhone Duo
+50978443,1304407094,2026-12-20,1,0,We checked the token-savings claims in 52 submissions to an AI cost list
