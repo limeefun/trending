@@ -129,7 +129,7 @@ item,repo_id,created,points,comments,title
 50940680,1469826607,2026-12-17,2,1,Show HN: Coffeehouse – Chat rooms for your team's coding agents
 50940685,1481230721,2026-12-17,2,0,Really?
 50946799,1234440702,2026-12-18,2,0,Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama
-50947359,1500150563,2026-12-18,299,128,Open-source ~30 MB Go alternative to OpenAI Skydive
+50947359,1500150563,2026-12-18,301,128,Open-source ~30 MB Go alternative to OpenAI Skydive
 50948060,1442163746,2026-12-18,3,0,"Show HN: Luna, a local open-source alternative to OpusClip with FFmpeg"
 50948095,1486124057,2026-12-18,1,0,RustJX: Rust framework for server-rendered React and deploy a single executable
 50949503,1497227006,2026-12-18,3,0,"Freefall: Native Linux, Windows, and Android Client for OpenAI Skydive"
@@ -151,6 +151,6 @@ item,repo_id,created,points,comments,title
 50978443,1304407094,2026-12-20,2,0,We checked the token-savings claims in 52 submissions to an AI cost list
 50980042,1497367318,2026-12-20,1,1,Disbar: Hide the macOS 27.3 System and App Protection Override Indicator
 50980722,1439210857,2026-12-20,1,0,Reproducible Research on the Voynich Manuscript
-50981439,1420501280,2026-12-20,4,1,Show HN: StableBar – A native macOS menu bar with themes and dynamic profiles
+50981439,1420501280,2026-12-20,5,2,Show HN: StableBar – A native macOS menu bar with themes and dynamic profiles
 50981702,1481229066,2026-12-20,1,0,"NERFAudit: Forensic evaluator of AI nerfing, refusals, session-sticky downgrades"
-50982424,1488074814,2026-12-20,1,0,"slean: A faster, drop-in Lean 4 toolchain that just works"
+50982424,1488074814,2026-12-20,2,0,"slean: A faster, drop-in Lean 4 toolchain that just works"
