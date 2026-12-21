@@ -105,7 +105,7 @@ item,repo_id,created,points,comments,title
 50917553,937253475,2026-12-16,2,0,Claude Code bug causing reduced usage limits
 50917892,1494638898,2026-12-16,1,0,Elliptic Curve Discrete Logarithms in L[1/2] Time [pdf]
 50918980,1490772976,2026-12-16,2,1,Sakana Code
-50919657,1498744688,2026-12-16,69,8,Solution for Noita's eye messages puzzle
+50919657,1498744688,2026-12-16,70,8,Solution for Noita's eye messages puzzle
 50920344,1181952751,2026-12-16,6,0,Show HN: Git Graph Plus – An Actively Maintained Alternative to Git Graph
 50920696,1497746849,2026-12-16,2,0,Brainfuck-inside: a CPU instruction for running Brainfuck
 50920817,1169269856,2026-12-16,1,0,Show HN: Compile bash scripts to self contained obfuscated executables
@@ -120,16 +120,16 @@ item,repo_id,created,points,comments,title
 50925879,1481230721,2026-12-16,6,3,Alien: A fast and verifiable language with batteries included
 50931073,1169269856,2026-12-17,2,0,HimitsuShell: Compile shell scripts to self contained obfuscated executables
 50932006,1499579053,2026-12-17,2,0,Jarvis-arc: ESP32-S3 voice and USB Windows overtake firmware
-50933973,1494263296,2026-12-17,2,0,"OXIL: Hybrid Rust/Metal LLM engine (3.3s 500K cold start, 162 tok/s M1 Max)"
+50933973,1494263296,2026-12-17,2,1,"OXIL: Hybrid Rust/Metal LLM engine (3.3s 500K cold start, 162 tok/s M1 Max)"
 50934635,1497842155,2026-12-17,2,0,"Nocamera: Read object color using MacBook's True Tone sensor, camera off"
 50935767,1440041279,2026-12-17,2,0,Show HN: Thencee: A multiplayer interface for team and agent context
 50935770,1476828520,2026-12-17,1,0,LastPNG: a Rust PNG encoder 22x faster than libpng with smaller output
-50936130,1903522,2026-12-17,257,116,CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection
+50936130,1903522,2026-12-17,258,116,CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection
 50936229,1903522,2026-12-17,2,0,CVE-2026-151113: PHP Apache module use-after-free during internal redirects
 50940680,1469826607,2026-12-17,2,1,Show HN: Coffeehouse – Chat rooms for your team's coding agents
 50940685,1481230721,2026-12-17,2,0,Really?
 50946799,1234440702,2026-12-18,2,0,Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama
-50947359,1500150563,2026-12-18,301,129,Open-source ~30 MB Go alternative to OpenAI Skydive
+50947359,1500150563,2026-12-18,302,129,Open-source ~30 MB Go alternative to OpenAI Skydive
 50948060,1442163746,2026-12-18,3,0,"Show HN: Luna, a local open-source alternative to OpusClip with FFmpeg"
 50948095,1486124057,2026-12-18,1,0,RustJX: Rust framework for server-rendered React and deploy a single executable
 50949503,1497227006,2026-12-18,3,0,"Freefall: Native Linux, Windows, and Android Client for OpenAI Skydive"
@@ -151,8 +151,13 @@ item,repo_id,created,points,comments,title
 50978443,1304407094,2026-12-20,2,0,We checked the token-savings claims in 52 submissions to an AI cost list
 50980042,1497367318,2026-12-20,1,1,Disbar: Hide the macOS 27.3 System and App Protection Override Indicator
 50980722,1439210857,2026-12-20,1,0,Reproducible Research on the Voynich Manuscript
-50981439,1420501280,2026-12-20,5,2,Show HN: StableBar – A native macOS menu bar with themes and dynamic profiles
+50981439,1420501280,2026-12-20,6,5,Show HN: StableBar – A native macOS menu bar with themes and dynamic profiles
 50981702,1481229066,2026-12-20,1,0,"NERFAudit: Forensic evaluator of AI nerfing, refusals, session-sticky downgrades"
-50982424,1488074814,2026-12-20,2,0,"slean: A faster, drop-in Lean 4 toolchain that just works"
+50982424,1488074814,2026-12-20,3,0,"slean: A faster, drop-in Lean 4 toolchain that just works"
 50985920,1433902758,2026-12-21,1,0,Show HN: Friday Code – Orchestrate any coding tool across various machines
 50987782,975734319,2026-12-21,2,1,OpenCode lets AI agents bypass file permissions and calls it a feature request
+50990606,1374079967,2026-12-21,2,1,"Lonewolf 0.4 – A standalone XMPP server in Rust, now with group chat (MUC)"
+50991979,34526884,2026-12-21,1,0,Ant Design's Christmas Easter Egg (2018)
+50993012,1472352664,2026-12-21,13,0,"Install packages from AUR, brew, nixpkgs and more on all distros with nami"
+50993754,1169269856,2026-12-21,1,0,HimitsuShell: Compile bash scripts into self contained executables
+50994313,1321710548,2026-12-21,1,0,"Iyi: A friendly, fast programming language for people and their agents"
