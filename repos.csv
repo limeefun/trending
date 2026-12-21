@@ -20575,7 +20575,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1285663945,R_kgDOTKGsyQ,StarGazerQQD/BiliLiveCut,Python,2026-07-01,0,147,积极推动人工智能科技创新与虚拟主播产业创新深度融合，赋能切片高质量发展,https://stargazerqqd.github.io/BiliLiveCut/
 1285683282,R_kgDOTKH4Ug,Tencent-Hunyuan/HiLS-Attention,Python,2026-07-01,0,155,Official code for HiLS-Attention,
 1285697751,R_kgDOTKIw1w,youngchris29-art/NuvioTV,Shell,2026-07-01,0,107,"Native tvOS (Apple TV) port of NuvioMobile, reusing its shared Kotlin business logic with a new SwiftUI focus-engine frontend",https://nuvio.tv
-1285714293,R_kgDOTKJxdQ,xiaozhuguang/ComfyUI-xiaozhuguang,JavaScript,2026-07-01,0,141,,
+1285714293,R_kgDOTKJxdQ,xiaozhuguang/ComfyUI-xiaozhuguang,JavaScript,2026-07-01,0,142,,
 1285726301,R_kgDOTKKgXQ,yunwuee/AIBOX-public,JavaScript,2026-07-01,0,137,AIBOX · 影视、小说、漫画与音乐聚合客户端 | Android / Windows / Linux / iOS | 自定义内容源、播放阅读、离线下载与插件扩展,https://yunwuee.github.io/AIBOX-public/
 1285726536,R_kgDOTKKhSA,tile-ai/TileFoundry,Python,2026-07-01,0,160,,https://tile-ai.github.io/TileFoundry.github.io/
 1285730719,R_kgDOTKKxnw,defryarhinsa/Add-Mass-Account-AntiGravity-to-9Router,JavaScript,2026-07-01,0,130,,
@@ -23727,7 +23727,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1329985198,R_kgDOT0X2rg,TangGee/aiopsterm,TypeScript,2026-08-10,0,352,"Open-source desktop ops terminal for humans and AI: SSH/bastion, agentless Codex/AI troubleshooting, multi-agent inbox (Claude Code/Codex/Antigravity), IM gateway, K8s & DB AI.",https://aiopsterm.com
 1329993771,R_kgDOT0YYKw,RyderAsKing/PiChamber,TypeScript,2026-08-10,0,211,A Pi-native workspace for coding sessions on desktop. Run agent work. Keep control. Ship from anywhere.,https://pichamber.ryder.pro
 1330005206,R_kgDOT0ZE1g,ZinkLu/Orca-Orchestration,TypeScript,2026-08-10,0,151,,
-1330006371,R_kgDOT0ZJYw,monineko/PromptCard-Studio,TypeScript,2026-08-10,0,141,面向 AI 绘图的提示词卡片管理与创作工具，支持 Prompt 分块组合、批量生图、图片管理、画师串探索！特别支持NovelAI自定义提示词组合批量、vibe管理等。,
+1330006371,R_kgDOT0ZJYw,monineko/PromptCard-Studio,TypeScript,2026-08-10,0,142,面向 AI 绘图的提示词卡片管理与创作工具，支持 Prompt 分块组合、批量生图、图片管理、画师串探索！特别支持NovelAI自定义提示词组合批量、vibe管理等。,
 1330057874,R_kgDOT0cSkg,Liu-Tianchi/EmoTra-TTS,Python,2026-08-10,0,102,,
 1330067755,R_kgDOT0c5Kw,script-ill/Wifi_Call,Python,2026-08-10,0,100,,
 1330070581,R_kgDOT0dENQ,spade-rl/spade,Python,2026-08-10,0,136,SPADE: Self-Play in Adaptive Synthetic Executable Environments,https://spade-rl.github.io/
@@ -39237,7 +39237,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1444311502,R_kgDOVhZxzg,Zove-try/ComfyUI-Danbooru-Anima-Prompt,JavaScript,2026-11-03,0,59,"Browse Danbooru and Gelbooru, classify tags, and compose Anima prompts in ComfyUI.",
 1444312489,R_kgDOVhZ1qQ,YaibaKamikaze/IzunaRecomp,C++,2026-11-03,0,91,,
 1444315941,R_kgDOVhaDJQ,usbarmory/eggshell,Go,2026-11-03,0,139,Bare metal Go kernel for Linux binaries,
-1444330305,R_kgDOVha7QQ,aglose/apksim,Java,2026-11-03,0,312,"Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM.",https://apksim.dev
+1444330305,R_kgDOVha7QQ,aglose/apksim,Java,2026-11-03,0,313,"Run Android APKs on an Apple Silicon Mac, and UI tests in Docker CI, as one process: no emulator, no VM, no KVM.",https://apksim.dev
 1444340835,R_kgDOVhbkYw,Blinks44/hearth,Go,2026-11-03,0,55,"One calm home for your local dev environment: runtimes, PATH, projects, Docker, Kubernetes, databases, and AI agents with a plan and diff before anything changes.",https://hearth.moduix.dev
 1444349056,R_kgDOVhcEgA,ZSeven-W/openlark,Rust,2026-11-03,0,127,"Open-source AI-native Feishu/Lark collaboration suite — Docs, Sheets, Base, Slides, Whiteboard & AI Q&A. Offline-first CRDT, WebGPU, 13 zero-dep SDKs & Rust MCP.",
 1444351381,R_kgDOVhcNlQ,StewdioAI/stewdio-skills,Python,2026-11-03,0,410,A repository for expand-motion,
