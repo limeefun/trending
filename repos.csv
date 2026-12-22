@@ -26972,7 +26972,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1377189665,R_kgDOUhY_IQ,shhivv/third-hand,Swift,2026-09-19,0,408,computer-use assistant w/ decision models,
 1377195966,R_kgDOUhZXvg,openroboto-ai/jev-robot-control,Python,2026-09-19,0,71,,
 1377196318,R_kgDOUhZZHg,YuQii-111/ZCodeDeployNew,PowerShell,2026-09-19,0,92,zcode 新版本破甲,
-1377202821,R_kgDOUhZyhQ,theshiver/apple-silicon-printer-drivers,C,2026-09-19,0,125,"Free Mac printer drivers for 3,600+ Canon, Epson, HP, Brother and Samsung printers on Apple Silicon. Fixes 'printer software is not compatible with this device' on macOS 27, no Rosetta. Adds AirPrint…",https://macprinterdrivers.com/
+1377202821,R_kgDOUhZyhQ,theshiver/apple-silicon-printer-drivers,C,2026-09-19,0,126,"Free Mac printer drivers for 3,600+ Canon, Epson, HP, Brother and Samsung printers on Apple Silicon. Fixes 'printer software is not compatible with this device' on macOS 27, no Rosetta. Adds AirPrint…",https://macprinterdrivers.com/
 1377212619,R_kgDOUhaYyw,gentpan/liquidglass,JavaScript,2026-09-19,0,52,"Real liquid glass for the web: refractive web components that render the same in Chrome, Safari and Firefox, plus an AI agent skill.",https://liquidglass.dev
 1377213621,R_kgDOUhactQ,kele551/FoxPath,Python,2026-09-19,0,65,"GitHub 访问优化助手：只在本机做分流与 DNS 处理，退出即还原。中文检索：GitHub 打不开 / 连接超时 / 加载慢 / DNS 解析异常 / 本地分流 / PAC / hosts / 便携版免安装。A local GitHub accelerator, proxy & traffic-routing helper for Windows (DNS, hosts file, PAC,…",https://kele551.github.io/FoxPath/
 1377227263,R_kgDOUhbR_w,savka777/jev-use,Swift,2026-09-19,0,135,"Say it, and your Mac does it. A computer-use harness on Jev that reads the screen through Accessibility. Fast, no vision model",
@@ -34137,7 +34137,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1418455494,R_kgDOVIvpxg,aim-uofa/Self-Distillation-AgentRL,Python,2026-10-14,0,99,"More Methods, Better Agents? A Reality Check on Self-Distillation in Agentic Reinforcement Learning",https://aim-uofa.github.io/Self-Distillation-AgentRL/
 1418464747,R_kgDOVIwN6w,xulang-org/xu-beta,Python,2026-10-14,1,95,"Xu programming language: native self-hosting compiler, toolchain and runtime",https://xulang.org
 1418465265,R_kgDOVIwP8Q,JamesZhaoY/logicc2api,JavaScript,2026-10-14,0,80,"OpenAI-compatible Logicc adapter with account pooling, credential refresh, and a local web console.",
-1418472178,R_kgDOVIwq8g,taozid/mcd-order-butler,HTML,2026-10-14,0,121,麦麦专属点单管家 —— 由个性化规则驱动的麦当劳点单 Skill。规则从对话里自动抽取，冲突按七层优先级仲裁并讲清为什么。基于麦当劳中国官方 MCP。,
+1418472178,R_kgDOVIwq8g,taozid/mcd-order-butler,HTML,2026-10-14,0,122,麦麦专属点单管家 —— 由个性化规则驱动的麦当劳点单 Skill。规则从对话里自动抽取，冲突按七层优先级仲裁并讲清为什么。基于麦当劳中国官方 MCP。,
 1418472569,R_kgDOVIwseQ,getumbrel/murmur,TypeScript,2026-10-14,0,152,"A beautiful home for your Hermes agents. Chat with them one at a time or all together, connect your apps, and reach them from the browser, your Mac or PC, your phone, WhatsApp and Telegram.",
 1418477513,R_kgDOVIw_yQ,ant-intl/BizAgentBench,Python,2026-10-14,0,391,,
 1418488120,R_kgDOVIxpOA,mdlm-steprefine/mdlm-steprefine,Python,2026-10-14,0,51,[NeurIPS 2026] Rethinking in Spikes: Mitigating Hallucinations in MDLMs with Step-Aware Decoding,https://mdlm-steprefine.github.io
@@ -42850,7 +42850,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1466576019,R_kgDOV2oskw,Shouzhuo03/Shouzhuo-Video-Projects,JavaScript,2026-11-21,0,65,守拙已发布视频的开源工程文件，包含源码、本地预览说明和 B 站原视频链接。,
 1466583128,R_kgDOV2pIWA,Noniv/atlantis,JavaScript,2026-11-21,0,177,"A procedural Atlantis you can fly through in the browser: a marble garden city with crystal towers, canals and mountains at golden hour. One 95 KB HTML file with no images, models or libraries, rende…",https://noniv.github.io/atlantis/
 1466591246,R_kgDOV2poDg,killher1/dsh-claude-preset,JavaScript,2026-11-21,0,206,,
-1466593492,R_kgDOV2pw1A,Open-Power-Electronics/OpenPE,JavaScript,2026-11-21,0,138,AI-Native Workbench for Power Electronics Engineer,https://open-power-electronics.github.io/
+1466593492,R_kgDOV2pw1A,Open-Power-Electronics/OpenPE,JavaScript,2026-11-21,0,139,AI-Native Workbench for Power Electronics Engineer,https://open-power-electronics.github.io/
 1466596895,R_kgDOV2p-Hw,Krocean/PPHTML-BD,PowerShell,2026-11-21,0,204,HTML-in-PPT AI agent skill: live web pages inside PowerPoint slide shows · PPT 슬라이드 쇼 안에서 웹 페이지가 그대로 움직이는 AI 스킬 (Claude Code · Codex · Gemini CLI),https://krocean.github.io/ppt-html-examples/
 1466599012,R_kgDOV2qGZA,nxbridge/nxbridge,TypeScript,2026-11-21,0,54,Claude Code 与 Codex CLI 的本地平等搭档通信,
 1466600867,R_kgDOV2qNow,lihaoyan25/deepseek-desktop-ball,TypeScript,2026-11-21,0,78,"Unofficial DeepSeek desktop floating ball for Windows — mini/max chat, global hotkey and always-on-top ball.",
@@ -45355,7 +45355,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1482316167,R_kgDOWFpZhw,TaoJinkai/Awesome-RSI4Science,TeX,2026-12-03,0,504,"Recursive self-improvement in AI for science: papers, benchmarks and a reading roadmap.",
 1482320082,R_kgDOWFpo0g,Axial-Compute/runout,Python,2026-12-03,0,182,"Double-precision GPU clearance, swept disassembly, and wall-thickness verification for CAD assemblies, with direct triangle-mesh contact for MuJoCo Warp.",
 1482334356,R_kgDOWFqglA,souhhcong/antigravity-context-intelligence,JavaScript,2026-12-03,0,58,"Context window and token usage monitor for Google Antigravity: see what fills your context, why the prompt cache missed, when to compact, quota use and cost. Side pane, agy statusline and TUI, and VS…",https://souhhcong.github.io/antigravity-context-intelligence/
-1482366357,R_kgDOWFsdlQ,SonFire03/SonFire-Library,,2026-12-03,0,124,Catalogue public des projets SonFire,
+1482366357,R_kgDOWFsdlQ,SonFire03/SonFire-Library,,2026-12-03,0,125,Catalogue public des projets SonFire,
 1482375333,R_kgDOWFtApQ,themaltsev/m4hack-alisa,,2026-12-03,0,51,Upgrade Yandex Station Mini 2/3 LITE 2,
 1482375661,R_kgDOWFtB7Q,cloneyou/ulip-point-lines,HTML,2026-12-03,0,94,,
 1482392079,R_kgDOWFuCDw,AlphaCoreICT/VOB,,2026-12-03,0,79,"Pine Script v6 TradingView SMC/ICT indicator featuring Volumetric Order Blocks (buy/sell volume splits, activity bars, ATR zone sizing & overlap filtering), Multi-Timeframe Gaps (FVG, VI & OG with AT…",
