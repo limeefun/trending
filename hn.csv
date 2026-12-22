@@ -153,7 +153,7 @@ item,repo_id,created,points,comments,title
 50980722,1439210857,2026-12-20,1,0,Reproducible Research on the Voynich Manuscript
 50981439,1420501280,2026-12-20,6,6,Show HN: StableBar – A native macOS menu bar with themes and dynamic profiles
 50981702,1481229066,2026-12-20,1,0,"NERFAudit: Forensic evaluator of AI nerfing, refusals, session-sticky downgrades"
-50982424,1488074814,2026-12-20,58,21,"slean: A faster, drop-in Lean 4 toolchain that just works"
+50982424,1488074814,2026-12-20,68,27,"slean: A faster, drop-in Lean 4 toolchain that just works"
 50985920,1433902758,2026-12-21,1,0,Show HN: Friday Code – Orchestrate any coding tool across various machines
 50987782,975734319,2026-12-21,2,1,OpenCode lets AI agents bypass file permissions and calls it a feature request
 50990606,1374079967,2026-12-21,2,1,"Lonewolf 0.4 – A standalone XMPP server in Rust, now with group chat (MUC)"
@@ -166,8 +166,10 @@ item,repo_id,created,points,comments,title
 50998039,1281658485,2026-12-21,1,0,Arcanum Unity – Reimplementation of the Original RPG by Troika Games
 50998827,1376511127,2026-12-21,1,0,Show HN: Rashomon – Autosteer for Claude Code
 50999919,1202385077,2026-12-22,1,0,How HN: Aura – general rule-learning AI draws full-strength Stockfish 19
-51000513,1387908519,2026-12-22,4,0,"An open-source, local-first infinite-canvas design tool"
+51000513,1387908519,2026-12-22,5,0,"An open-source, local-first infinite-canvas design tool"
 51000902,824874689,2026-12-22,2,0,Cline: Open-source AI coding agent for VS Code
-51001321,937253475,2026-12-22,1,1,Claude Code now has an env var to disable subagent progress summaries
-51001405,1460661203,2026-12-22,2,4,Show HN: Wodenbase – A MySQL-compatible database built from scratch in Rust
+51001321,937253475,2026-12-22,2,1,Claude Code now has an env var to disable subagent progress summaries
+51001405,1460661203,2026-12-22,4,4,Show HN: Wodenbase – A MySQL-compatible database built from scratch in Rust
 51002361,1499629469,2026-12-22,1,0,Weird-silicon AI experiments: neural nets inside H.264 decoders
+51006161,1404501495,2026-12-22,1,0,Show HN: Tivano – A native macOS app that runs your coding agents as a team
+51007786,1169269856,2026-12-22,1,0,HimitsuShell: Compile bash scripts into self contained obfuscated executables
