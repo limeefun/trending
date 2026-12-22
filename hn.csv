@@ -99,7 +99,7 @@ item,repo_id,created,points,comments,title
 50912380,1494638898,2026-12-15,5,0,(Claimed) Polynomial Binary Field + Subexponential EC Discrete Logarithm
 50913035,1494638898,2026-12-16,7,1,A deterministic subexponential algorithm for elliptic curve discrete logarithms
 50913424,1498097530,2026-12-16,5,0,Open Source GPT Skydive
-50914594,1494638898,2026-12-16,311,150,Elliptic Curve Discrete Logarithms in L[1/2] Time
+50914594,1494638898,2026-12-16,312,150,Elliptic Curve Discrete Logarithms in L[1/2] Time
 50916115,1294800155,2026-12-16,1,0,Vigilo: Cert-EU's open-source AI penetration testing too
 50917485,1432527622,2026-12-16,2,0,Outside Reproduction Wanted
 50917553,937253475,2026-12-16,2,0,Claude Code bug causing reduced usage limits
@@ -124,7 +124,7 @@ item,repo_id,created,points,comments,title
 50934635,1497842155,2026-12-17,2,0,"Nocamera: Read object color using MacBook's True Tone sensor, camera off"
 50935767,1440041279,2026-12-17,2,0,Show HN: Thencee: A multiplayer interface for team and agent context
 50935770,1476828520,2026-12-17,1,0,LastPNG: a Rust PNG encoder 22x faster than libpng with smaller output
-50936130,1903522,2026-12-17,258,116,CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection
+50936130,1903522,2026-12-17,259,116,CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection
 50936229,1903522,2026-12-17,2,0,CVE-2026-151113: PHP Apache module use-after-free during internal redirects
 50940680,1469826607,2026-12-17,2,1,Show HN: Coffeehouse – Chat rooms for your team's coding agents
 50940685,1481230721,2026-12-17,2,0,Really?
@@ -161,3 +161,8 @@ item,repo_id,created,points,comments,title
 50993012,1472352664,2026-12-21,13,0,"Install packages from AUR, brew, nixpkgs and more on all distros with nami"
 50993754,1169269856,2026-12-21,1,0,HimitsuShell: Compile bash scripts into self contained executables
 50994313,1321710548,2026-12-21,1,0,"Iyi: A friendly, fast programming language for people and their agents"
+50995790,1470495599,2026-12-21,2,0,Show HN: SwarmCNS – A Central Nervous System for Swarms of Agents
+50996122,222824662,2026-12-21,2,0,Dagger 1.0
+50998039,1281658485,2026-12-21,1,0,Arcanum Unity – Reimplementation of the Original RPG by Troika Games
+50998827,1376511127,2026-12-21,1,0,Show HN: Rashomon – Autosteer for Claude Code
+50999919,1202385077,2026-12-22,1,0,How HN: Aura – general rule-learning AI draws full-strength Stockfish 19
