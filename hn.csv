@@ -153,7 +153,7 @@ item,repo_id,created,points,comments,title
 50980722,1439210857,2026-12-20,1,0,Reproducible Research on the Voynich Manuscript
 50981439,1420501280,2026-12-20,6,6,Show HN: StableBar – A native macOS menu bar with themes and dynamic profiles
 50981702,1481229066,2026-12-20,1,0,"NERFAudit: Forensic evaluator of AI nerfing, refusals, session-sticky downgrades"
-50982424,1488074814,2026-12-20,71,31,"slean: A faster, drop-in Lean 4 toolchain that just works"
+50982424,1488074814,2026-12-20,72,31,"slean: A faster, drop-in Lean 4 toolchain that just works"
 50985920,1433902758,2026-12-21,1,0,Show HN: Friday Code – Orchestrate any coding tool across various machines
 50987782,975734319,2026-12-21,2,1,OpenCode lets AI agents bypass file permissions and calls it a feature request
 50990606,1374079967,2026-12-21,2,1,"Lonewolf 0.4 – A standalone XMPP server in Rust, now with group chat (MUC)"
@@ -169,15 +169,17 @@ item,repo_id,created,points,comments,title
 51000513,1387908519,2026-12-22,5,0,"An open-source, local-first infinite-canvas design tool"
 51000902,824874689,2026-12-22,2,0,Cline: Open-source AI coding agent for VS Code
 51001321,937253475,2026-12-22,2,1,Claude Code now has an env var to disable subagent progress summaries
-51001405,1460661203,2026-12-22,4,4,Show HN: Wodenbase – A MySQL-compatible database built from scratch in Rust
+51001405,1460661203,2026-12-22,4,6,Show HN: Wodenbase – A MySQL-compatible database built from scratch in Rust
 51002361,1499629469,2026-12-22,2,0,Weird-silicon AI experiments: neural nets inside H.264 decoders
 51006161,1404501495,2026-12-22,1,0,Show HN: Tivano – A native macOS app that runs your coding agents as a team
 51007786,1169269856,2026-12-22,1,0,HimitsuShell: Compile bash scripts into self contained obfuscated executables
 51010244,1476861668,2026-12-22,2,0,LibreOffice Writer and MS Word alternative with high fidelity
-51016887,1407655116,2026-12-23,90,33,Tiny Hat Linux – the new distro for old computers
+51016887,1407655116,2026-12-23,117,55,Tiny Hat Linux – the new distro for old computers
 51017106,1409334756,2026-12-23,1,1,Awesomic – AI workspace for your team
 51018500,1337922113,2026-12-23,2,0,Show HN: Just Dashboard – a self-hosted control panel for a single Linux server
 51018747,679343504,2026-12-23,2,0,Cognee: Open-source agent memory SDK
-51019279,1468552698,2026-12-23,19,21,"Show HN: CeDesk – MIT-licensed, self-hosted alternative to Zendesk and Intercom"
+51019279,1468552698,2026-12-23,19,24,"Show HN: CeDesk – MIT-licensed, self-hosted alternative to Zendesk and Intercom"
 51020493,1274327218,2026-12-23,3,0,Honey (I Shrunk the AI)
 51020577,1169269856,2026-12-23,1,0,Show HN: HimitsuShell – How to Hide Bash Scripts from Kernel Tracing
+51022309,1457552896,2026-12-23,1,1,"Show HN: Inkrail, an Offline vintage typewriter for deep thoughts."
+51023814,1481915615,2026-12-23,1,0,"Show HN: PastePlus – Native clipboard, screenshot and recorder (Swift / WinUI 3)"
