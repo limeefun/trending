@@ -153,7 +153,7 @@ item,repo_id,created,points,comments,title
 50980722,1439210857,2026-12-20,1,0,Reproducible Research on the Voynich Manuscript
 50981439,1420501280,2026-12-20,6,6,Show HN: StableBar – A native macOS menu bar with themes and dynamic profiles
 50981702,1481229066,2026-12-20,1,0,"NERFAudit: Forensic evaluator of AI nerfing, refusals, session-sticky downgrades"
-50982424,1488074814,2026-12-20,70,27,"slean: A faster, drop-in Lean 4 toolchain that just works"
+50982424,1488074814,2026-12-20,71,30,"slean: A faster, drop-in Lean 4 toolchain that just works"
 50985920,1433902758,2026-12-21,1,0,Show HN: Friday Code – Orchestrate any coding tool across various machines
 50987782,975734319,2026-12-21,2,1,OpenCode lets AI agents bypass file permissions and calls it a feature request
 50990606,1374079967,2026-12-21,2,1,"Lonewolf 0.4 – A standalone XMPP server in Rust, now with group chat (MUC)"
@@ -174,3 +174,5 @@ item,repo_id,created,points,comments,title
 51006161,1404501495,2026-12-22,1,0,Show HN: Tivano – A native macOS app that runs your coding agents as a team
 51007786,1169269856,2026-12-22,1,0,HimitsuShell: Compile bash scripts into self contained obfuscated executables
 51010244,1476861668,2026-12-22,2,0,LibreOffice Writer and MS Word alternative with high fidelity
+51016887,1407655116,2026-12-23,10,3,Tiny Hat Linux – the new distro for old computers
+51017106,1409334756,2026-12-23,1,1,Awesomic – AI workspace for your team
