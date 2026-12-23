@@ -41851,7 +41851,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1458684694,R_kgDOVvHDFg,AI4XE/Parallax,Python,2026-11-15,0,140,"A lightweight workflow plugin for hands-off AI coding with DeepSeek Harness, Claude Code, GitHub Copilot, and more.",
 1458693984,R_kgDOVvHnYA,pctrade/end4pC,C++,2026-11-15,0,57,"end4pC++ a Material 3 shell for Hyprland, niri and sway",
 1458705884,R_kgDOVvIV3A,Yau08/AndVM,,2026-11-15,0,114,AndVM 是一款 Android 通用内核 GSI 虚拟机，支持在 Android 设备上运行多个版本的 Android 系统，为系统体验、应用测试、开发调试及安全研究提供独立的运行环境。,
-1458709037,R_kgDOVvIiLQ,jespino/gokm,Go,2026-11-15,0,106,Build Linux Kernel modules from Go code with TinyGo,https://jespino.github.io/gokm/
+1458709037,R_kgDOVvIiLQ,jespino/gokm,Go,2026-11-15,0,107,Build Linux Kernel modules from Go code with TinyGo,https://jespino.github.io/gokm/
 1458716297,R_kgDOVvI-iQ,leostera/git-twig,Rust,2026-11-15,0,458,lightweight git-worktrees for agents,https://twig.leostera.dev
 1458717674,R_kgDOVvJD6g,nadim-sheikh/AccountDeck,Swift,2026-11-15,0,53,"One menu bar app for all your Claude, Claude Code, Codex and ChatGPT accounts: one-click switching, live usage limits, chats that follow you. macOS + Windows (beta).",https://x.com/Nadim_404
 1458722960,R_kgDOVvJYkA,xiarenyyds/MDCx-Rust,,2026-11-15,0,75,MDCx-Rust 发布页，提供安装说明和更新日志。,
