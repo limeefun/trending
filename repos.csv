@@ -42806,7 +42806,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1466251640,R_kgDOV2U5eA,shallow-seek-nothing/mihome-pc-unofficial,Python,2026-11-21,0,174,Unofficial community desktop client for Mi Home devices,
 1466252413,R_kgDOV2U8fQ,hzqtc/glance,TypeScript,2026-11-21,0,114,PWA personal dashboard for wall-mount iPad mini (as old as iPad mini 2 runing iOS 12),https://github.com/hzqtc/glance
 1466268008,R_kgDOV2V5aA,Meet-James-App-Dev/aftergrid-os,Python,2026-11-21,0,62,Aftergrid offline grid-down live USB OS,
-1466270074,R_kgDOV2WBeg,X-Square-Robot/xr-harness,TypeScript,2026-11-21,0,94,,
+1466270074,R_kgDOV2WBeg,X-Square-Robot/xr-harness,TypeScript,2026-11-21,0,95,,
 1466280209,R_kgDOV2WpEQ,xuexinxs/VXE,Rust,2026-11-21,0,156,,
 1466280292,R_kgDOV2WpZA,Dksie09/unfold,TypeScript,2026-11-21,0,242,,
 1466283265,R_kgDOV2W1AQ,wrong-nebula/hypbr,Python,2026-11-21,0,151,Hybrid Neural + Exact Periodic Procedural PBR Material Synthesizer (69 calibrated seamless materials + interactive Three.js playground),https://hypbr.vercel.app
@@ -42984,7 +42984,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1467478160,R_kgDOV3fwkA,xoxorwr/pw-loudness-eq,C,2026-11-22,0,231,"Windows Loudness Equalization, reverse-engineered and ported to PipeWire",
 1467478273,R_kgDOV3fxAQ,chobitsX/githalo,Rust,2026-11-22,0,278,"A fast, open-source Git client built with Rust & GPUI. Automatic nested repository discovery, multi-repo workspaces, cross-repository search, and visual diffs. Windows, macOS & Linux.",https://githalo.dev/
 1467485665,R_kgDOV3gN4Q,benjiyaya/ComfyUI-ReaVideoBreakdown,Python,2026-11-22,0,211,Shot-by-shot video reverse engineering for ComfyUI — rea-video style breakdowns (VIDEO.md) using the native VLM text encoder,
-1467488142,R_kgDOV3gXjg,yuruyurau/sketch,Go,2026-11-22,0,93,A CLI tool for managing and editing p5.js sketches,
+1467488142,R_kgDOV3gXjg,yuruyurau/sketch,Go,2026-11-22,0,94,A CLI tool for managing and editing p5.js sketches,
 1467488550,R_kgDOV3gZJg,amirwmr/tether,Kotlin,2026-11-22,0,244,"Use an Android phone's calls, SMS, contacts and call history from your iPhone over an end-to-end encrypted Bluetooth link. No server, no account.",
 1467491619,R_kgDOV3glIw,rc8s2242sr-cmd/writing-order,,2026-11-22,0,247,通用 AI 文生文写作与改稿秩序规程（Agent Skill），兼容 Antigravity / Claude Code / Codex 及网页端大模型,
 1467495888,R_kgDOV3g10A,DaBinBinah/magpie-AWS-Quick-bridge,JavaScript,2026-11-22,0,50,我做的 AWS Quick（Amazon Quick / QuickWork）桥接：同时支持 Magpie 和 CC Switch，让 Claude Code、Codex、OpenCode 用上你的 Amazon Quick 账号。Works with both Magpie and CC Switch. X: https://x.com/yedabinbinah,https://www.npmjs.com/package/magpie-aws-quick-bridge
