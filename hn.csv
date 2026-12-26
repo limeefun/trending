@@ -169,12 +169,12 @@ item,repo_id,created,points,comments,title
 51000513,1387908519,2026-12-22,5,0,"An open-source, local-first infinite-canvas design tool"
 51000902,824874689,2026-12-22,2,0,Cline: Open-source AI coding agent for VS Code
 51001321,937253475,2026-12-22,2,1,Claude Code now has an env var to disable subagent progress summaries
-51001405,1460661203,2026-12-22,4,6,Show HN: Wodenbase – A MySQL-compatible database built from scratch in Rust
+51001405,1460661203,2026-12-22,5,7,Show HN: Wodenbase – A MySQL-compatible database built from scratch in Rust
 51002361,1499629469,2026-12-22,2,0,Weird-silicon AI experiments: neural nets inside H.264 decoders
 51006161,1404501495,2026-12-22,1,0,Show HN: Tivano – A native macOS app that runs your coding agents as a team
 51007786,1169269856,2026-12-22,1,0,HimitsuShell: Compile bash scripts into self contained obfuscated executables
 51010244,1476861668,2026-12-22,2,0,LibreOffice Writer and MS Word alternative with high fidelity
-51016887,1407655116,2026-12-23,137,64,Tiny Hat Linux – the new distro for old computers
+51016887,1407655116,2026-12-23,137,65,Tiny Hat Linux – the new distro for old computers
 51017106,1409334756,2026-12-23,1,1,Awesomic – AI workspace for your team
 51018500,1337922113,2026-12-23,2,0,Show HN: Just Dashboard – a self-hosted control panel for a single Linux server
 51018747,679343504,2026-12-23,2,0,Cognee: Open-source agent memory SDK
@@ -191,14 +191,15 @@ item,repo_id,created,points,comments,title
 51038933,1415281133,2026-12-24,2,0,Show HN: Aman Check – An honest condition report for a used Mac
 51039956,542284380,2026-12-24,1,0,Bruno: A Note on AI-Generated PRs and Responsible Contributions
 51040000,1227376748,2026-12-24,13,2,Elixir workflows that survive application crashes
-51042083,965415649,2026-12-24,515,231,"OpenAI Codex now refuses to compose original music via MIDI, notation, and code"
+51042083,965415649,2026-12-24,519,231,"OpenAI Codex now refuses to compose original music via MIDI, notation, and code"
 51042958,1169269856,2026-12-24,2,0,Show HN: HimitsuShell – Alternative to Shc
 51046697,1421757263,2026-12-25,4,0,ReBIOS: Get legacy BIOS back on UEFI-only systems
 51047474,1414469721,2026-12-25,2,0,Orion2 Redone
 51050578,1402635154,2026-12-25,2,0,"Veda 0.2.0 Runs Local LLM, TTS, and STT"
 51052289,357728969,2026-12-25,3,0,"Show HN: Codeverify.dev detected 6 H, 23 Med and 16L priority bugs in Bun for $7"
-51053511,1476825662,2026-12-25,88,33,"Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
+51053511,1476825662,2026-12-25,151,80,"Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
 51053889,1461163097,2026-12-25,3,0,CleverLang: Fast systems programming language with formal verification built-in
 51054189,133444044,2026-12-25,3,0,Fairlearn: A Python package to assess and improve fairness of ML models
-51054518,1273885219,2026-12-25,2,0,Hyper – Distributed Firecracker VM Orchestrator Written in Elixir
+51054518,1273885219,2026-12-25,4,0,Hyper – Distributed Firecracker VM Orchestrator Written in Elixir
 51054631,1401308550,2026-12-25,2,0,Into the Woods: Bringing Animated Forests to Real-Time Path Tracing
+51056867,1154470875,2026-12-26,2,0,Show HN: LabWired is an open HW simulator. Design electronics in the browser
