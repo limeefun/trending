@@ -190,16 +190,19 @@ item,repo_id,created,points,comments,title
 51036229,1169269856,2026-12-24,1,0,HimitsuShell: An Alternative to Shc
 51038933,1415281133,2026-12-24,2,0,Show HN: Aman Check – An honest condition report for a used Mac
 51039956,542284380,2026-12-24,1,0,Bruno: A Note on AI-Generated PRs and Responsible Contributions
-51040000,1227376748,2026-12-24,13,2,Elixir workflows that survive application crashes
-51042083,965415649,2026-12-24,519,231,"OpenAI Codex now refuses to compose original music via MIDI, notation, and code"
+51040000,1227376748,2026-12-24,32,2,Elixir workflows that survive application crashes
+51042083,965415649,2026-12-24,524,231,"OpenAI Codex now refuses to compose original music via MIDI, notation, and code"
 51042958,1169269856,2026-12-24,2,0,Show HN: HimitsuShell – Alternative to Shc
 51046697,1421757263,2026-12-25,4,0,ReBIOS: Get legacy BIOS back on UEFI-only systems
 51047474,1414469721,2026-12-25,2,0,Orion2 Redone
 51050578,1402635154,2026-12-25,2,0,"Veda 0.2.0 Runs Local LLM, TTS, and STT"
 51052289,357728969,2026-12-25,3,0,"Show HN: Codeverify.dev detected 6 H, 23 Med and 16L priority bugs in Bun for $7"
-51053511,1476825662,2026-12-25,151,80,"Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
+51053511,1476825662,2026-12-25,200,127,"Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
 51053889,1461163097,2026-12-25,3,0,CleverLang: Fast systems programming language with formal verification built-in
 51054189,133444044,2026-12-25,3,0,Fairlearn: A Python package to assess and improve fairness of ML models
-51054518,1273885219,2026-12-25,4,0,Hyper – Distributed Firecracker VM Orchestrator Written in Elixir
+51054518,1273885219,2026-12-25,24,0,Hyper – Distributed Firecracker VM Orchestrator Written in Elixir
 51054631,1401308550,2026-12-25,2,0,Into the Woods: Bringing Animated Forests to Real-Time Path Tracing
 51056867,1154470875,2026-12-26,2,0,Show HN: LabWired is an open HW simulator. Design electronics in the browser
+51058797,1299472893,2026-12-26,3,1,"BetterWright: Playwright browser for AI – encrypted vault, CAPTCHA solving"
+51059286,1402635154,2026-12-26,2,0,Veda 0.2.0 Agent Can Now Draw Mona Lisa
+51059402,1479104908,2026-12-26,1,0,Undocumented ANEBinaryPoint on the Apple Neural Engine
