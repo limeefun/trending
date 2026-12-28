@@ -31532,7 +31532,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1402133301,R_kgDOU5LbNQ,MeLlamoPablo/SpainAssist,TypeScript,2026-10-02,0,106,,https://spainassist.es
 1402151749,R_kgDOU5MjRQ,ImNoammm/Noams-Morphe-Patches,JavaScript,2026-10-02,0,63,"My Morphe patches for the apps I use, in one source for Morphe Manager.",
 1402170994,R_kgDOU5Nucg,linxisama/deepseekgirl,Python,2026-10-02,0,77,,
-1402184495,R_kgDOU5OjLw,63kitsune/OEB,JavaScript,2026-10-02,0,56,Open Exam Browser (Save exam browser bypass (SEB)). It modifies HTTP request headers to mimic SEB.,
+1402184495,R_kgDOU5OjLw,63kitsune/OEB,JavaScript,2026-10-02,0,57,Open Exam Browser (Save exam browser bypass (SEB)). It modifies HTTP request headers to mimic SEB.,
 1402190080,R_kgDOU5O5AA,ruiqichenbiec/design-systems,JavaScript,2026-10-02,0,72,"一次曝光 · Three native web design systems — Lens, Lattice, Overture. MIT, provided as-is.",https://ruiqichenbiec.github.io/design-systems/
 1402204094,R_kgDOU5Pvvg,ankitrawatgit/DirtyFrag-Android-Root-Jailbreak,C,2026-10-02,1,95,DirtyFrag Android Root is an Android app and helper module chain based on DirtyFrag (CVE-2026-43284). Tested on iQOO Z9 5G.,
 1402209481,R_kgDOU5QEyQ,ybouane/flashraw,Rust,2026-10-02,0,150,"Fast, memory-safe camera RAW decoder in Rust: ~40 formats, SIMD, GPU, WebAssembly, ICC colour management. CLI, C, C++, Python and JavaScript bindings.",https://flashraw.ybouane.com
@@ -32123,7 +32123,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1406191094,R_kgDOU9DF9g,HermanTrading/Triple-HTF-Bollinger-Bands-Strategy-5m-15m-1h,,2026-10-05,0,52,,
 1406194322,R_kgDOU9DSkg,egoist/gorex,Go,2026-10-05,0,399,Rex terminal clone in MyGo native UI,
 1406204765,R_kgDOU9D7XQ,callmevanshh/campusask,Python,2026-10-05,0,90,"Cited Q&A over IIIT Delhi academic rules — answers only from official PDFs, with page links. RAG + FastAPI + Gemini.",https://campusask.onrender.com
-1406214867,R_kgDOU9Ei0w,hey-its-brian/tab5-cyberdeck,C,2026-10-05,0,56,"DECK//OS: cyberpunk cyberdeck firmware for the M5Stack Tab5 + Tab5 Keyboard (ESP32-P4, LVGL 9)",
+1406214867,R_kgDOU9Ei0w,hey-its-brian/tab5-cyberdeck,C,2026-10-05,0,55,"DECK//OS: cyberpunk cyberdeck firmware for the M5Stack Tab5 + Tab5 Keyboard (ESP32-P4, LVGL 9)",
 1406237018,R_kgDOU9F5Wg,kenqia/bilibili-drum-score-to-pdf,Python,2026-10-05,0,75,鼓谱整理：粘贴 B站链接，把滚动鼓谱视频整理成可打印的 A4 PDF。免费、无需注册。Turn Bilibili drum score videos into printable A4 PDFs at drum.kenqia.top.,https://drum.kenqia.top
 1406243404,R_kgDOU9GSTA,Karry-coder-dev/RAVEL,Python,2026-10-05,0,233,,
 1406263184,R_kgDOU9HfkA,Past-da-king/agent,Kotlin,2026-10-05,0,72,"An autonomous, always-on agent on your Android phone. It has its own browser, keeps a wiki memory of you, and hands the heavy jobs to your own machines. Free and open source, and you bring the model.",https://past-da-king.github.io/agent/
@@ -34313,7 +34313,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1420026878,R_kgDOVKPj_g,GradientSpaces/World-from-Motion,Python,2026-10-15,0,66,[NeurIPS 2026] World from Motion: Generative Dynamic Gaussian Reconstruction from Monocular Videos,https://research.nvidia.com/labs/amri/projects/world-from-motion/
 1420039544,R_kgDOVKQVeA,hongqun/we-video,TypeScript,2026-10-15,0,53,,
 1420044905,R_kgDOVKQqaQ,SC-10749/Hotline,Python,2026-10-15,0,212,,
-1420047294,R_kgDOVKQzvg,blackpineapple114514/tsn-auto-run,Python,2026-10-15,0,56,体适能「阳光跑/校园跑」跑步记录工作台（本地运行 · 已脱敏开源版）,
+1420047294,R_kgDOVKQzvg,blackpineapple114514/tsn-auto-run,Python,2026-10-15,0,59,体适能「阳光跑/校园跑」跑步记录工作台（本地运行 · 已脱敏开源版）,
 1420049528,R_kgDOVKQ8eA,Interactive-Active-AI/OneWM,Python,2026-10-15,0,77,:mount_fuji: OneWM: Can World and Action Modeling Benefit Each Other under Unified Causal Training?,https://selen-suyue.github.io/OneWMNet/
 1420057717,R_kgDOVKRcdQ,G4SBO/PatchLight,C#,2026-10-15,0,77,Traffic light for Windows 11 updates: checks every pending update against Microsoft's known issues and pauses only the bad ones.,https://g4sbo.com
 1420061692,R_kgDOVKRr_A,Binaryify/MonitorBar,Go,2026-10-15,0,200,macOS 菜单栏 / Windows 托盘的显示器管理工具：不依赖 DDC/CI，通过澎湃 OS 局域网接口切换输入源、调节音量,
@@ -34388,7 +34388,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1420438384,R_kgDOVKorcA,Deepusleepy/t3-tots,JavaScript,2026-10-15,0,264,Grok Bot companion for T3 Code.,
 1420439937,R_kgDOVKoxgQ,Chipflow-pzq/Principia-Legacy,Python,2026-10-15,0,120,A living atlas of human understanding,
 1420442072,R_kgDOVKo52A,gbh1234/Adaptive-rag,Python,2026-10-15,0,51,基于 FastAPI、LangGraph 和 React 的 Adaptive-RAG 电商客服项目,
-1420449710,R_kgDOVKpXrg,storytold/craft-contrib,,2026-10-15,0,56,,
+1420449710,R_kgDOVKpXrg,storytold/craft-contrib,,2026-10-15,0,57,,
 1420464032,R_kgDOVKqPoA,Calvino-Y/mcd-mcvoice,HTML,2026-10-15,0,86,麦声 McVoice · 视障用户用语音完成麦当劳点餐全流程（选门店→点餐→算价→下单）· 麦当劳程序员节创意开发大赛参赛作品,
 1420464828,R_kgDOVKqSvA,ricocc/ricoui-blocks,TypeScript,2026-10-15,0,98,RICOUI - Animated React/HTML components、blocks、Templates.,https://blocks.ricoui.com/
 1420466335,R_kgDOVKqYnw,lemus-dev/lemus,C++,2026-10-15,0,129,"A MAME-style emulator for legacy music equipment, as AU/VST3 plugins. First machine: the Roland TB-303 (ro-mono-303).",https://lemusdev.org
@@ -35385,7 +35385,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1423616742,R_kgDOVNqq5g,DjangoCustard225/Wrath,Swift,2026-10-17,0,72,Native iOS media downloader,
 1423622218,R_kgDOVNrASg,usefulappmaker/Beeb-public,Swift,2026-10-17,0,145,"Independent BBC player for Apple TV with 4K HLG HDR, native subtitles, programme discovery and live TV.",
 1423626535,R_kgDOVNrRJw,alisson-anjos/Henge,Python,2026-10-17,0,171,Open studio for motion transfer and video swaps with MiniMax H3 guide latents.,
-1423637676,R_kgDOVNr8rA,ShiYi070415/Instamony,TypeScript,2026-10-17,0,56,面向 HarmonyOS 的原生 ins 客户端,
+1423637676,R_kgDOVNr8rA,ShiYi070415/Instamony,TypeScript,2026-10-17,0,57,面向 HarmonyOS 的原生 ins 客户端,
 1423639662,R_kgDOVNsEbg,Igloo-Garage/Model-3-Vulkan,C++,2026-10-17,0,100,"Model-3-Vulkan, Standalone Vulkan Rewrite,（formerly Supermodel-VK) a fork of Supermodel, the open-source Sega Model 3 arcade emulator.",
 1423641542,R_kgDOVNsLxg,VinceIP/fci-recomp,Python,2026-10-17,0,97,,
 1423642724,R_kgDOVNsQZA,kentlangley/Jane,JavaScript,2026-10-17,0,54,Jane: An adaptive learning app for primary school kids based on the Marble Skill Taxonomy.,
@@ -42782,7 +42782,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1466066824,R_kgDOV2JniA,tensorforger/ComfyUI-Steppe,Python,2026-11-21,0,281,"Generative latent upscaler for ComfyUI: 2×/4× image and video upscaling and 2× frame rate in Wan 2.1 / Qwen-Image latent space. One step, decoded directly by the VAE, no second sampling pass.",
 1466067384,R_kgDOV2JpuA,GoyalIshaan/one_piece,TypeScript,2026-11-21,0,98,"A modular swarm RLM harness for software engineering, systems optimization, and research. Experiment with recursive delegation, team structures, and verification.",
 1466070413,R_kgDOV2J1jQ,creator915/Lojita_System,Common Lisp,2026-11-21,0,106,categorical programming,
-1466088008,R_kgDOV2K6SA,Wcoom/honk-android,Rust,2026-11-21,0,57,Honk (Linux eBPF transparent proxy) full-feature port for Android ARM64 (GKI 6.6+) with BoxProxy & embedded Doona WebUI,
+1466088008,R_kgDOV2K6SA,Wcoom/honk-android,Rust,2026-11-21,0,59,Honk (Linux eBPF transparent proxy) full-feature port for Android ARM64 (GKI 6.6+) with BoxProxy & embedded Doona WebUI,
 1466092763,R_kgDOV2LM2w,Angle-Brackets/UprisingRecompiled,Rust,2026-11-21,0,196,"Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU/JP ROM.",https://recomplauncher.com/game/uprisingrecompiled
 1466094247,R_kgDOV2LSpw,burnerous/antigravity-sidecar-studio,JavaScript,2026-11-21,0,78,Google Antigravity 三合一侧边栏增强插件：工作区文件树、Word/Excel/PPT/PDF 离线高保真实时预览与编辑、划词引用联动 AI 及只读对话轨迹查看器,
 1466095156,R_kgDOV2LWNA,shanigeyu/VAT,Python,2026-11-21,0,93,VAT 自动剪辑软件 · 本地桌面剪辑工作台,
@@ -44909,7 +44909,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1479054431,R_kgDOWCiUXw,kimpoungajoyce-cmd/coregold-usdt-vcc-gaming-streaming-steam-epic-netflix-spotify-guide,,2026-12-01,0,96,Steam、Epic Games、Netflix 与 Spotify 全球游戏与流媒体订阅一卡打通——结合 CoreGold 游戏娱乐主题海报，拆解跨区商店结账过检、流媒体自动续费防掉线、多平台分卡控费以及绑定 Apple Pay / Google Pay 的实战用卡技巧。,https://app.coregold.io/signup?invite_code=ADvlj9b
 1479070910,R_kgDOWCjUvg,kimpoungajoyce-cmd/-coregold-usdt-vcc-usdt-into-daily-life-payments-subscriptions-guide,,2026-12-01,0,97,从链上 USDT 到日常消费与生产力订阅——结合 CoreGold“让 USDT 走进日常生活”主题海报，拆解如何通过虚拟卡串联广告投放、AI 订阅、云服务器、软件工具与日常刷卡，并讲清卡片绑定 Apple Pay / Google Pay 及开卡实操细节,https://app.coregold.io/signup?invite_code=ADvlj9b
 1479072299,R_kgDOWCjaKw,criptogus/juridico-open,Python,2026-12-01,0,165,Legislação brasileira versionada e skills abertas para agentes e bots jurídicos com fontes verificáveis,
-1479072520,R_kgDOWCjbCA,10291124jcjc-dotcom/pixel-science-reel-skill,Python,2026-12-01,0,57,Antigravity Agent Skill for viral 16-bit pixel-art everyday science explainer Reels (@8bit_sciences style),
+1479072520,R_kgDOWCjbCA,10291124jcjc-dotcom/pixel-science-reel-skill,Python,2026-12-01,0,58,Antigravity Agent Skill for viral 16-bit pixel-art everyday science explainer Reels (@8bit_sciences style),
 1479079290,R_kgDOWCj1eg,mroyyan/josjis,Go,2026-12-01,0,96,"Blazingly light, security-first server panel that installs empty. One Go binary, 2FA, tamper-evident audit log, runs on a 256 MB VPS.",
 1479080430,R_kgDOWCj57g,TsaiWinky/ajia-harness,Python,2026-12-01,0,101,"Plan with Gemini, code with local Codex & Claude. Run parallel tasks in isolated git worktrees with automated tests, read-only AI review, one-click rollback, and a built-in approval control tower.",
 1479080619,R_kgDOWCj6qw,montimazumder14-del/coregold-usdt-vcc-2026-practical-guide-usdt-to-daily-spending-ai-cloud-travel,,2026-12-01,0,96,手里有 USDT 怎么直接打通 AI 订阅、云服务器、海外购物、数字钱包、游戏娱乐与出行差旅六大场景——结合 CoreGold“2026 年 U 卡实用指南”海报，拆解多卡段选型、AVS 校验避坑、资金可控与开卡绑钱包全流程。,https://app.coregold.io/signup?invite_code=ADvlj9b
@@ -46185,7 +46185,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1488912107,R_kgDOWL7-6w,kunaiss/GTA-6-Custom-Radio-Station,C++,2026-12-08,0,164,"Custom radio station mod that lets you upload your own music, you can play, pause, go to next song and the previous song, adjust the volume, name your station whatever you want and more!",
 1488914445,R_kgDOWL8IDQ,coalwalkercutters/wallpaper-engine-playlist-manager,CSS,2026-12-08,0,75,"Wallpaper Engine Playlist Manager is an offline Windows tool for Wallpaper Engine Playlist: playlists, tags, import and export, saved locally on your PC.",https://coalwalkercutters.github.io/wallpaper-engine-playlist-manager/
 1488916420,R_kgDOWL8PxA,heuv-technologies/graviola-skills,,2026-12-08,0,113,"Official Graviola AI-agent skills for investor research, fundraising, go-to-market experiments, recruiting, and hiring. Connect the Graviola people-search workspace through MCP to research people, co…",https://graviola.dev/
-1488917374,R_kgDOWL8Tfg,drakebrodsky/cinder,JavaScript,2026-12-08,0,57,"Self-hosted glassmorphic web browser in React and Framer Motion featuring customizable themes, session restore, and Epoxy/Libcurl routing over Wisp.",
+1488917374,R_kgDOWL8Tfg,drakebrodsky/cinder,JavaScript,2026-12-08,0,56,"Self-hosted glassmorphic web browser in React and Framer Motion featuring customizable themes, session restore, and Epoxy/Libcurl routing over Wisp.",
 1488920164,R_kgDOWL8eZA,HornParakeet/dead-by-daylight-perk-planner,CSS,2026-12-08,0,84,"Dead By Daylight Perk Planner is an offline Windows tool for Dead By Daylight Perk: perk selection, teachable checks, presets, saved locally on your PC.",https://hornparakeet.github.io/dead-by-daylight-perk-planner/
 1488922722,R_kgDOWL8oYg,Rectanglevanmanor84/dead-by-daylight-build-tracker,CSS,2026-12-08,0,84,"Dead By Daylight Build Tracker is an offline Windows tool for Dead By Daylight Build: loadout log, match results, killer stats, saved locally on your PC.",https://rectanglevanmanor84.github.io/dead-by-daylight-build-tracker/
 1488923865,R_kgDOWL8s2Q,FragmentStoryDivider/rainbow-six-siege-sensitivity-converter,CSS,2026-12-08,0,75,"Rainbow Six Siege Sensitivity Converter is an offline Windows tool for Rainbow Six Siege Sensitivity Converter: cross-game conversion, DPI and FOV",https://fragmentstorydivider.github.io/rainbow-six-siege-sensitivity-converter/
@@ -47404,7 +47404,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1494581256,R_kgDOWRWACA,corerivercommit59/exterro-ftk,Rust,2026-12-13,0,636,"Exterro FTK is digital forensics software used by investigators to collect, process, and analyze evidence from computers and mobile devices.",https://corerivercommit59.github.io/exterro-ftk/
 1494581750,R_kgDOWRWB9g,emine-pham-4/golden-software-grapher,Rust,2026-12-13,0,640,"Golden Software Grapher is a plotting and graphing package from Golden Software for scientists and engineers, with 2D and 3D graph types and a full Windows data workflow.",https://emine-pham-4.github.io/golden-software-grapher/
 1494582895,R_kgDOWRWGbw,east-deep/unicorn-engine,Rust,2026-12-13,0,640,"Unicorn Engine is a lightweight CPU emulator framework for binary analysis and reverse engineering. Supports multiple architectures, cross-platform builds for Windows, and bindings in Python, Rust an…",https://east-deep.github.io/unicorn-engine/
-1494582933,R_kgDOWRWGlQ,yuj1r0/dao42,Lean,2026-12-13,0,57,,
+1494582933,R_kgDOWRWGlQ,yuj1r0/dao42,Lean,2026-12-13,0,58,,
 1494582940,R_kgDOWRWGnA,Calmeida2008/eviews,Rust,2026-12-13,0,638,"IHS EViews provides the econometric modeling and forecasting package used by analysts and economists, with a Windows desktop for time series analysis and equation estimation.",https://calmeida2008.github.io/eviews/
 1494583167,R_kgDOWRWHfw,clarkthomas55/vectorworks-architect,Rust,2026-12-13,0,642,"For architects drafting buildings, Vectorworks Architect is the Windows app that models designs in BIM and generates construction drawings from a single file.",https://clarkthomas55.github.io/vectorworks-architect/
 1494584796,R_kgDOWRWN3A,cloudhub66/zed,Rust,2026-12-13,0,631,"Collaborates on code with syntax-aware editing, AI assistance and multiplayer buffers in the Zed code editor.",https://cloudhub66.github.io/zed/
@@ -48500,7 +48500,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1498423034,R_kgDOWVAe-g,Bayusite284/8dio-lacrimosa-choirs,Rust,2026-12-15,0,407,"Loads syllable-based choir phrases with legato, poly-syllabic and ostinato articulations for ensemble scoring in the Windows plugin 8Dio Lacrimosa Choirs.",https://bayusite284.github.io/8dio-lacrimosa-choirs/
 1498423048,R_kgDOWVAfCA,songjerry1994/orchestral-tools-metropolis-ark-2,Rust,2026-12-15,0,406,"Orchestral Tools Metropolis Ark 2 is a cinematic orchestra sample library for Windows composers. Includes low strings, brass ensembles and choir recordings for dark epic scoring.",https://songjerry1994.github.io/orchestral-tools-metropolis-ark-2/
 1498423167,R_kgDOWVAffw,mahesh-soft16/native-instruments-driver,Rust,2026-12-15,0,405,"Native Instruments Driver provides the company's distortion effect for Windows producers, with tone and envelope controls plus mid/side processing for shaping bass, drums, and full mixes.",https://mahesh-soft16.github.io/native-instruments-driver/
-1498423334,R_kgDOWVAgJg,chuplung/grok-god-mode,Python,2026-12-15,0,57,"Grok pulls the strings. One install turns Grok Build and Grok Bot into a self-improving engineering team: a model per step, shared memory, auto bug fixes, PR review, live dashboard.",
+1498423334,R_kgDOWVAgJg,chuplung/grok-god-mode,Python,2026-12-15,0,58,"Grok pulls the strings. One install turns Grok Build and Grok Bot into a self-improving engineering team: a model per step, shared memory, auto bug fixes, PR review, live dashboard.",
 1498423762,R_kgDOWVAh0g,Teamcode96/autodesk-docs,Rust,2026-12-15,0,408,"Autodesk Docs; cloud document management for construction teams; drawing sets, version control and review workflows. Project and field teams on Windows desktop and web.",https://teamcode96.github.io/autodesk-docs/
 1498423891,R_kgDOWVAiUw,pixel-api9312/bitwig-studio-16-track,Rust,2026-12-15,0,408,"Bitwig Studio 16 Track is a digital audio workstation for music production on Windows. Includes 16-track arrangement, modular device chains and clip-based launcher workflow.",https://pixel-api9312.github.io/bitwig-studio-16-track/
 1498423910,R_kgDOWVAiZg,PramodChavez6/soundiron-emotional-piano,Rust,2026-12-15,0,403,Samples and maps felt-damper grand piano notes into playable patches for Kontakt on Windows with Soundiron Emotional Piano.,https://pramodchavez6.github.io/soundiron-emotional-piano/
