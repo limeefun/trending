@@ -191,7 +191,7 @@ item,repo_id,created,points,comments,title
 51038933,1415281133,2026-12-24,2,0,Show HN: Aman Check – An honest condition report for a used Mac
 51039956,542284380,2026-12-24,1,0,Bruno: A Note on AI-Generated PRs and Responsible Contributions
 51040000,1227376748,2026-12-24,32,2,Elixir workflows that survive application crashes
-51042083,965415649,2026-12-24,529,233,"OpenAI Codex now refuses to compose original music via MIDI, notation, and code"
+51042083,965415649,2026-12-24,529,234,"OpenAI Codex now refuses to compose original music via MIDI, notation, and code"
 51042958,1169269856,2026-12-24,2,0,Show HN: HimitsuShell – Alternative to Shc
 51046697,1421757263,2026-12-25,7,1,ReBIOS: Get legacy BIOS back on UEFI-only systems
 51047474,1414469721,2026-12-25,2,0,Orion2 Redone
@@ -212,7 +212,8 @@ item,repo_id,created,points,comments,title
 51067945,1467195923,2026-12-26,1,0,Swipterm: Boot unmodified ARM64 Linux kernels on iOS
 51070074,1482938975,2026-12-27,3,0,Intelligence as a Resource
 51073479,1255092568,2026-12-27,2,0,Stop managing your coding agents by hand
-51074654,1210941785,2026-12-27,4,0,"Show HN: Kumo Domain recon – Web recon Tool, 33 modules, no API key needed"
+51074654,1210941785,2026-12-27,5,0,"Show HN: Kumo Domain recon – Web recon Tool, 33 modules, no API key needed"
 51074767,1389869226,2026-12-27,1,1,Show HN: Yeufonic – Local AI music studio with an editable score (YuE2)
 51075759,1468373092,2026-12-27,1,0,LLM-Written Transformers for Long Algorithmic Reasoning
 51075913,1368069162,2026-12-27,3,0,Liter8: Tethered iOS27 Jailbreak for A13
+51078083,1169269856,2026-12-27,1,0,HimitsuShell: Compile bash scripts into self contained executables
