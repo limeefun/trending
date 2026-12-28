@@ -35903,7 +35903,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1425647979,R_kgDOVPmpaw,SamuelZJP/LoreNook,Python,2026-10-19,0,81,,
 1425649118,R_kgDOVPmt3g,bocoboho/wardendeck,TypeScript,2026-10-19,0,86,"Self-hosted IM ↔ local AI coding agent control plane with approvals, audit and isolation (Feishu/Lark + Claude Code)",
 1425649187,R_kgDOVPmuIw,Harmony-NG/harmony-ng,C,2026-10-19,0,549,"Open firmware and local control for Logitech Harmony Hubs and Harmony remotes: Linux 6.18, web app, IR, Bluetooth, RF remotes, plugins, MQTT and Home Assistant",
-1425652195,R_kgDOVPm54w,suoha888/suoha-serenity-skill,Python,2026-10-19,0,57,我把 Serenity 的研究方法做成了一个 AI Skill：输入任意一只 A股、港股、美股代码，它会告诉你这家公司是不是真卡点、值不值得深挖、估值还有多少空间，以及出现什么情况说明看错了。,
+1425652195,R_kgDOVPm54w,suoha888/suoha-serenity-skill,Python,2026-10-19,0,58,我把 Serenity 的研究方法做成了一个 AI Skill：输入任意一只 A股、港股、美股代码，它会告诉你这家公司是不是真卡点、值不值得深挖、估值还有多少空间，以及出现什么情况说明看错了。,
 1425653680,R_kgDOVPm_sA,clubapp8/8VPN_Windows_linux,Python,2026-10-19,0,88,,
 1425653790,R_kgDOVPnAHg,new-experement/blender-asset-studio,Python,2026-10-19,0,54,"Skills for semi-autonomous 3D asset creation in Blender with Codex and Claude Code: visual self-review, iterative fixes, and verified exports.",
 1425656254,R_kgDOVPnJvg,NeuroSaki987/tvm-recover,Python,2026-10-19,0,133,Tencent VM .tvm0 脱壳与PE重写入工具,
