@@ -31820,7 +31820,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1403866025,R_kgDOU61LqQ,kenkawakenkenke/power-struggle,Kotlin,2026-10-04,0,59,A two-player tap battle over USB-C where you physically steal battery power from your opponent.,https://kenkawamoto.com/projects/power-struggle
 1403867318,R_kgDOU61Qtg,liangmiQwQ/oxlint-flat-config,TypeScript,2026-10-04,0,52,Compose Oxlint configs from ESLint-style flat config arrays.,
 1403870583,R_kgDOU61ddw,AR13X3/halation,JavaScript,2026-10-04,0,112,"Design animated gradient backgrounds in your browser (textured glass, liquid surfaces, seamless video loops), and 3D flowers and bouquets to send as a link. Free and open source.",https://ar13x3.github.io/halation/
-1403886706,R_kgDOU62ccg,tao15359259-afk/MyLike-Enhanced,C#,2026-10-04,0,54,抖音喜欢/收藏列表本地采集与洗牌播放器（增强版：收藏全链路采集 + 先探测再加载 + 卡页自动分段跳坑）。基于 Hannah2227/MyLike (MIT) 深度改造。,
+1403886706,R_kgDOU62ccg,tao15359259-afk/MyLike-Enhanced,C#,2026-10-04,0,55,抖音喜欢/收藏列表本地采集与洗牌播放器（增强版：收藏全链路采集 + 先探测再加载 + 卡页自动分段跳坑）。基于 Hannah2227/MyLike (MIT) 深度改造。,
 1403887654,R_kgDOU62gJg,bryantmh/rush2recompiled,C++,2026-10-04,0,82,A recompilation of the N64 Classic: Rush 2,
 1403895590,R_kgDOU62_Jg,Lewewe/HyperMusicCover-Enhanced,Java,2026-10-04,0,72,"An LSPosed module that enhances the HyperOS 4 lock screen: big cover art, lyrics, an iOS-style Super Island, lock screen widgets, foldable and tablet support, and extensions. | 澎湃 OS 4 锁屏增强模块：大封面、歌词、…",https://hmce.yzc26623.top
 1403898362,R_kgDOU63J-g,caveman-ai/blocks,Go,2026-10-04,0,59,"Your agents write each script once, well, and reuse it. Verified single-file blocks in your repo's .blocks/.",
@@ -32283,7 +32283,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1407436398,R_kgDOU-PGbg,Travelerrrrrr/LCSC3D,Python,2026-10-06,0,184,Windows 便携工具：按立创 C 编号批量下载 STEP/OBJ 3D 模型，导出 Altium Designer SchLib/PcbLib 元件库，预览 3D、符号与封装，支持自更新。,
 1407444187,R_kgDOU-Pk2w,SpeakingOfBrad/BIGWORDS.PAGE,TypeScript,2026-10-06,0,203,"Full-screen text for any screen. The message lives in the URL, so there's no backend, accounts or storage.",https://bigwords.page
 1407456678,R_kgDOU-QVpg,paulomarques742/imago,Kotlin,2026-10-06,0,107,"Non-destructive photo editor for your Immich library and your phone’s gallery. Android and Windows, open source under the AGPL.",https://imago.742studio.eu
-1407471288,R_kgDOU-ROuA,supercorp-ai/superci,Rust,2026-10-06,0,54,"The open-source CI router for GitHub Actions and GitLab CI. Run jobs on your own machines, use free runner minutes, and send overflow to the cloud.",https://superci.dev
+1407471288,R_kgDOU-ROuA,supercorp-ai/superci,Rust,2026-10-06,0,55,"The open-source CI router for GitHub Actions and GitLab CI. Run jobs on your own machines, use free runner minutes, and send overflow to the cloud.",https://superci.dev
 1407478463,R_kgDOU-Rqvw,hypersniper05/MCP-Image-Generator-Uncensored,Python,2026-10-06,0,123,Self-hosted MCP server for image generation and editing with the uncensored Qwen-Image-2.1 model,
 1407480319,R_kgDOU-Rx_w,PolyU-VCLab/OmniCompass,Python,2026-10-06,0,135,OmniCompass: A Holistic Benchmark for Omni-Modal Video Grounding and Understanding,https://omnicompass.netlify.app/
 1407499667,R_kgDOU-S9kw,superhero-tech/grill-pm,,2026-10-06,0,53,Pressure-test engineering tasks and product proposals before committing to the wrong next step.,
@@ -38196,7 +38196,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1438297542,R_kgDOVbqtxg,navarisun1982/comfyui-motion-previs-studio,TypeScript,2026-10-29,0,85,"Open-source 3D camera, character & motion previs studio replacing Higgsfield 3D-Jutsu for AI video.",
 1438298447,R_kgDOVbqxTw,wangshen233/appleservices-family-private,,2026-10-29,0,90,"Private AppleServices workspace with iCloud activation, purchase, region and Family Sharing workflows",
 1438299129,R_kgDOVbqz-Q,TTNAN/yinshi,Python,2026-10-29,0,98,吟诗：给古诗自动注上拼音的诗词阅读器。宣纸水墨风设计，接入海量古诗词库，可按诗名、诗人、诗句搜索；支持横排、竖排、田字格三种版式，多音字按统编语文教材读音校正，也可点字改音，并可切换吟诵旧读；附带遮字背诵、飞花令、今日一诗，一键打印、导出图片、复制带拼音文本。适合孩子学古诗、家长辅导和课堂教学，手机电脑都能用。,https://ttnan.github.io/yinshi/
-1438299404,R_kgDOVbq1DA,testland/qa-skills,,2026-10-29,0,54,Testland QA skills for Claude: install-ready plugin packs built from testland/qa,https://testland.io/plugins
+1438299404,R_kgDOVbq1DA,testland/qa-skills,,2026-10-29,0,53,Testland QA skills for Claude: install-ready plugin packs built from testland/qa,https://testland.io/plugins
 1438310777,R_kgDOVbrheQ,inclusionAI/IDM,Python,2026-10-29,0,244,Official code for Intrinsic Distribution Matching (IDM).,https://www.inclusion-ai.org/IDM/
 1438314232,R_kgDOVbru-A,danieledjang1-jpg/baking-solution-website,JavaScript,2026-10-29,0,113,baking-solution-website,
 1438315186,R_kgDOVbrysg,kanaworksai-hue/kanaworks-sakuga-vfx,C#,2026-10-29,0,63,"Free hand-drawn anime-style VFX for Unity, Godot and web games: 90 effects, 9 elements, one-call players. Free to use with credit to @KanaWorks_AI.",
@@ -41181,7 +41181,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1454790563,R_kgDOVrZXow,sinhong2011/mypack,Go,2026-11-12,0,140,"Turn websites into standalone desktop apps. Build, install, update, and manage your web apps — all locally.",https://mypack.pages.dev
 1454806476,R_kgDOVraVzA,CrommaAI/crommacode,,2026-11-12,0,180,"CrommaCode — the gamified IDE for coding agents. Watch Claude Code, Codex, Gemini CLI, Cursor CLI or OpenCode work as a game, and send a swarm of worker agents. Free for macOS, Windows and Linux.",https://cromma.ai/code
 1454818961,R_kgDOVrbGkQ,wm-1688/dsh-workbench,Python,2026-11-12,0,271,公众号创作工作台 · DSH 插件：选题 → 写稿 → 审稿 → 排版 → 配图 全流程,
-1454819977,R_kgDOVrbKiQ,H0yeR404/weims-vgpu,C#,2026-11-12,0,54,"Windows WHPX/Vulkan integration for Reims vGPU: pinned sources, shared guest RAM, reproducible build scripts and multilingual documentation",
+1454819977,R_kgDOVrbKiQ,H0yeR404/weims-vgpu,C#,2026-11-12,0,55,"Windows WHPX/Vulkan integration for Reims vGPU: pinned sources, shared guest RAM, reproducible build scripts and multilingual documentation",
 1454833087,R_kgDOVrb9vw,akelabs/antigravity-pulse,,2026-11-12,0,63,Live tok/s and context-capacity capsule beside Turbo in Google Antigravity 2.0,https://github.com/akelabs/antigravity-pulse/releases/latest
 1454834129,R_kgDOVrcB0Q,zhidun2027/zhidun,C,2026-11-12,0,87,"Android APK hardening — DEX encryption, native shell engine, anti-tamper. Fully documented and auditable.",
 1454840428,R_kgDOVrcabA,Rain-dust/HowToCompeteBetter,Python,2026-11-12,0,94,高性价比大学生竞赛指南：10章按问题查，27项连续制作参考、73条赛事入口、Agent数模教程与真题复现。,https://rain-dust.github.io/HowToCompeteBetter/
@@ -42367,7 +42367,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1462568283,R_kgDOVy0FWw,jdirr/morphoGen,Python,2026-11-18,0,104,Morphological modelling and generation of virtual microstructures for RVE studies,
 1462576044,R_kgDOVy0jrA,beita6969/BaseRSI,Python,2026-11-18,0,68,BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization,
 1462579451,R_kgDOVy0w-w,SANTHAN-KUMAR/kllm,Python,2026-11-18,0,63,"Free GPU backend for Claude Code, opencode and any OpenAI client: runs Qwen or any GGUF on Kaggle's free T4s behind a local OpenAI + Anthropic API. Starts, rotates and stops the notebooks for you. No…",https://santhan-kumar.github.io/kllm/
-1462579728,R_kgDOVy0yEA,Mafifrizi/ciel,C++,2026-11-18,0,54,"Hey nerds, welcome in.",
+1462579728,R_kgDOVy0yEA,Mafifrizi/ciel,C++,2026-11-18,0,55,"Hey nerds, welcome in.",
 1462582734,R_kgDOVy09zg,iamshakibali/editorial-taste,Python,2026-11-18,0,53,"Claude Code plugin for building and redesigning sites in a monochrome, editorial, photography-led style: Geist type, a 5px rhythm, glass instead of shadows, buttery motion, and isometric hairline ill…",
 1462586416,R_kgDOVy1MMA,ingridha894-ship-it/coregold-usdt-vcc-cursor-claude-code-ai-coding-guide,,2026-11-18,0,108,面向程序员和独立开发者，教你如何用 CoreGold 虚拟卡一分钟搞定 Cursor Pro、GitHub Copilot 及 Claude Code 的高频续费与防锁卡。,https://app.coregold.io/signup?invite_code=ADvlj9b
 1462605053,R_kgDOVy2U_Q,Nyxera0x/simulator,JavaScript,2026-11-18,0,68,"A Claude Code skill that rebuilds any industry as a live simulator in the format of a reference video: toy-scale models built by subagents, a product UI, one camera, a collision sweep, a 60 fps film.",
@@ -45053,7 +45053,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1480124016,R_kgDOWDjmcA,LoveRain1997/H3-AutoVideo-Skillpack,Python,2026-12-02,0,187,,
 1480129657,R_kgDOWDj8eQ,scifx/arturo-blender,Python,2026-12-02,0,125,用 Arturo 编排 Blender的创意工作流程,
 1480129721,R_kgDOWDj8uQ,eric-thy/100bcards,HTML,2026-12-02,0,118,1 in 100 Billion · 1000亿分之一 — 从地球历史上的所有人类中抽一张卡 · Release v1.0.0: https://github.com/eric-thy/100bcards/releases/tag/v1.0.0,https://eric-thy.github.io/100bcards/
-1480132205,R_kgDOWDkGbQ,l395624064/LanWork,JavaScript,2026-12-02,0,54,LanWork · Windows 局域网任务协作与 AI 助手 | LAN task collaboration with AI agents for Windows,
+1480132205,R_kgDOWDkGbQ,l395624064/LanWork,JavaScript,2026-12-02,0,54,LanWork Community · 局域网多 Agent 协作框架 | LAN collaboration SDK for people and AI agents,https://lanwork.online/
 1480147628,R_kgDOWDlCrA,thenayr/vivr,C,2026-12-02,0,91,"VIVR - VR for VI: play the game in PS VR2 on a jailbroken PS5 / PS5 Pro (FW 13.60). Stereo 3D at 90 Hz, head tracking, eye-tracked foveated sharpening, in-game menu, flight stick and G29 wheel suppor…",
 1480151461,R_kgDOWDlRpQ,VoxNexusAI/VoxNexus-ASR-Demo,Swift,2026-12-02,0,115,"Official 6-platform on-device & self-hosted ASR reference apps (Android, iOS, macOS, Windows, Linux & Self-Hosted Web) built on VoxNexus-sherpa-mnn & Silero VAD",
 1480154182,R_kgDOWDlcRg,zxfsadly/chinese-writing-skills,Python,2026-12-02,0,158,通用中文写作去模板技巧：自然叙事、对白、删冗、改写示例与本地文本检查。,
@@ -46269,7 +46269,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1489326154,R_kgDOWMVQSg,ktgster/physics-informed-ml,Jupyter Notebook,2026-12-09,0,81,"23 Jupyter notebooks giving a hands-on overview of physics-informed and scientific machine learning: PINNs, neural operators, SINDy, neural ODEs, Kalman filters, Bayesian optimization, GNNs, generati…",
 1489341166,R_kgDOWMWK7g,haskaomni/koma-rig,TypeScript,2026-12-09,0,403,,https://koma.vibeshell.ai
 1489368988,R_kgDOWMX3nA,Jonnyhlkw/free-home-line,Python,2026-12-09,0,1151,"家宽自由 · Free home-broadband lines, zero budget — screened residential exits, relay entries, one subscription with speed/account split and self-healing patrols",
-1489374328,R_kgDOWMYMeA,di-omics/autonomous-lab-instruments,JavaScript,2026-12-09,0,54,"OpenRSI instrument hall: 775 catalog entries in 3D, each with a public source and a simulated twin, 5 simulated workcells, and driver or API evidence where it was found. Simulation only.",https://di-omics.github.io/autonomous-lab-instruments/
+1489374328,R_kgDOWMYMeA,di-omics/autonomous-lab-instruments,JavaScript,2026-12-09,0,55,"OpenRSI instrument hall: 775 catalog entries in 3D, each with a public source and a simulated twin, 5 simulated workcells, and driver or API evidence where it was found. Simulation only.",https://di-omics.github.io/autonomous-lab-instruments/
 1489378933,R_kgDOWMYedQ,Hazrat-Ali9/Software-Security,,2026-12-09,0,70,🚀 Software ✈ Security 🛩 Engineering 🛬 is 🚁 a 🛸 knowledge 🛼 hub 🏠 dedicated 🏭 to 🏬 understanding 🏫 designing 🏩 implementing 🏦 testing 🏢 and 🕌 maintaining ⚽ secure ⚾ software 🥎 systems 🏀,https://github.com/Hazrat-Ali9/Software-Security
 1489379914,R_kgDOWMYiSg,Hazrat-Ali9/Product-Engineering,,2026-12-09,0,69,🎒 Product 🛍 Engineering 🥾 is 💎 a 📔 multidisciplinary 📕 engineering 📗 discipline 📘 focused 📙 on 📓 transforming 📚 ideas 📒 user 💊 needs 🧲 and 📡 business ☎ opportunities 🦺 into 🧥 valuable 💄reliable 🪖 sca…,https://github.com/Hazrat-Ali9/Product-Engineering
 1489380337,R_kgDOWMYj8Q,Hazrat-Ali9/Agentic-Engineering,,2026-12-09,0,69,🏯 Agentic 🏭 Engineering 🏫 is 🏦 an 🏤 AI 🧱 engineering 🏡 discipline 🏕 focused 🏠 on 🚞 designing 🚋 building 🚃 evaluating 🚒 deploying ✈ intelligent 🪂 systems 🛸capable 🚀 of 🚠 pursuing 🚟 goals 🚢 through ☂ r…,https://github.com/Hazrat-Ali9/Agentic-Engineering
