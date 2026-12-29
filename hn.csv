@@ -209,7 +209,7 @@ item,repo_id,created,points,comments,title
 51061244,1455895233,2026-12-26,3,2,I don't believe in Security updates. $180 USD in Bitcoin if you prove me wrong
 51065778,11008207,2026-12-26,2,0,Vitess restricts pull requests from external contributors
 51066402,1434500275,2026-12-26,3,0,Vantage – Open-source homelab monitoring with hardware-shaped dashboards
-51067945,1467195923,2026-12-26,4,0,Swipterm: Boot unmodified ARM64 Linux kernels on iOS
+51067945,1467195923,2026-12-26,23,9,Swipterm: Boot unmodified ARM64 Linux kernels on iOS
 51070074,1482938975,2026-12-27,3,0,Intelligence as a Resource
 51073479,1255092568,2026-12-27,2,0,Stop managing your coding agents by hand
 51074654,1210941785,2026-12-27,5,0,"Show HN: Kumo Domain recon – Web recon Tool, 33 modules, no API key needed"
@@ -219,8 +219,8 @@ item,repo_id,created,points,comments,title
 51078083,1169269856,2026-12-27,1,0,HimitsuShell: Compile bash scripts into self contained executables
 51084984,1481509577,2026-12-28,2,0,"Virtualized geometry for WebGPU, streamed from static HTTP hosting"
 51086938,1454260557,2026-12-28,1,0,Show HN: Flimsy – Local-first visual UI studio for React/Tailwind with AST sync
-51087218,1454461892,2026-12-28,2,1,Ratspace 0.5: Persistent Linux/Wayland Desktops over SSH and P2P
-51087392,29455529,2026-12-28,28,0,Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account
+51087218,1454461892,2026-12-28,3,3,Ratspace 0.5: Persistent Linux/Wayland Desktops over SSH and P2P
+51087392,29455529,2026-12-28,29,0,Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account
 51088117,1402635154,2026-12-28,7,2,Veda: The First AI Native Operating System Released v0.2.0
 51088695,16408992,2026-12-28,2,1,Neovim maintainers no longer accepting improvements to netrw
 51092557,40997482,2026-12-28,3,0,Vim: Opening a crafted file runs OS commands despite modelinestrict and sandbox
