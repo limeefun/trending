@@ -33098,7 +33098,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1412940039,R_kgDOVDfBBw,IGL-HKUST/PURE,Python,2026-10-10,0,77,[ACM MM 2026] PURE: Refining Feed-forward 3D Reconstruction with Unlabeled Post-training,https://funnyguy525.github.io/PURE-Page/
 1412948279,R_kgDOVDfhNw,bitemyapp/sekka,Rust,2026-10-10,0,67,"An experimental NixOS desktop distribution with the Genkan installer, Aizome desktop, Tatami window manager, and Yukimi system manager.",
 1412950067,R_kgDOVDfoMw,nschlaepfer/Netal,Metal,2026-10-10,0,60,"NVIDIA DLSS, translated and rebuilt for Metal. In-game Super Resolution and neural Frame Generation on Mac, plus experimental DLSS 5 neural rendering on still frames. Bring your own supported NVIDIA…",https://github.com/nschlaepfer/Netal/releases/tag/v0.1.0
-1412966016,R_kgDOVDgmgA,Magerko/landing-skill,JavaScript,2026-10-10,0,51,"Скилл для Claude Code: лендинги, которые не выглядят как вайб-код",
+1412966016,R_kgDOVDgmgA,Magerko/landing-skill,JavaScript,2026-10-10,0,52,"Скилл для Claude Code: лендинги, которые не выглядят как вайб-код",
 1412966967,R_kgDOVDgqNw,tab16360/flowcat,Swift,2026-10-10,0,66,"Native macOS Menu Bar Traffic Monitor: Process Rankings, Wi-Fi Statistics, Daily/Weekly/Monthly Traffic 原生 macOS 菜单栏流量喵：进程排行、按 Wi-Fi 统计、今日/昨日/月流量",https://tab16360.github.io/flowcat/
 1412969730,R_kgDOVDg1Ag,JohnWatsoon/WatTunnel,Go,2026-10-10,0,212,"Fast, encrypted TCP/UDP tunnel that keeps working when the network only lets ping through. ICMP, UDP, TCP, TLS, WebSocket, HTTP/2 and gRPC carriers in one process.",https://t.me/WatxDev
 1412975353,R_kgDOVDhK-Q,ddouworld/mcd-menu-stage,HTML,2026-10-10,0,85,麦麦出场图鉴：基于麦当劳 MCP 的预算选餐 Skill，先领券再推荐，剪影猜谜 HTML 菜单与 PNG 海报导出。,
@@ -33952,7 +33952,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1416854405,R_kgDOVHN7hQ,walter-io/workbuddy-console,JavaScript,2026-10-13,0,65,管理WorkBuddy账号，自动签到做任务，找免费模型，反向代理wb的token到其他agent,
 1416857032,R_kgDOVHOFyA,esasr/esasr,Python,2026-10-13,0,88,,
 1416860190,R_kgDOVHOSHg,lz59970062/harness-reins,Python,2026-10-13,0,194,,
-1416865134,R_kgDOVHOlbg,Locme/Banjo-ReTooie,C,2026-10-13,0,51,,
+1416865134,R_kgDOVHOlbg,Locme/Banjo-ReTooie,C,2026-10-13,0,52,,
 1416873897,R_kgDOVHPHqQ,temaniak/Silver-K,C++,2026-10-13,0,78,Novation KS/K-Station 56300 emulation,
 1416877602,R_kgDOVHPWIg,lokal-music/mobile,Dart,2026-10-13,0,164,Just a cheeky mobile version,https://lokal-music.github.io/mobile/
 1416877883,R_kgDOVHPXOw,Xiangyu-CAS/ReaCut,TypeScript,2026-10-13,0,220,"Open-source AI video editor, a CapCut alternative, built with REA",https://reacut.app/
@@ -34243,7 +34243,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1419440386,R_kgDOVJrxAg,Tunefish92/Aurora-Theme,JavaScript,2026-10-14,0,69,"A modern theme plugin for the Unraid webGUI: new colours and fonts, a sidebar layout, card-based Dashboard, compact Docker list with groups and WebUI links, and a built-in Stats page. Dark and light,…",
 1419442607,R_kgDOVJr5rw,GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS,C++,2026-10-14,0,289,EA SPORTS UFC 3 (PS4) native port for Linux and Windows — SacredFire/bbport runtime + shadPS4-derived Vulkan renderer,
 1419451472,R_kgDOVJscUA,RecompPort/pandora-tower-pc,,2026-10-14,0,79,"Pandora's Tower PC v1.0 Native Windows port created using static recompilation (wiikit). Does not include any game files: you'll need your own copy (ISO), and the game is compiled on your PC during i…",
-1419453310,R_kgDOVJsjfg,orailnoor/NativOS-GSI,Kotlin,2026-10-14,0,51,NativOS is an experimental Linux-first Android GSI combining an Ubuntu/Phosh desktop with Android apps and hardware support. Features integrated Linux startup and APT package management. Boot-tested…,
+1419453310,R_kgDOVJsjfg,orailnoor/NativOS-GSI,Kotlin,2026-10-14,0,52,NativOS is an experimental Linux-first Android GSI combining an Ubuntu/Phosh desktop with Android apps and hardware support. Features integrated Linux startup and APT package management. Boot-tested…,
 1419458453,R_kgDOVJs3lQ,happyme531/open_rknpu2_lm_infer,Rust,2026-10-14,0,176,"Fully open-source, high-performance LLM inference engine for the RK3588 NPU",
 1419484414,R_kgDOVJuc_g,arpan2711/quickRS-player,Rust,2026-10-14,0,106,"A free practice player for your own Rocksmith 2014 songs: scrolling tab, loops, slow-down, scoring, Real Tone Cable support, and a psarc-to-feedpak converter (Windows)",
 1419534861,R_kgDOVJxiDQ,tajirhas9/pdf2epub-ai,Python,2026-10-14,0,414,LLM-assisted PDF to reflowable EPUB3 converter,
@@ -39527,7 +39527,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1446282490,R_kgDOVjSE-g,SPIN0ZAi/nup-extractor,Rust,2026-11-04,0,95,"Nintendo Switch 1 & 2 NUP Extractor and Packer. A fast, native Windows & Linux desktop tool to extract, inspect, verify, browse, and repack Nintendo .nup game archives, including Base games, Updates,…",https://spin0zai.github.io/nup-extractor/
 1446303515,R_kgDOVjTXGw,cclank/lanshu-html-ppt-templates,HTML,2026-11-04,0,230,20 self-contained HTML presentation templates · 226 slides · one reusable AI skill by Lanshu.,https://ppt.lanshuagent.com/
 1446309840,R_kgDOVjTv0A,Antiadvocate/fefw-editor,Python,2026-11-04,0,72,Fire Emblem Fortune Weaver Save Editor,
-1446311488,R_kgDOVjT2QA,git-nimrod/glass-panes,Kotlin,2026-11-04,0,51,A software only takeover of the Lululemon Studio Mirror designed for home assistant.,
+1446311488,R_kgDOVjT2QA,git-nimrod/glass-panes,Kotlin,2026-11-04,0,51,Lemon Glass Panes: turn a Lululemon Studio Mirror into a Home Assistant display.,
 1446319425,R_kgDOVjUVQQ,itsRealZhi/ZhiThemes,C++,2026-11-04,0,226,REAL PS5 Themes,
 1446319503,R_kgDOVjUVjw,Windscribe/hydra,Rust,2026-11-04,0,58,User owned Windscribe entry servers,
 1446324543,R_kgDOVjUpPw,frostming/dsh-hongguo,JavaScript,2026-11-04,0,207,DSH plugin: watch Hongguo short dramas in the right sidebar while the agent works (built on openhongguo),

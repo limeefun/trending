@@ -193,7 +193,7 @@ item,repo_id,created,points,comments,title
 51040000,1227376748,2026-12-24,32,2,Elixir workflows that survive application crashes
 51042083,965415649,2026-12-24,529,234,"OpenAI Codex now refuses to compose original music via MIDI, notation, and code"
 51042958,1169269856,2026-12-24,2,0,Show HN: HimitsuShell – Alternative to Shc
-51046697,1421757263,2026-12-25,131,81,ReBIOS: Get legacy BIOS back on UEFI-only systems
+51046697,1421757263,2026-12-25,136,85,ReBIOS: Get legacy BIOS back on UEFI-only systems
 51047474,1414469721,2026-12-25,2,0,Orion2 Redone
 51050578,1402635154,2026-12-25,2,0,"Veda 0.2.0 Runs Local LLM, TTS, and STT"
 51052289,357728969,2026-12-25,3,0,"Show HN: Codeverify.dev detected 6 H, 23 Med and 16L priority bugs in Bun for $7"
@@ -209,7 +209,7 @@ item,repo_id,created,points,comments,title
 51061244,1455895233,2026-12-26,3,2,I don't believe in Security updates. $180 USD in Bitcoin if you prove me wrong
 51065778,11008207,2026-12-26,2,0,Vitess restricts pull requests from external contributors
 51066402,1434500275,2026-12-26,3,0,Vantage – Open-source homelab monitoring with hardware-shaped dashboards
-51067945,1467195923,2026-12-26,28,10,Swipterm: Boot unmodified ARM64 Linux kernels on iOS
+51067945,1467195923,2026-12-26,29,10,Swipterm: Boot unmodified ARM64 Linux kernels on iOS
 51070074,1482938975,2026-12-27,3,0,Intelligence as a Resource
 51073479,1255092568,2026-12-27,2,0,Stop managing your coding agents by hand
 51074654,1210941785,2026-12-27,5,0,"Show HN: Kumo Domain recon – Web recon Tool, 33 modules, no API key needed"
@@ -233,3 +233,4 @@ item,repo_id,created,points,comments,title
 51112880,1451288212,2026-12-30,3,0,TinyASR
 51113662,41881900,2026-12-30,1,0,Get More Screen Real Estate for Code in VS Code
 51118657,1404192386,2026-12-30,1,0,Show HN: OpenCardboard – Open-source video editor you control by chat
+51120859,1492442390,2026-12-30,1,0,API World Bench and AWM Harness (Godot 4 and Sam 3) for Physical Video
