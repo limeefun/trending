@@ -29066,7 +29066,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1388388166,R_kgDOUsEfRg,Stanford-TML/homebody,Python,2026-09-26,0,326,"A Humanoid That Explores, Remembers, and Acts on Its Own",http://tml.stanford.edu/homebody/
 1388392163,R_kgDOUsEu4w,francozanardi/papermotion,TypeScript,2026-09-26,0,59,"Paper-cutout animated shorts, made entirely in code by AI agents.",
 1388392258,R_kgDOUsEvQg,arodland/Data2G,C++,2026-09-26,0,97,An HF data modem for amateur radio,
-1388401672,R_kgDOUsFUCA,RidgeRacerForever/RidgeRacerType4Modernized,C,2026-09-26,0,53,R4: Ridge Racer Type 4 (USA) statically recompiled with psxrecomp + recomp-ui,
+1388401672,R_kgDOUsFUCA,RidgeRacerForever/RidgeRacerType4Modernized,C,2026-09-26,0,54,R4: Ridge Racer Type 4 (USA) statically recompiled with psxrecomp + recomp-ui,
 1388414628,R_kgDOUsGGpA,elekloader/elekloader,C,2026-09-26,0,161,"An open modding platform for Elektron instruments: a shop of mods, a builder (in your browser or on your computer) that makes a custom OS from your own stock file, and an SDK and shared core for mod…",https://elekloader.github.io/elekloader/
 1388423184,R_kgDOUsGoEA,binbingwu/Multi-Agent-Game-Localizer,Python,2026-09-26,0,158,Multi Agent 游戏汉化器：Claude 作为主控（Orchestrator），本地小模型作为翻译子 Agent，本机生成汉化补丁,
 1388428578,R_kgDOUsG9Ig,ALittle-Cool/FX97,,2026-09-26,0,63,FX97 拳皇97对战辅助：下载、文档、交流与问题反馈,
@@ -30806,7 +30806,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1400382351,R_kgDOU3gjjw,nodemaven/serpmaven,Python,2026-10-01,0,171,"SERP Maven: self-hosted Google search scraper for Python and SERP API alternative. Google results as JSON from a real Chrome browser and your own residential proxy, with an HTTP API and an MCP server…",https://go.nodemaven.com/serpmaven
 1400429142,R_kgDOU3jaVg,henrydennis/petal,Python,2026-10-01,0,116,"A fast, exact disk-space explorer for macOS with a live sunburst chart. Rust + GPUI.",https://henrydennis.com
 1400450210,R_kgDOU3ksog,QingniaoDawn/Antigravity-YiJianHanHua,Python,2026-10-01,0,294,"Antigravity（Google Agentic IDE）Windows / macOS / Linux 三平台一键汉化，适配 Antigravity App 2.42.0，25,311 个翻译配置项，覆盖远程智能体、内置插件面板、原生菜单及权限提示，支持一键还原，永久免费。",https://github.com/QingniaoDawn/Antigravity-YiJianHanHua/releases/latest
-1400456429,R_kgDOU3lE7Q,emmanuelhugnot/300CC-V2,,2026-10-01,0,53,Open-source paste extruder for LDM 3D printing,
+1400456429,R_kgDOU3lE7Q,emmanuelhugnot/300CC-V2,,2026-10-01,0,54,Open-source paste extruder for LDM 3D printing,
 1400483976,R_kgDOU3mwiA,gentpan/LiteZip,Swift,2026-10-01,0,109,免费开源的原生 macOS 压缩与解压工具。支持 ZIP / 7Z 压缩解压、RAR 解压、加密分卷、目录预览和 Finder 右键操作，文件完全在本机处理。,https://litezip.app
 1400487894,R_kgDOU3m_1g,Pengjingyu1992/Compositor-ZH,Swift,2026-10-01,0,204,"叠绘 / Compositor 中文本地化、修复与完善。基于 Robbie Tilton 的 Compositor，借鉴 Terry Jia 的 Pentrado，感谢两位作者。Chinese localization and improvements for Compositor, with thanks to Robbie Tilton and Terry Jia (Pentrado).",
 1400502454,R_kgDOU3n4tg,codomagia/Antigravity-Gateway,,2026-10-01,0,71,"Antigravity в России с любым защищённым соединением, стабильное соединение без разрывов и ошибок 400",
@@ -32371,7 +32371,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1408079933,R_kgDOU-2YPQ,Gumpolas/TooTawersRecomp,C,2026-10-07,0,126,"A native Windows PC port of The Lord of the Rings: The Two Towers (Xbox, USA, 2002), made by static recompilation. It needs your own copy of the game, either the disc image (ISO) or an extracted fold…",
 1408086309,R_kgDOU-2xJQ,soumatheusgomes/framework-5p,,2026-10-07,0,88,Framework 5P: cinco passos para a oferta ideal e para escala. Workflow e prompt guiado para usar com IA.,
 1408097711,R_kgDOU-3drw,derrickwheals/downwrite,Swift,2026-10-07,0,58,"A quiet, native Markdown editor for the Mac — light-weight, beautiful to type in, and happy to be your default .md app. Markdown syntax disappears while you read and comes back when your cursor touch…",
-1408099269,R_kgDOU-3jxQ,fishmingyu/agent-infra-cookbook,Python,2026-10-07,0,53,"Learn how agents work by building one: an agent runtime in Python's standard library, one layer at a time, with interactive lessons that need no API key.",https://fishmingyu.github.io/agent-infra-cookbook/
+1408099269,R_kgDOU-3jxQ,fishmingyu/agent-infra-cookbook,Python,2026-10-07,0,54,"Learn how agents work by building one: an agent runtime in Python's standard library, one layer at a time, with interactive lessons that need no API key.",https://fishmingyu.github.io/agent-infra-cookbook/
 1408099396,R_kgDOU-3kRA,beianchuqing111/agentic-kb,Python,2026-10-07,0,52,法规/规程知识库智能体:混合检索(bge-m3 稠密+稀疏 → 服务端 RRF → 交叉编码器重排)+ GraphRAG + 带三道闸与审计的 ReAct 智能体。含检索质量评测设施、FastAPI 接口与 React 界面。,
 1408116036,R_kgDOU-4lRA,Odyphus/MathModel-Copilot,Python,2026-10-07,0,81,"面向国赛 CUMCM、美赛 MCM/ICM 的数学建模 AI 助手与 Agent Skill：审题、模型比较、Python 运行、结果核验、论文辅助和团队协作。Mathematical modeling AI copilot for CUMCM and MCM/ICM, with reproducible workflows and a local workbench.",
 1408118748,R_kgDOU-4v3A,Aunlyn/hongguo-assistant,,2026-10-07,0,83,红果短剧助手（红果电脑版 / 红果 PC 客户端），一款非官方红果免费短剧桌面播放器，支持 Windows 和 macOS。提供短剧播放、分类浏览、榜单推荐、收藏同步、预约、弹幕评论、刷剧模式及小窗播放等功能。,https://hgast.top
@@ -32480,7 +32480,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1408672361,R_kgDOU_aiaQ,Pama-Lee/MacMiniMode,Swift,2026-10-07,0,216,"Keep a plugged-in MacBook awake with the lid closed: clamshell mode without an external display, auto-off on battery. 让 MacBook 合盖不休眠，当 Mac mini 用。",https://github.com/Pama-Lee/MacMiniMode/releases/latest
 1408673153,R_kgDOU_algQ,snuri00/psp-web-recomp,C++,2026-10-07,0,447,"PSP games in the browser, static recompilation to WebAssembly, an HLE kernel and a WebGL2 renderer",
 1408673883,R_kgDOU_aoWw,pacewisdomhq/TutorLoom,TypeScript,2026-10-07,0,108,"Self-hosted, multi-tenant learning management system (LMS) for training institutes and teams: course builder, trainer and student portals, progress tracking. Django + React. Apache-2.0.",https://www.tutorloom.io/
-1408684718,R_kgDOU_bSrg,Coockie1173/Janus-Project,C++,2026-10-07,0,53,PC Port for GoldenEye Wii,
+1408684718,R_kgDOU_bSrg,Coockie1173/Janus-Project,C++,2026-10-07,0,54,PC Port for GoldenEye Wii,
 1408716687,R_kgDOU_dPjw,orange2ai/podcast-to-article,Python,2026-10-07,0,202,把多人对谈播客的逐字稿整理成可发布长文的 Agent Skill：换轴成文、人名校准、精简三分之一、去 AI 味自检。An agent skill that turns podcast transcripts into publishable articles.,
 1408720000,R_kgDOU_dcgA,NygenAnalytics/CyteArc,Python,2026-10-07,0,55,"Fast, out-of-core single-cell analysis in Python for RNA, ATAC, protein, and multi-omic data, scaling to 100M+ cells. Mount remote datasets, work within a memory budget, and trace every result throug…",https://docs.nygen.io/CyteArc/
 1408721272,R_kgDOU_dheA,linyi-ui/ui-motion-skill,Python,2026-10-07,0,74,UI/UX动效交互：让 AI 做出高级交互动效的 skill（Claude Code / Codex / Cursor）,

@@ -174,7 +174,7 @@ item,repo_id,created,points,comments,title
 51006161,1404501495,2026-12-22,1,0,Show HN: Tivano – A native macOS app that runs your coding agents as a team
 51007786,1169269856,2026-12-22,1,0,HimitsuShell: Compile bash scripts into self contained obfuscated executables
 51010244,1476861668,2026-12-22,2,0,LibreOffice Writer and MS Word alternative with high fidelity
-51016887,1407655116,2026-12-23,139,65,Tiny Hat Linux – the new distro for old computers
+51016887,1407655116,2026-12-23,139,66,Tiny Hat Linux – the new distro for old computers
 51017106,1409334756,2026-12-23,1,1,Awesomic – AI workspace for your team
 51018500,1337922113,2026-12-23,2,0,Show HN: Just Dashboard – a self-hosted control panel for a single Linux server
 51018747,679343504,2026-12-23,2,0,Cognee: Open-source agent memory SDK
@@ -193,7 +193,7 @@ item,repo_id,created,points,comments,title
 51040000,1227376748,2026-12-24,32,2,Elixir workflows that survive application crashes
 51042083,965415649,2026-12-24,529,234,"OpenAI Codex now refuses to compose original music via MIDI, notation, and code"
 51042958,1169269856,2026-12-24,2,0,Show HN: HimitsuShell – Alternative to Shc
-51046697,1421757263,2026-12-25,100,44,ReBIOS: Get legacy BIOS back on UEFI-only systems
+51046697,1421757263,2026-12-25,112,70,ReBIOS: Get legacy BIOS back on UEFI-only systems
 51047474,1414469721,2026-12-25,2,0,Orion2 Redone
 51050578,1402635154,2026-12-25,2,0,"Veda 0.2.0 Runs Local LLM, TTS, and STT"
 51052289,357728969,2026-12-25,3,0,"Show HN: Codeverify.dev detected 6 H, 23 Med and 16L priority bugs in Bun for $7"
@@ -209,7 +209,7 @@ item,repo_id,created,points,comments,title
 51061244,1455895233,2026-12-26,3,2,I don't believe in Security updates. $180 USD in Bitcoin if you prove me wrong
 51065778,11008207,2026-12-26,2,0,Vitess restricts pull requests from external contributors
 51066402,1434500275,2026-12-26,3,0,Vantage – Open-source homelab monitoring with hardware-shaped dashboards
-51067945,1467195923,2026-12-26,27,9,Swipterm: Boot unmodified ARM64 Linux kernels on iOS
+51067945,1467195923,2026-12-26,28,10,Swipterm: Boot unmodified ARM64 Linux kernels on iOS
 51070074,1482938975,2026-12-27,3,0,Intelligence as a Resource
 51073479,1255092568,2026-12-27,2,0,Stop managing your coding agents by hand
 51074654,1210941785,2026-12-27,5,0,"Show HN: Kumo Domain recon – Web recon Tool, 33 modules, no API key needed"
@@ -229,4 +229,4 @@ item,repo_id,created,points,comments,title
 51103716,16408992,2026-12-29,5,0,Neovim Uses Libghostty
 51104269,1440041279,2026-12-29,2,0,Show HN: Thencee Handoffs – Share agent sessions with teammates or other agents
 51105804,1437746089,2026-12-29,2,0,StrixFold – Run DeepSeek-v4.1-Flash on Two AMD Strix Halo Mini PCs
-51105902,1460241202,2026-12-29,2,1,"Show HN: Pronunciada, offline pronunciation scoring in 31 MB (35 languages)"
+51105902,1460241202,2026-12-29,3,1,"Show HN: Pronunciada, offline pronunciation scoring in 31 MB (35 languages)"
