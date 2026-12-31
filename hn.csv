@@ -236,3 +236,5 @@ item,repo_id,created,points,comments,title
 51120859,1492442390,2026-12-30,1,0,API World Bench and AWM Harness (Godot 4 and Sam 3) for Physical Video
 51126790,71056775,2026-12-31,3,1,"Domains, persistent windows in kitty without a multiplexer"
 51129535,725205304,2026-12-31,3,0,Run and train LLMs and diffusion models locally
+51132029,812044182,2026-12-31,2,0,MCP Toolbox for Databases
+51132596,1451288212,2026-12-31,3,0,"Telegram's TinyASR – Speech recognition in 75 languages, 38 MB per model"
