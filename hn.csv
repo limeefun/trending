@@ -203,9 +203,10 @@ item,repo_id,created,points,comments,title
 51054518,1273885219,2026-12-25,28,3,Hyper – Distributed Firecracker VM Orchestrator Written in Elixir
 51054631,1401308550,2026-12-25,2,0,Into the Woods: Bringing Animated Forests to Real-Time Path Tracing
 51056867,1154470875,2026-12-26,2,0,Show HN: LabWired is an open HW simulator. Design electronics in the browser
-51058797,1299472893,2026-12-26,5,1,"BetterWright: Playwright browser for AI – encrypted vault, CAPTCHA solving"
+51058797,1299472893,2026-12-26,5,2,"BetterWright: Playwright browser for AI – encrypted vault, CAPTCHA solving"
 51059286,1402635154,2026-12-26,2,0,Veda 0.2.0 Agent Can Now Draw Mona Lisa
 51059402,1479104908,2026-12-26,1,0,Undocumented ANEBinaryPoint on the Apple Neural Engine
+51061103,1605598,2026-12-26,2,0,Bullet 4: CUDA/C++ physics and robotics simulator
 51061244,1455895233,2026-12-26,3,2,I don't believe in Security updates. $180 USD in Bitcoin if you prove me wrong
 51065778,11008207,2026-12-26,2,0,Vitess restricts pull requests from external contributors
 51066402,1434500275,2026-12-26,3,0,Vantage – Open-source homelab monitoring with hardware-shaped dashboards
@@ -238,3 +239,5 @@ item,repo_id,created,points,comments,title
 51129535,725205304,2026-12-31,3,0,Run and train LLMs and diffusion models locally
 51132029,812044182,2026-12-31,2,0,MCP Toolbox for Databases
 51132596,1451288212,2026-12-31,3,0,"Telegram's TinyASR – Speech recognition in 75 languages, 38 MB per model"
+51143096,1407990784,2027-01-01,9,2,1989 letter and EGA sprites found in unallocated sectors of Prince of Persia
+51143884,965415649,2027-01-01,47,10,Codex Desktop sends raw Git diffs to analytics with analytics disabled
