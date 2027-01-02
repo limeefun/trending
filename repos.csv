@@ -17254,7 +17254,7 @@ id,node_id,name,language,created,archived,stars,description,homepage
 1247316458,R_kgDOSliJ6g,Evolink-AI/awesome-gemini-omni-1.2-flash-API-guide-and-prompt,,2026-05-23,0,147,"Curated Gemini Omni prompts, API guide, and video examples — video generation, editing, camera control, style transfer, text rendering, and multi-modal workflows.",https://evolink.ai/gemini-omni-1-2-flash
 1247325165,R_kgDOSlir7Q,liweicong2016-collab/my-website,HTML,2026-05-23,0,424,,
 1247336503,R_kgDOSljYNw,aref-vc/tufte-claude-skill,HTML,2026-05-23,0,357,Claude Code skill that turns 'make me a chart' into a Tufte-compliant chart. Distilled from Edward Tufte's three foundational books.,
-1247350262,R_kgDOSlkN9g,notmaj0r/CheatRunner,Assembly,2026-05-23,0,405,A web-based Cheats & Patches for PS5!,
+1247350262,R_kgDOSlkN9g,notmaj0r/CheatRunner,Assembly,2026-05-23,0,404,A web-based Cheats & Patches for PS5!,
 1247353602,R_kgDOSlkbAg,momenbasel/purefence,Swift,2026-05-23,0,293,"Free, open-source application firewall for macOS. Little Snitch alternative with zero telemetry. Native SwiftUI world map, rules manager, DNS over HTTPS, pf-based blocking. Signed, notarized, MIT lic…",http://www.moamenbasel.com/purefence/
 1247354621,R_kgDOSlke_Q,Zi-hang-Zhou/SetupX,Python,2026-05-23,0,104,"Experience-driven automated environment configuration with LLM agents, speculative execution, and adversarial verification.",
 1247355279,R_kgDOSlkhjw,DuskWander87/shadowrocket-config,Python,2026-05-23,0,147,Shadowrocket 防 DNS 泄露配置 - 基于 ACL4SSR 规则集,
