@@ -224,7 +224,7 @@ item,repo_id,created,points,comments,title
 51087392,29455529,2026-12-28,29,0,Cacti flaw (CVSS 9.8): unauthenticated visitor creates an admin account
 51088117,1402635154,2026-12-28,7,2,Veda: The First AI Native Operating System Released v0.2.0
 51088695,16408992,2026-12-28,2,1,Neovim maintainers no longer accepting improvements to netrw
-51092557,40997482,2026-12-28,41,7,"Vim flaw allows Linux, macOS command execution when opening files"
+51092557,40997482,2026-12-28,202,53,"Vim flaw allows Linux, macOS command execution when opening files"
 51102981,1468552698,2026-12-29,14,25,"Show HN: CeDesk– MIT-licensed, self-hosted alternative to Freshdesk and Intercom"
 51103214,1465719475,2026-12-29,2,1,Native Windows 11 on PS5
 51103716,16408992,2026-12-29,5,0,Neovim Uses Libghostty
@@ -239,10 +239,12 @@ item,repo_id,created,points,comments,title
 51129535,725205304,2026-12-31,3,0,Run and train LLMs and diffusion models locally
 51132029,812044182,2026-12-31,2,0,MCP Toolbox for Databases
 51132596,1451288212,2026-12-31,3,0,"Telegram's TinyASR – Speech recognition in 75 languages, 38 MB per model"
-51143096,1407990784,2027-01-01,32,10,1989 letter and EGA sprites found in unallocated sectors of Prince of Persia
-51143884,965415649,2027-01-01,969,2,Codex Desktop sends raw Git diffs to analytics with analytics disabled
+51143096,1407990784,2027-01-01,32,11,1989 letter and EGA sprites found in unallocated sectors of Prince of Persia
+51143884,965415649,2027-01-01,972,2,Codex Desktop sends raw Git diffs to analytics with analytics disabled
 51147322,1413350549,2027-01-01,1,0,Zebkit 0.9.0 – Embeddable Chromium 157 library (Apache-2.0)
 51148349,1302772150,2027-01-01,2,1,Git-back end E2EE Markdown note-taking app – made with Kotlin Multiplatform
 51148399,1478090271,2027-01-01,1,0,"melon: Chromium, MV2 and MV3 Extensions, Claude and Codex Agents"
 51152350,1427945033,2027-01-01,2,0,"Aisync: Multi-Agent Context Management, Coordination and Observability"
-51153320,35866694,2027-01-01,1,1,"Rocket.Chat unauthenticated account takeover, password reset token leak"
+51153320,35866694,2027-01-01,2,1,"Rocket.Chat unauthenticated account takeover, password reset token leak"
+51155449,1265500059,2027-01-02,7,1,"Retransmission, a fork of the Transmission BitTorrent client"
+51156999,1300977401,2027-01-02,1,1,Hew – OSS 3D Modeler with MCP support
